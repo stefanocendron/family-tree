@@ -84,20 +84,20 @@
     var y = n.depth * ROW, ya, yb;
     if (n.b) { ya = n.cx - NW - SP / 2; yb = n.cx + SP / 2; svgEl('line', { x1: ya + NW, y1: y + NH / 2, x2: yb, y2: y + NH / 2, 'class': 'edge' }, parent); }
     else ya = n.cx - NW / 2;
-    if (self !== false) { drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y); }
+    if (self !== false) { drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y); if (n.b) svgEl('path', { d: 'M' + (ya + NW / 2) + ' ' + (y - 8) + 'H' + (yb + NW / 2) + 'M' + (ya + NW / 2) + ' ' + (y - 8) + 'V' + y + 'M' + (yb + NW / 2) + ' ' + (y - 8) + 'V' + y, 'class': 'edge' }, parent); }
     if (n.compact) {
       var ps = panelSize(n), px = n.cx - ps.w / 2, py = y + NH + 28;
       svgEl('path', { d: 'M' + n.cx + ' ' + (y + NH) + 'V' + py, 'class': 'edge' }, parent);
       var pg = svgEl('g', { 'class': 'panel', transform: 'translate(' + px + ',' + py + ')' }, parent);
       svgEl('rect', { width: ps.w, height: ps.h, rx: 8 }, pg);
       var pt = svgEl('text', { x: PADX, y: 17, 'class': 'pt' }, pg); pt.textContent = 'Figli (' + n.compact.length + ')';
-      n.compact.forEach(function (id, i) { var c = i % COLS, r = Math.floor(i / COLS), p = P(id); var cg = svgEl('g', { 'class': 'chipn c-' + confClass(p) + (id === selId ? ' sel' : '') + (hl[id] ? ' hl' : ''), transform: 'translate(' + (PADX + c * (CHW + CHG)) + ',' + (24 + r * (CHH + 4)) + ')', 'data-id': id }, pg); svgEl('rect', { width: CHW, height: CHH, rx: 11 }, cg); var ct = svgEl('text', { x: CHW / 2, y: 15, 'text-anchor': 'middle' }, cg); var nm = (p.first && p.first !== '?') ? p.first : fullName(p, lang); if (nm.length > 15) nm = nm.slice(0, 14) + '\u2026'; ct.textContent = nm; });
+      n.compact.forEach(function (id, i) { var c = i % COLS, r = Math.floor(i / COLS), p = P(id); var cg = svgEl('g', { 'class': 'chipn c-' + confClass(p) + (id === selId ? ' sel' : '') + (hl[id] ? ' hl' : ''), transform: 'translate(' + (PADX + c * (CHW + CHG)) + ',' + (24 + r * (CHH + 4)) + ')', 'data-id': id }, pg); svgEl('rect', { width: CHW, height: CHH, rx: 11 }, cg); var ct = svgEl('text', { x: CHW / 2, y: 15, 'text-anchor': 'middle' }, cg); var nm = (p.first && p.first !== '?') ? p.first : (lang === 'en' ? 'Infant' : 'Neonato'); if (nm.length > 15) nm = nm.slice(0, 14) + '\u2026'; ct.textContent = nm; });
       var tg = svgEl('g', { 'class': 'tgl', 'data-key': n.key, 'data-x': ps.w - 14, 'data-y': 12, transform: 'translate(' + (ps.w - 14) + ',12)' }, pg); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = toggleLabel(n);
       return;
     }
     if (n.kidsCount) { var tx = n.cx, ty = n.depth < 0 ? y - 27 : y + NH + 27; var tg2 = svgEl('g', { 'class': 'tgl', transform: 'translate(' + tx + ',' + ty + ')', 'data-key': n.key, 'data-x': tx, 'data-y': ty }, parent); svgEl('circle', { r: 9 }, tg2); var tt2 = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg2); tt2.textContent = toggleLabel(n); }
     n.sub.forEach(function (m) {
-      var x1 = n.cx, x2 = m.cx, y1 = n.depth < 0 ? y : y + NH, y2 = m.depth < 0 ? m.depth * ROW + NH : m.depth * ROW, key = [n.a, m.a].sort().join('|');
+      var x1 = n.cx, x2 = m.cx, y1 = n.depth < 0 ? y : y + NH, y2 = m.depth < 0 ? m.depth * ROW + NH : (m.b ? m.depth * ROW - 8 : m.depth * ROW), key = [n.a, m.a].sort().join('|');
       var my = (y1 + y2) / 2; svgEl('path', { d: 'M' + x1 + ' ' + y1 + 'V' + my + 'H' + x2 + 'V' + y2, 'class': 'edge' + (highlights.indexOf(key) >= 0 ? ' hl' : '') }, parent);
       drawCouple(parent, m);
     });
@@ -121,7 +121,7 @@
     if (prev) { var pr = prev.getBoundingClientRect(), hr0 = holder0.getBoundingClientRect(); keep = { x: pr.left + pr.width / 2 - hr0.left, y: pr.top + pr.height / 2 - hr0.top }; }
     var box = renderTree(); if (!drawTree.fitted) { var holder = $('#tree-holder'), k = Math.max(0.8, Math.min(1.2, holder.clientWidth / 1100)); view.k = k; view.tx = holder.clientWidth / 2 - box.w / 2 * k; view.ty = holder.clientHeight * 0.42 - NH / 2 * k; applyView(); drawTree.fitted = true; } else { applyView(); if (keep) { var n2 = $('#tg .node[data-id="' + rootId + '"]'); if (n2) { var r2 = n2.getBoundingClientRect(), hr = holder0.getBoundingClientRect(); view.tx += keep.x - (r2.left + r2.width / 2 - hr.left); view.ty += keep.y - (r2.top + r2.height / 2 - hr.top); applyView(); } } } }
   function setRoot(id) { rootId = canon(id); selId = rootId; branch = {}; popId = null; $('#pop').hidden = true; drawTree.fitted = false; drawTree(); var full = rootId === 'I0001'; $('#t-root').hidden = full; $('#tree-note').hidden = full; $('#tree-note').textContent = full ? '' : t('tree.note') + ' ' + fullName(P(rootId), lang) + '.'; }
-  function centerOn(id, fy) { fy = fy || 0.5; var holder = $('#tree-holder'); var el = $('#tg .node[data-id="' + id + '"]') || $('#tg .chipn[data-id="' + id + '"]'); if (!el) return; var r = el.getBoundingClientRect(), hr = holder.getBoundingClientRect(); view.tx += (hr.left + hr.width / 2) - (r.left + r.width / 2); view.ty += (hr.top + hr.height * fy) - (r.top + r.height / 2); applyView(); }
+  function centerOn(id, fy, fx) { var holder = $('#tree-holder'); var el = $('#tg .node[data-id="' + id + '"]') || $('#tg .chipn[data-id="' + id + '"]'); if (!el) return; var r = el.getBoundingClientRect(), hr = holder.getBoundingClientRect(); view.tx += (fx == null ? hr.width / 2 : fx) - (r.left + r.width / 2 - hr.left); view.ty += (fy == null ? hr.height / 2 : fy) - (r.top + r.height / 2 - hr.top); applyView(); }
   /* ---------- views ---------- */
   function show(name) { $$('.view').forEach(function (v) { v.classList.toggle('on', v.id === 'view-' + name); }); if (name !== 'tree') { popId = null; $('#pop').hidden = true; } $$('#nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#/' + name); }); window.scrollTo(0, 0); }
   function link(id, l) { var p = P(id); return p ? '<a href="#/person/' + p.id + '">' + esc(fullName(p, l)) + '</a>' : ''; }
@@ -162,8 +162,8 @@
     var facts = '<ul class="facts">' + (p.birth_text ? '<li>' + esc(p.birth_text) + '</li>' : '') + '<li>' + factLine(p.birth, (p.sex === 'F' ? pr.born_f : pr.born), l) + '</li>' + (p.death ? '<li>' + factLine(p.death, (p.sex === 'F' ? pr.died_f : pr.died), l) + '</li>' : '') + ((p.variants || []).length ? '<li><em>' + p.variants.map(esc).join(', ') + '</em></li>' : '') + '</ul>';
     return '<p class="lead"><span class="pk c-' + confClass(p) + '">' + esc(confLabel(p.birth && p.birth.confidence)) + '</span>' + (p.living ? ' <span class="chip">' + esc(pr.living) + '</span>' : '') + '</p>' +
       '<h' + (popup ? 2 : 1) + '>' + esc(fullName(p, l)) + '</h' + (popup ? 2 : 1) + '><p class="lead">' + esc(years(p)) + (p.occupation ? ' · ' + esc(p.occupation) : '') + (p.residence ? ' · ' + esc(p.residence) : '') + '</p>' +
-      facts + rels +
-      (bio ? '<p>' + esc(bio) + '</p>' : (p.flags.indexOf('tree only') >= 0 ? '<p class="hint">' + esc(pr.tree_only) + '</p>' : '<p class="hint">' + esc(pr.no_bio) + '</p>')) +
+      facts +
+      (bio ? '<p>' + esc(bio) + '</p>' : (p.flags.indexOf('tree only') >= 0 ? '<p class="hint">' + esc(pr.tree_only) + '</p>' : '<p class="hint">' + esc(pr.no_bio) + '</p>')) + rels +
       '<h3>' + esc(pr.events) + '</h3>' + (evs.length ? evs.map(function (e) { var sp = e.spouse ? P(e.spouse) : null; return '<div class="ev"><strong>' + esc(e.type.replace('-', ' ')) + '</strong> · ' + esc(dateOf(e, l)) + (e.place ? ', ' + esc(e.place) : '') + (sp ? ' — ' + link(sp.id, l) : '') + ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' + (e.transcription ? '<details><summary>' + esc(pr.transcription) + '</summary><pre>' + esc(e.transcription) + '</pre>' + (e.translation ? '<pre>' + esc(e.translation) + '</pre>' : '') + '</details>' : '') + evtSrc(e) + (e.note ? '<div class="hint">' + esc(e.note) + '</div>' : '') + '</div>'; }).join('') : '<p class="hint">—</p>') +
       '<h3>' + esc(pr.sources) + ' <span class="chip">' + (p.sources || []).length + '</span></h3>' + (src ? '<ul>' + src + '</ul>' : '<p class="hint">—</p>') +
       (p.notes ? '<h3>' + esc(pr.notes) + '</h3><p>' + esc(p.notes) + '</p>' : '');
@@ -180,7 +180,7 @@
     $('#p-tree').addEventListener('click', function () { setRoot(p.id); pop.hidden = true; popId = null; });
     pop.querySelector('.pop-x').addEventListener('click', function () { pop.hidden = true; popId = null; selId = null; drawTree(); });
     pop.onclick = function (ev) { var a = ev.target.closest('a[href^="#/person/"]'); if (a && !a.classList.contains('btn')) { ev.preventDefault(); openPop(a.getAttribute('href').slice(9)); } };
-    if (!keep) { drawTree(); if (window.innerWidth < 761) centerOn(id, 0.22); }
+    if (!keep) { drawTree(); var holder = $('#tree-holder'); if (window.innerWidth < 761) centerOn(id, holder.clientHeight * 0.22); else centerOn(id, holder.clientHeight * 0.5, (holder.clientWidth - pop.offsetWidth - 30) / 2); }
   }
   function renderStories() { $('#stories').innerHTML = t('stories').sections.map(function (s) { return '<div class="story"><h3>' + esc(s.t) + '</h3><p>' + esc(lang === 'en' ? s.en : s.it) + '</p></div>'; }).join(''); }
   function renderSources() {
