@@ -118,3 +118,4 @@ footer{font-size:.8rem;color:var(--muted);padding:1rem;border-top:1px solid var(
 
 .toolbar button:hover,.path-form button:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 #tree-holder{height:76vh}
+@media (max-width:760px){#tree-holder{height:62vh}}
