@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Storia della famiglia Cendron di Istrana, Vedelago e Cendon di Silea: albero, atti, storie.">
+<title>La famiglia Cendron</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#/home"><span class="brand-title" data-i="title">La famiglia Cendron</span><span class="brand-sub" data-i="subtitle"></span></a>
+    <nav class="nav" id="nav"></nav>
+    <button class="lang" id="lang" aria-label="Language">EN</button>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <section id="view-home" class="view"></section>
+  <section id="view-tree" class="view">
+    <div class="toolbar">
+      <h2 data-i="tree.title"></h2>
+      <input id="tree-focus" class="focus" list="people-list" placeholder="Vai a…">
+      <datalist id="people-list"></datalist>
+      <button id="t-fit" data-i="tree.fit"></button><button id="t-in" data-i="tree.zoom_in"></button><button id="t-out" data-i="tree.zoom_out"></button>
+    </div>
+    <p class="hint" data-i="tree.hint"></p>
+    <div id="tree-holder" class="tree-holder"><svg id="tree" xmlns="http://www.w3.org/2000/svg"><g id="tg"></g></svg></div>
+    <div id="legend" class="legend"></div>
+  </section>
+  <section id="view-people" class="view">
+    <h2 data-i="people.title"></h2>
+    <input id="people-q" class="focus wide" data-ph="people.search">
+    <p class="hint" id="people-count"></p>
+    <div id="people-list-cards" class="cards"></div>
+  </section>
+  <section id="view-person" class="view"></section>
+  <section id="view-stories" class="view"><h2 data-i="stories.title"></h2><p class="lead" data-i="stories.intro"></p><div id="stories"></div></section>
+  <section id="view-sources" class="view"><h2 data-i="sources.title"></h2><p class="lead" data-i="sources.intro"></p><p><a class="btn" href="data/cendron-family.ged" download data-i="sources.gedcom"></a></p><div id="sources"></div></section>
+  <section id="view-timeline" class="view"><h2 data-i="timeline.title"></h2><p class="lead" data-i="timeline.intro"></p><div id="timeline"></div></section>
+  <section id="view-path" class="view"><h2 data-i="path.title"></h2>
+    <div class="path-form"><label><span data-i="path.a"></span><select id="path-a" class="focus"></select></label><label><span data-i="path.b"></span><select id="path-b" class="focus"></select></label><button id="path-go" class="btn" data-i="path.calc"></button></div>
+    <div id="path-result"></div></section>
+</main>
+<footer class="wrap" id="footer"></footer>
+<script src="js/app.js" defer></script>
+</body>
+</html>

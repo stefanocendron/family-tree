@@ -1,0 +1,3185 @@
+[
+ {
+  "id": "I0001",
+  "first": "Pietro",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [
+   "Piero (as written in the marriage record)"
+  ],
+  "birth": {
+   "date": "30/08/1909",
+   "date_en": "1909-08-30",
+   "precision": "day",
+   "year": "1909",
+   "place": "Villanova d'Istrana",
+   "confidence": "VERIFIED",
+   "basis": "gravestone dates declared final by the owner; place per the marriage act of 1933 as read by the owner (Villanova)",
+   "note": "Place of birth not on the stone. The marriage act (22 Feb 1933) says born at Villanova (owner's reading); declared age 23 fits 30 Aug 1909 exactly."
+  },
+  "death": {
+   "date": "22/08/1986",
+   "date_en": "1986-08-22",
+   "precision": "day",
+   "year": "1986",
+   "place": null,
+   "confidence": "VERIFIED",
+   "basis": "owner read the inscriptions on the gravestone photograph and declared the dates final",
+   "note": "Place of death per the family: Cendon di Silea or Treviso (not pursued further by the owner's instruction)."
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0046",
+  "mother": "I0047",
+  "spouses": [
+   "I0002"
+  ],
+  "children": [
+   "I0012",
+   "I0013",
+   "I0014",
+   "I0015",
+   "I0016",
+   "I0017",
+   "I0018",
+   "I0019",
+   "I0020",
+   "I0021",
+   "I0022",
+   "I0023",
+   "I0024",
+   "I0004"
+  ],
+  "father_name": "Giuseppe Cendron (I0046)",
+  "mother_name": "Luigia Tessaro (I0047), 'fu' in 1933",
+  "spouse_names": [],
+  "notes": "Pietro Cendron, written Piero in the margin of his marriage record. Born 30 Aug 1909, died 22 Aug 1986 (gravestone at Cendon di Silea, dates declared final by the owner). Born at Villanova d'Istrana per his marriage act. Married at Istrana on 22 Feb 1933 (year XI E.F.) Candida Sartor, called Arpalice in the family; thirteen named children and one infant (owner's list).",
+  "bio_it": "Pietro Cendron, detto Piero negli atti, nacque il 30 agosto 1909 a Villanova d'Istrana da Giuseppe Cendron, contadino, e da Luigia Tessaro di Vedelago. Il 22 febbraio 1933 (anno XI E.F.) sposò in municipio a Istrana Candida Sartor, in famiglia chiamata Arpalice. Ebbero quattordici figli, tredici dei quali nominati. Pietro morì il 22 agosto 1986 ed è sepolto nel cimitero di Cendon di Silea accanto alla moglie.",
+  "bio_en": "Pietro Cendron, written Piero in the records, was born on 30 August 1909 at Villanova d'Istrana, son of the farmer Giuseppe Cendron and of Luigia Tessaro of Vedelago. On 22 February 1933 (year XI of the Fascist era) he married at the town hall of Istrana Candida Sartor, whom the family called Arpalice. They had fourteen children, thirteen of them named. Pietro died on 22 August 1986 and is buried in the cemetery of Cendon di Silea beside his wife.",
+  "flags": [
+   "no dates",
+   "no marriage record",
+   "no children identified",
+   "link to Istrana years unknown"
+  ],
+  "sources": [
+   "S0040",
+   "S0041"
+  ]
+ },
+ {
+  "id": "I0002",
+  "first": "Arpalice",
+  "surname": "Sartor",
+  "sex": "F",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [
+   "Candida (marriage act, gravestone)"
+  ],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0048",
+  "mother": "I0049",
+  "spouses": [
+   "I0001"
+  ],
+  "children": [
+   "I0012",
+   "I0013",
+   "I0014",
+   "I0015",
+   "I0016",
+   "I0017",
+   "I0018",
+   "I0019",
+   "I0020",
+   "I0021",
+   "I0022",
+   "I0023",
+   "I0024",
+   "I0004"
+  ],
+  "father_name": "Augusto Sartor (I0048)",
+  "mother_name": "Claudia Lorenzetto (I0049)",
+  "spouse_names": [],
+  "notes": "Candida Sartor, the family's 'Arpalice': wife of Pietro Cendron. Named in the marriage act of 1933 as Candida, daughter of Augusto Sartor and Claudia Lorenzetto of Villanova d'Istrana. Same woman as I0003 (Candida, 1911-2011, on the gravestone): strongly supported. Why the family called her Arpalice is still open (a Sartor family of Villanova had a mother named Arpalice Cavallin).",
+  "bio_it": "Candida Sartor, che la famiglia chiama Arpalice: nata il 5 novembre 1911 (lapide), sposò Pietro Cendron nel 1933. L'atto di matrimonio la dice figlia di Augusto Sartor e di Claudia Lorenzetto di Villanova d'Istrana. Ebbero quattordici figli. Morì il 25 agosto 2011 ed è sepolta a Cendon di Silea.",
+  "bio_en": "Candida Sartor, whom the family calls Arpalice, was born on 5 November 1911 (gravestone) and married Pietro Cendron in 1933. The marriage act names her as daughter of Augusto Sartor and of Claudia Lorenzetto of Villanova d'Istrana. They had fourteen children. She died on 25 August 2011 and is buried at Cendon di Silea.",
+  "flags": [
+   "the name Arpalice is not on the record: explanation open (a Sartor family of Villanova had a mother named Arpalice Cavallin)",
+   "same person as I0003 (Candida, 1911-2011): strongly supported"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0003",
+  "first": "Candida",
+  "surname": "Sartor",
+  "sex": "F",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [
+   "Arpalice (family)"
+  ],
+  "birth": {
+   "date": "05/11/1911",
+   "date_en": "1911-11-05",
+   "precision": "day",
+   "year": "1911",
+   "place": null,
+   "confidence": "VERIFIED",
+   "basis": "owner read the inscriptions on the gravestone photograph and declared the dates final",
+   "note": null
+  },
+  "death": {
+   "date": "25/08/2011",
+   "date_en": "2011-08-25",
+   "precision": "day",
+   "year": "2011",
+   "place": null,
+   "confidence": "VERIFIED",
+   "basis": "owner read the inscriptions on the gravestone photograph and declared the dates final",
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Augusto Sartor (I0048)",
+  "mother_name": "Claudia Lorenzetto (I0049)",
+  "spouse_names": [],
+  "notes": "Candida Sendron [Cendron] on the gravestone at Cendon di Silea: born 5 Nov 1911, died 25 Aug 2011 (dates read on the stone and declared final by the owner). Wife of Pietro Cendron (I0001) as Candida Sartor in the marriage act of 1933; same woman as I0002.",
+  "bio_it": "La stessa persona di Arpalice: sul la lapide di Cendon è scritta Candida, nata il 5 novembre 1911 e morta il 25 agosto 2011.",
+  "bio_en": "The same person as Arpalice: the gravestone at Cendon reads Candida, born 5 November 1911, died 25 August 2011.",
+  "flags": [
+   "identity vs I0002 unresolved"
+  ],
+  "sources": [
+   "S0040",
+   "S0041"
+  ]
+ },
+ {
+  "id": "I0004",
+  "first": "Guido",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": true,
+  "status": "family anchor",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "08/10/1948",
+   "date_en": "1948-10-08",
+   "precision": null,
+   "year": "1948",
+   "place": "Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": null,
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [
+   "I0005"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Guido Cendron, born at Istrana on 8 Oct 1948 (owner's statement), son of Pietro and Candida, father of Rossella. Living.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "relationship to I0001 unknown"
+  ],
+  "sources": [
+   "S0022"
+  ]
+ },
+ {
+  "id": "I0005",
+  "first": "Rossella",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": true,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0004",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Rossella Cendron, daughter of Guido Cendron and granddaughter of Pietro and Candida (owner's statement). Mayor of Silea since 2025 (secondary web sources, S0019). Living.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "living",
+   "birth date from a secondary snippet only (15 Feb 1978, Treviso)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0006",
+  "first": "Nicola",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": true,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0012",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Nicola Cendron, son of Augusto Cendron and grandson of Pietro and Candida (owner's statement). Journalist (TrevisoToday) from Silea. Living.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "living (inferred)",
+   "no dates"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0007",
+  "first": "Giacomo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Zendron"
+  ],
+  "birth": {
+   "date": "15/04/1845",
+   "date_en": "1845-04-15",
+   "precision": null,
+   "year": "1845",
+   "place": "Monigo",
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Emilia Galliazza (detta Silia)"
+  ],
+  "notes": "Parents per narrative: Antonio Cendron and Bona Franchin, married 10 Feb 1836 in Monigo. Kept as the carrier of the documented sobriquet that matches the family's Istrana nickname 'Pitussi' (hypothesis H7). Transcription is secondary: the original parish book has not been viewed.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "transcription only",
+   "no link to I0001 proven"
+  ],
+  "sources": [
+   "S0014",
+   "S0024"
+  ]
+ },
+ {
+  "id": "I0008",
+  "first": "Giuseppe",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Zendron"
+  ],
+  "birth": {
+   "date": "18/04/1847",
+   "date_en": "1847-04-18",
+   "precision": null,
+   "year": "1847",
+   "place": "Monigo",
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Angela Galliazza"
+  ],
+  "notes": "Brother of I0007; the two brothers married two sisters (Emilia and Angela Galliazza). Monigo line; lead only.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "transcription only",
+   "no link to I0001 proven"
+  ],
+  "sources": [
+   "S0014",
+   "S0024"
+  ]
+ },
+ {
+  "id": "I0009",
+  "first": "Giuseppe",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1891",
+   "date_en": "1891",
+   "precision": null,
+   "year": "1891",
+   "place": null,
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Maria Pallavisini (1896, Lestizza di Mortegliano, Udine)"
+  ],
+  "notes": "Son of Giacomo (I0007) and Emilia Galliazza; married 4 Apr 1918. Alpini in the First World War. His line is the subject of the cendron.eu site. Had a very large family born 1917-1938 in Monigo — a look-alike pattern that must not be confused with Pietro's family.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "lead only",
+   "different line (Monigo)"
+  ],
+  "sources": [
+   "S0014",
+   "S0024"
+  ]
+ },
+ {
+  "id": "I0010",
+  "first": "Zuanne (Giovanni)",
+  "surname": "Zendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Cendron"
+  ],
+  "birth": {
+   "date": "24/05/1792",
+   "date_en": "1792-05-24",
+   "precision": null,
+   "year": "1792",
+   "place": "Monigo",
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Earliest dated record of the sobriquet quoted by cendron.eu. Father: Giacomo Zendron. Monigo line; lead only.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "partial transcription",
+   "lead only"
+  ],
+  "sources": [
+   "S0024"
+  ]
+ },
+ {
+  "id": "I0011",
+  "first": "Domenico",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": {
+   "date": "11/06/1811",
+   "date_en": "1811-06-11",
+   "precision": null,
+   "year": "1811",
+   "place": "Paese",
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": "About 55 years old; died about sixteen hours after being struck on the head by a forage cart; entry dated 12 June 1811 in the parish book of the dead of Paese."
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Would have been born about 1756. Berti remarks he may belong to the Monigo family. Lead only.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "transcription only",
+   "lead only"
+  ],
+  "sources": [
+   "S0014"
+  ]
+ },
+ {
+  "id": "I0012",
+  "first": "Augusto",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [
+   "I0006"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0013",
+  "first": "Evaristo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Stated deceased; no dates known.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0014",
+  "first": "Ilario",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0015",
+  "first": "Ireno",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "03/09/1944",
+   "date_en": "1944-09-03",
+   "precision": "day",
+   "year": "1944",
+   "place": null,
+   "confidence": "VERIFIED",
+   "basis": "owner read the inscriptions on the gravestone photograph and declared the dates final",
+   "note": "Day, month and year confirmed by the owner on the gravestone photograph."
+  },
+  "death": {
+   "date": "11/10/1996",
+   "date_en": "1996-10-11",
+   "precision": "day",
+   "year": "1996",
+   "place": null,
+   "confidence": "VERIFIED",
+   "basis": "owner read the inscriptions on the gravestone photograph and declared the dates final",
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Spelled IRENO on the gravestone. Son of Pietro and Arpalice/Candida (owner's certain statement).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": [
+   "S0028",
+   "S0040",
+   "S0041"
+  ]
+ },
+ {
+  "id": "I0016",
+  "first": "Vittoria",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0017",
+  "first": "Gino",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0018",
+  "first": "Gabriella",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0019",
+  "first": "Oliviero",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0020",
+  "first": "Elena",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0021",
+  "first": "Paola",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0022",
+  "first": "Luigi",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0023",
+  "first": "Roberta",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Vital status, dates and places not stated.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "no dates",
+   "birth order unknown (list order only)"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0024",
+  "first": "",
+  "surname": "Cendron",
+  "sex": null,
+  "living": false,
+  "status": "family",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": "Died within weeks of birth (owner's statement)."
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0001",
+  "mother": "I0002",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "A fourteenth birth: 'another kid was given birth but deceased within weeks'. Sex, name, year unknown. Birth position in the family unknown.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "oral only",
+   "sex unknown",
+   "year unknown"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0029",
+  "first": "Pietro",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": "Istrana",
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0025",
+  "mother": "I0026",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Pietro Cendron born 1910 in Istrana in the public tree of Francesca Bortolanza: son of Guglielmo Cendron and Eugenia Rossi, brother of Candida 1901, Maria 1902, Giovanni 1903, Candida 1904, Giovanni 1909, Teresa 1912, Isacco 1913, Elisa 1916, Virginio 1917, Virginio 1920-1969. His own page (spouse, children) not yet read. 18 Dec: his tree page shows no spouse and no children; his birth date (13 Jul 1910) differs from the gravestone's Pietro (30 Aug 1909) — most likely NOT the same person (contradicting dates).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "probably a different person from I0001"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0025",
+  "first": "Guglielmo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "25/04/1877",
+   "date_en": "1877-04-25",
+   "precision": "day",
+   "year": "1877",
+   "place": "Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": null,
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0027",
+  "mother": "I0028",
+  "spouses": [],
+  "children": [
+   "I0029"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Eugenia Rossi (1878-1945)"
+  ],
+  "notes": "Guglielmo Cendron, born 25 Apr 1877 at Istrana (military-roll index; two public trees), son of Luigi Cendron and Candida Zanatta; husband of Eugenia Rossi. His son Pietro (born 1910) is a different man from our Pietro (born 1909, son of Giuseppe): the marriage act of 1933 gives Giuseppe as father. Branch related by nickname and place, exact link not shown.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "candidate ancestor — now doubtful"
+  ],
+  "sources": [
+   "S0037",
+   "S0038",
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0026",
+  "first": "Eugenia",
+  "surname": "Rossi",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": null,
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": null,
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0029"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Guglielmo Cendron (1877-1966)"
+  ],
+  "notes": "Eugenia Rossi, wife of Guglielmo Cendron; parents Bortolo Rossi and Anna Rossi per the public tree. Her son Pietro (born 1910) is not our Pietro (born 1909, son of Giuseppe Cendron).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "candidate ancestor — now doubtful"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0027",
+  "first": "Luigi",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "20/09/1844",
+   "date_en": "1844-09-20",
+   "precision": null,
+   "year": "1844",
+   "place": "Santa Bona",
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0025",
+   "I0033"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Candida Zanata (1846)"
+  ],
+  "notes": "Luigi Cendron, born about 1844 at Santa Bona, married at Villanova d'Istrana; wife Candida Zanatta; sons Eugenio (1876) and Guglielmo (1877) born at Istrana (military-roll index). Branch of the same nickname ('Pitussi'); exact link to our line not shown.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "candidate ancestor",
+   "nickname link H7"
+  ],
+  "sources": [
+   "S0038"
+  ]
+ },
+ {
+  "id": "I0028",
+  "first": "Candida",
+  "surname": "Zanata",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Zanatta"
+  ],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": null,
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0025",
+   "I0033"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Luigi Cendron (1844-)"
+  ],
+  "notes": "Wife of Luigi Cendron. The given name Candida recurs in this family (her, two granddaughters born 1901 and 1904, and the name on Pietro's wife's gravestone).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "candidate ancestor"
+  ],
+  "sources": [
+   "S0037",
+   "S0038"
+  ]
+ },
+ {
+  "id": "I0033",
+  "first": "Eugenio",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "30/01/1876",
+   "date_en": "1876-01-30",
+   "precision": "day",
+   "year": "1876",
+   "place": "Istrana",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": "I0027",
+  "mother": "I0028",
+  "spouses": [],
+  "children": [],
+  "father_name": "Luigi Cendron",
+  "mother_name": "Candida Zanatta",
+  "spouse_names": [],
+  "notes": "Son of Luigi Cendron (I0027) and Candida Zanata (I0028) per the roll and two public trees. Brother of Guglielmo (I0025).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0034",
+  "first": "Olivo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "12/12/1876",
+   "date_en": "1876-12-12",
+   "precision": "day",
+   "year": "1876",
+   "place": "Istrana",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": "I0041",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Sante Cendron",
+  "mother_name": "Adriana Rizzato",
+  "spouse_names": [],
+  "notes": "Olivo Cendron, born 12 Dec 1876 at Istrana, farmer, son of Sante Cendron and Adriana Rizzato (military-roll index). Spouse and children not known. Not the father of our Pietro (the marriage act of 1933 names Giuseppe).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0035",
+  "first": "Amedeo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "24/03/1879",
+   "date_en": "1879-03-24",
+   "precision": "day",
+   "year": "1879",
+   "place": "Istrana",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": "I0042",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Santo Cendron",
+  "mother_name": "Andreanna Rizzato",
+  "spouse_names": [],
+  "notes": "Amedeo Cendron, born 24 Mar 1879 at Istrana, farmer, son of Santo Cendron and Andreanna Rizzato (military-roll index). Spouse and children not known. Not the father of our Pietro (the marriage act of 1933 names Giuseppe).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0036",
+  "first": "Angelo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "29/05/1878",
+   "date_en": "1878-05-29",
+   "precision": "day",
+   "year": "1878",
+   "place": "Villorba",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Antonio Cendron",
+  "mother_name": "Luigia Cocchetto",
+  "spouse_names": [],
+  "notes": "Villorba line.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0037",
+  "first": "Giuseppe",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "15/10/1879",
+   "date_en": "1879-10-15",
+   "precision": "day",
+   "year": "1879",
+   "place": "Villorba",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Lodovico Cendron",
+  "mother_name": "Luigia Meneghetti",
+  "spouse_names": [],
+  "notes": "Villorba line.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0038",
+  "first": "Ettore",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "24/04/1879",
+   "date_en": "1879-04-24",
+   "precision": "day",
+   "year": "1879",
+   "place": "Paese",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Giuseppe Cendron",
+  "mother_name": "Angela Galeazzo",
+  "spouse_names": [],
+  "notes": "Paese line; brother of Luigi (I0040).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0039",
+  "first": "Umberto",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "01/06/1880",
+   "date_en": "1880-06-01",
+   "precision": "day",
+   "year": "1880",
+   "place": "Treviso",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Luigi Cendron",
+  "mother_name": "Virginia Bortoletto",
+  "spouse_names": [],
+  "notes": "Treviso city line.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0040",
+  "first": "Luigi",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "30/04/1875",
+   "date_en": "1875-04-30",
+   "precision": "day",
+   "year": "1875",
+   "place": "Paese",
+   "confidence": "PROBABLE",
+   "basis": "Geneanet index of the Treviso military rolls 1874-1880 (S0039); original volume not viewed",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Giuseppe Cendron",
+  "mother_name": "Angela Galeazzo",
+  "spouse_names": [],
+  "notes": "Paese line; brother of Ettore (I0038).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "military-roll index only"
+  ],
+  "sources": [
+   "S0039"
+  ]
+ },
+ {
+  "id": "I0041",
+  "first": "Sante",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0034"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Adriana Rizzato"
+  ],
+  "notes": "Father of the conscript Olivo (I0034); known from the roll index only.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0042",
+  "first": "Santo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0035"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Andreanna Rizzato"
+  ],
+  "notes": "Father of the conscript Amedeo (I0035); known from the roll index only. Sante and Santo may be brothers (wives Adriana and Andreanna Rizzato may be sisters): not shown.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0043",
+  "first": "Carlo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Istrana",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Angela Borsato (Barsato)"
+  ],
+  "notes": "Istrana farmer's family in the civil index 1892-1902: children Matilde (b. 1892), Riccardo (b. 1895), Virginio (b. 1897), Angelo (b. 1898), Agnese (b. 1902) (S0045). Relation to our family unknown.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "index only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0044",
+  "first": "Angela",
+  "surname": "Borsato",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Barsato"
+  ],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Istrana",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Carlo Cendron"
+  ],
+  "notes": "Wife of Carlo Cendron of Istrana; five children in the civil index 1892-1902 (S0045).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "index only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0045",
+  "first": "Giovanni",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Istrana",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Marianna Colusso"
+  ],
+  "notes": "Istrana; father of Agnese Cendron (1885-1901) per the death index (S0045).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "index only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0046",
+  "first": "Giuseppe",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": "Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "the banns say 'nato e residente a Istrana'; of age in January 1902, so born before 1881; no Istrana Giuseppe appears in the military-roll classes 1874-1880, so probably born before 1874",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": "Istrana",
+  "birth_text": null,
+  "father": "I0050",
+  "mother": "I0051",
+  "spouses": [
+   "I0047"
+  ],
+  "children": [
+   "I0001"
+  ],
+  "father_name": "Michele Cendron (I0050)",
+  "mother_name": "Veneranda Rizzato (I0051)",
+  "spouse_names": [
+   "Luigia Tessaro (or Cessaro)"
+  ],
+  "notes": "Husband of Luigia Tessaro and father of Pietro (I0001): marriage act of 1933 (S0046) and banns of January 1902 (S0049). Son of Michele Cendron and Veneranda Rizzato, so neither the Giuseppe born 1868 (son of Francesco detto Petusso) nor the Giuseppe born 1879 at Villorba (son of Lodovico).",
+  "bio_it": "Giuseppe Cendron, contadino di Istrana, nato prima del 1881, figlio di Michele Cendron e di Veneranda Rizzato. Nel gennaio 1902 furono pubblicate le nozze con Luigia Tessaro di Vedelago, minorenne, figlia di Pietro e Teresa Armatore; il matrimonio fu celebrato a Vedelago. Padre di Anna (1868), Tarquinio (1874) e Pietro (1909).",
+  "bio_en": "Giuseppe Cendron, farmer of Istrana, born before 1881, son of Michele Cendron and Veneranda Rizzato. In January 1902 his banns with Luigia Tessaro of Vedelago were published; she was under age, daughter of Pietro and Teresa Armatore, and the marriage was celebrated at Vedelago. Father of Anna (1868), Tarquinio (1874) and Pietro (1909).",
+  "flags": [
+   "birth record not online (Istrana)",
+   "identity established by two records"
+  ],
+  "sources": [
+   "S0049"
+  ]
+ },
+ {
+  "id": "I0047",
+  "first": "Luigia",
+  "surname": "Tessaro",
+  "sex": "F",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [
+   "Cessaro (same surname, spelled either way in the index)"
+  ],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": "Vedelago",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "'nata e residente a Vedelago, minore' in January 1902: born between about 1881 and early 1885",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadina",
+  "residence": null,
+  "birth_text": null,
+  "father": "I0052",
+  "mother": "I0053",
+  "spouses": [
+   "I0046"
+  ],
+  "children": [
+   "I0001"
+  ],
+  "father_name": "Pietro Tessaro (I0052)",
+  "mother_name": "Teresa Armatore (I0053)",
+  "spouse_names": [
+   "Giuseppe Cendron"
+  ],
+  "notes": "Wife of Giuseppe Cendron, mother of Pietro: banns of 1902 (S0049) and marriage act of 1933 ('fu', deceased before February 1933). Born at Vedelago, under age in January 1902; daughter of Pietro Tessaro and Teresa Armatore. Her parents' marriage: Vedelago, 27 February 1873 (index S0050).",
+  "bio_it": "Luigia Tessaro nacque a Vedelago tra il 1881 e il 1885 da Pietro Tessaro e Teresa Armatore, contadini. Nel 1902 sposò Giuseppe Cendron di Istrana. Era già morta nel febbraio 1933, quando il figlio Pietro si sposò.",
+  "bio_en": "Luigia Tessaro was born at Vedelago between 1881 and 1885, daughter of the farmers Pietro Tessaro and Teresa Armatore. In 1902 she married Giuseppe Cendron of Istrana. She had died before February 1933, when her son Pietro married.",
+  "flags": [
+   "surname to verify"
+  ],
+  "sources": [
+   "S0049"
+  ]
+ },
+ {
+  "id": "I0048",
+  "first": "Augusto",
+  "surname": "Sartor",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Villanova d'Istrana",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0002"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Claudia Lorenzetto"
+  ],
+  "notes": "Father of Candida Sartor (I0002/I0003) per the marriage act of 1933 (S0046). Not yet linked to the Sartor families of Istrana in the index.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0049",
+  "first": "Claudia",
+  "surname": "Lorenzetto",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Villanova d'Istrana",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0002"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Augusto Sartor"
+  ],
+  "notes": "Mother of Candida Sartor per the marriage act of 1933 (S0046). Istrana Lorenzetto families exist in the index (Angelo x Margherita Pozzobon; Cesare b. 1892): not yet linked.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0050",
+  "first": "Michele",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1829",
+   "date_en": "1829",
+   "precision": "year",
+   "year": "1829",
+   "place": "Villanova d'Istrana",
+   "confidence": "PROBABLE",
+   "basis": "public tree (born 1829 at Villanova d'Istrana, husband of Rizzato Veneranda), confirmed by the owner on the tree page 18 Dec 09:55Z; consistent with the index: father of Anna (1868) and Tarquinio (1874) and, per the banns of 1902, of Giuseppe",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadino",
+  "residence": "Istrana",
+  "birth_text": null,
+  "father": "I0063",
+  "mother": "I0064",
+  "spouses": [
+   "I0051"
+  ],
+  "children": [
+   "I0046",
+   "I0061",
+   "I0062"
+  ],
+  "father_name": "Francesco Cendron (I0063) — tree only",
+  "mother_name": "Maria Maggiolo (I0064) — tree only",
+  "spouse_names": [
+   "Veneranda Rizzato"
+  ],
+  "notes": "Michele Cendron, farmer of Istrana: husband of Veneranda Rizzato and father of Giuseppe (banns of 1902, S0049), of Anna (b. 1868) and of Tarquinio (b. 1874) (index, S0045). The public tree gives him as born in 1829 at Villanova d'Istrana, son of Francesco Cendron and Maria Maggiolo — not yet verified by a record. Both he and Veneranda were alive in January 1902 (the banns do not mark them 'fu'). His own birth and marriage fall before civil registration (1871): parish registers only.",
+  "bio_it": "Michele Cendron, contadino di Istrana: padre di Anna (1868), Tarquinio (1874) e Giuseppe, marito di Veneranda Rizzato. Un albero pubblico lo dice nato nel 1829 a Villanova d'Istrana, figlio di Francesco Cendron e Maria Maggiolo: non ancora provato da un atto. Lui e la moglie erano vivi nel gennaio 1902.",
+  "bio_en": "Michele Cendron, farmer of Istrana: father of Anna (1868), Tarquinio (1874) and Giuseppe, husband of Veneranda Rizzato. A public tree gives him as born in 1829 at Villanova d'Istrana, son of Francesco Cendron and Maria Maggiolo: not yet proved by a record. He and his wife were alive in January 1902.",
+  "flags": [
+   "parents unknown"
+  ],
+  "sources": [
+   "S0037",
+   "S0045"
+  ]
+ },
+ {
+  "id": "I0051",
+  "first": "Veneranda",
+  "surname": "Rizzato",
+  "sex": "F",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "two readings of the same public tree page: 1851 (captured 18 Dec 03:5xZ: 'Rizzato Veneranda (1851)') and 1831 (read by the owner on the tree page, 18 Dec 09:55Z). To be settled on the tree page or by a record.",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadina",
+  "residence": "Istrana",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0050"
+  ],
+  "children": [
+   "I0046",
+   "I0061",
+   "I0062"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Michele Cendron"
+  ],
+  "notes": "Wife of Michele Cendron, mother of Anna (1868), Tarquinio (1874) and Giuseppe (banns 1902, S0049; index S0045). Born 1831 or 1851 per the public tree (two readings); alive in January 1902.",
+  "bio_it": "Veneranda Rizzato, moglie di Michele Cendron e madre di Anna, Tarquinio e Giuseppe. Nata nel 1831 o nel 1851 secondo l'albero pubblico; viva nel gennaio 1902.",
+  "bio_en": "Veneranda Rizzato, wife of Michele Cendron and mother of Anna, Tarquinio and Giuseppe. Born in 1831 or in 1851 according to the public tree; alive in January 1902.",
+  "flags": [],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0052",
+  "first": "Pietro",
+  "surname": "Tessaro",
+  "sex": "M",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": "contadino",
+  "residence": "Vedelago",
+  "birth_text": null,
+  "father": "I0054",
+  "mother": "I0055",
+  "spouses": [
+   "I0053"
+  ],
+  "children": [
+   "I0047",
+   "I0059",
+   "I0060"
+  ],
+  "father_name": "Luigi Tessaro (I0054)",
+  "mother_name": "Marianna Antonello (I0055)",
+  "spouse_names": [
+   "Teresa Armatore"
+  ],
+  "notes": "Husband of Teresa Armatore, father of Luigia: named in the banns of 1902 (S0049); his marriage is in the index (S0050): 27 February 1873 at Vedelago.",
+  "bio_it": "Pietro Tessaro, contadino di Vedelago, figlio di Luigi Tessaro e Marianna Antonello. Sposò Teresa Armatore il 27 febbraio 1873 a Vedelago (indice di stato civile). Padre di Luigia, Maria e Marianna.",
+  "bio_en": "Pietro Tessaro, farmer of Vedelago, son of Luigi Tessaro and Marianna Antonello. He married Teresa Armatore on 27 February 1873 at Vedelago (civil index). Father of Luigia, Maria and Marianna.",
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0053",
+  "first": "Teresa",
+  "surname": "Armatore",
+  "sex": "F",
+  "living": false,
+  "status": "provisional",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "16/08/1851",
+   "date_en": "1851-08-16",
+   "precision": "day",
+   "year": "1851",
+   "place": "Albaredo (frazione di Vedelago)",
+   "confidence": "PROBABLE",
+   "basis": "typed index entry (record image not yet viewed)",
+   "note": null
+  },
+  "death": null,
+  "occupation": "contadina",
+  "residence": "Vedelago",
+  "birth_text": null,
+  "father": "I0056",
+  "mother": "I0057",
+  "spouses": [
+   "I0052"
+  ],
+  "children": [
+   "I0047",
+   "I0059",
+   "I0060"
+  ],
+  "father_name": "Antonio Armatore (I0056)",
+  "mother_name": "Angela Favaro (I0057)",
+  "spouse_names": [
+   "Pietro Tessaro"
+  ],
+  "notes": "Wife of Pietro Tessaro, mother of Luigia: banns of 1902 (S0049); index (S0050): born 16 August 1851 at Albaredo, daughter of Antonio and Angela Favero; married 27 February 1873.",
+  "bio_it": "Teresa Armatore nacque il 16 agosto 1851 ad Albaredo di Vedelago da Antonio Armatore e Angela Favaro. Sposò Pietro Tessaro il 27 febbraio 1873. La sorella Maria sposò Angelo Bordignon nel 1882.",
+  "bio_en": "Teresa Armatore was born on 16 August 1851 at Albaredo di Vedelago, daughter of Antonio Armatore and Angela Favaro. She married Pietro Tessaro on 27 February 1873. Her sister Maria married Angelo Bordignon in 1882.",
+  "flags": [
+   "surname to verify"
+  ],
+  "sources": [
+   "S0050"
+  ]
+ },
+ {
+  "id": "I0054",
+  "first": "Luigi",
+  "surname": "Tessaro",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Vedelago",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0055"
+  ],
+  "children": [
+   "I0052"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Marianna Antonello"
+  ],
+  "notes": "Father of Pietro Tessaro (I0052) per the marriage index entry of 1873 (S0050). Nothing else known.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0055",
+  "first": "Marianna",
+  "surname": "Antonello",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Vedelago",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0054"
+  ],
+  "children": [
+   "I0052"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Luigi Tessaro"
+  ],
+  "notes": "Mother of Pietro Tessaro (I0052) per the marriage index entry of 1873 (S0050).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0056",
+  "first": "Antonio",
+  "surname": "Armatore",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Armatore as indexed"
+  ],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": "Treviso",
+   "confidence": "PROBABLE",
+   "basis": "index: born 1826 at Treviso",
+   "note": null
+  },
+  "death": {
+   "date": "17/11/1890",
+   "date_en": "1890-11-17",
+   "precision": "day",
+   "year": "1890",
+   "place": "Vedelago",
+   "confidence": "PROBABLE",
+   "basis": "index entry of his death at Vedelago",
+   "note": null
+  },
+  "occupation": null,
+  "residence": "Vedelago",
+  "birth_text": "1826",
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0057"
+  ],
+  "children": [
+   "I0053",
+   "I0058"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Angela Favaro (Favero)"
+  ],
+  "notes": "Father of Teresa Armatore (I0053) per her marriage and birth entries (S0050).",
+  "bio_it": "Antonio Armatore, nato a Treviso nel 1826, marito di Angela Favaro, padre di Teresa (1851) e Maria (1856); morì a Vedelago il 17 novembre 1890.",
+  "bio_en": "Antonio Armatore, born at Treviso in 1826, husband of Angela Favaro, father of Teresa (1851) and Maria (1856); died at Vedelago on 17 November 1890.",
+  "flags": [],
+  "sources": [
+   "S0050"
+  ]
+ },
+ {
+  "id": "I0057",
+  "first": "Angela",
+  "surname": "Favaro",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Favero"
+  ],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": "Vedelago",
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0056"
+  ],
+  "children": [
+   "I0053",
+   "I0058"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Antonio Armatore"
+  ],
+  "notes": "Mother of Teresa Armatore (I0053) per her marriage entry (S0050).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0058",
+  "first": "Maria",
+  "surname": "Armatore",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "08/1856",
+   "date_en": "08/1856",
+   "precision": "year",
+   "year": "1856",
+   "place": "Albaredo (frazione di Vedelago)",
+   "confidence": "PROBABLE",
+   "basis": "index: born 1856 at Albaredo",
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0056",
+  "mother": "I0057",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Angelo Bordignon"
+  ],
+  "notes": "Sister of Teresa Armatore; married Angelo Bordignon on 19 January 1882 (S0050).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0050"
+  ]
+ },
+ {
+  "id": "I0059",
+  "first": "Marianna",
+  "surname": "Tessaro",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0052",
+  "mother": "I0053",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Daughter of Pietro Tessaro and Teresa Armatore (S0050: index entry as parent of Marianna Tessaro). Sister of Luigia (I0047); dates not read yet.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0060",
+  "first": "Maria",
+  "surname": "Tessaro",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0052",
+  "mother": "I0053",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Daughter of Pietro Tessaro and Teresa Armatore (S0050). Sister of Luigia (I0047); dates not read yet.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": []
+ },
+ {
+  "id": "I0061",
+  "first": "Anna",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1868",
+   "date_en": "1868",
+   "precision": "year",
+   "year": "1868",
+   "place": "Villanova d'Istrana",
+   "confidence": "PROBABLE",
+   "basis": "index entry of her marriage: born 1868 at Villanova",
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0050",
+  "mother": "I0051",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Ferdinando Marcon"
+  ],
+  "notes": "Daughter of Michele Cendron and Veneranda Rizzato; married Ferdinando Marcon on 14 July 1889 (index). Sister of Giuseppe (I0046).",
+  "bio_it": "Anna Cendron, figlia di Michele e Veneranda, nata nel 1868 a Villanova d'Istrana; sposò Ferdinando Marcon il 14 luglio 1889. Sorella di Giuseppe.",
+  "bio_en": "Anna Cendron, daughter of Michele and Veneranda, born in 1868 at Villanova d'Istrana; married Ferdinando Marcon on 14 July 1889. Sister of Giuseppe.",
+  "flags": [
+   "index only"
+  ],
+  "sources": [
+   "S0045"
+  ]
+ },
+ {
+  "id": "I0062",
+  "first": "Tarquinio",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1874",
+   "date_en": "1874",
+   "precision": "year",
+   "year": "1874",
+   "place": "Villanova d'Istrana",
+   "confidence": "PROBABLE",
+   "basis": "index entry of his marriage: born 1874 at Villanova",
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0050",
+  "mother": "I0051",
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Eugenia Cavallin"
+  ],
+  "notes": "Son of Michele Cendron and Veneranda Rizzato (index: 'Veneranda Pizzato, Michiele'); married Eugenia Cavallin on 24 May 1897. A son Antonio Vittorio died in 1905 at Montebelluna (index). Brother of Giuseppe (I0046).",
+  "bio_it": "Tarquinio Cendron, figlio di Michele e Veneranda, nato nel 1874 a Villanova d'Istrana; sposò Eugenia Cavallin il 24 maggio 1897. Fratello di Giuseppe.",
+  "bio_en": "Tarquinio Cendron, son of Michele and Veneranda, born in 1874 at Villanova d'Istrana; married Eugenia Cavallin on 24 May 1897. Brother of Giuseppe.",
+  "flags": [
+   "index only"
+  ],
+  "sources": [
+   "S0045"
+  ]
+ },
+ {
+  "id": "I0063",
+  "first": "Francesco",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1787",
+   "date_en": "1787",
+   "precision": "year",
+   "year": "1787",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "death": {
+   "date": "1859",
+   "date_en": "1859",
+   "precision": "year",
+   "year": "1859",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0065",
+  "mother": "I0066",
+  "spouses": [
+   "I0064"
+  ],
+  "children": [
+   "I0050"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Maria Maggiolo"
+  ],
+  "notes": "Public tree (mariludarkene): Francesco Cendron 1787-1859, husband of Maria Maggiolo, father of Olivo 1808, Giuseppe 1813, Santo 1815, Sante 1820, Francesco detto Petusso 1821, Bonifacio 1824, Giovanna 1828, Michele 1829; son of Sante Cendron 1754 and Mattea Zanon. No record seen yet; Napoleonic registers 1806-1815 could verify the children.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0064",
+  "first": "Maria",
+  "surname": "Maggiolo",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1789",
+   "date_en": "1789",
+   "precision": "year",
+   "year": "1789",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0067",
+  "mother": "I0068",
+  "spouses": [
+   "I0063"
+  ],
+  "children": [
+   "I0050"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Francesco Cendron"
+  ],
+  "notes": "Public tree: Maria Maggiolo 1789-, wife of Francesco Cendron, daughter of Francesco Maggiolo and Giovanna Olivasso. No record seen yet.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0065",
+  "first": "Sante",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1754",
+   "date_en": "1754",
+   "precision": "year",
+   "year": "1754",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0069",
+  "mother": "I0070",
+  "spouses": [
+   "I0066"
+  ],
+  "children": [
+   "I0063"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Mattea Zanon"
+  ],
+  "notes": "Public tree: Sante Cendron 1754-, husband of Mattea Zanon, father of Francesco (1787). Not the Sante Cendron who was father of the conscript Olivo (I0041).",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0066",
+  "first": "Mattea",
+  "surname": "Zanon",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0065"
+  ],
+  "children": [
+   "I0063"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Sante Cendron"
+  ],
+  "notes": "Public tree: wife of Sante Cendron (1754), mother of Francesco (1787). No record seen yet.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0067",
+  "first": "Francesco",
+  "surname": "Maggiolo",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0068"
+  ],
+  "children": [
+   "I0064"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Giovanna Olivasso"
+  ],
+  "notes": "Public tree: father of Maria Maggiolo (1789). No record seen yet.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0068",
+  "first": "Giovanna",
+  "surname": "Olivasso",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0067"
+  ],
+  "children": [
+   "I0064"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Francesco Maggiolo"
+  ],
+  "notes": "Public tree: mother of Maria Maggiolo (1789). No record seen yet.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0069",
+  "first": "Olivo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1719",
+   "date_en": "1719",
+   "precision": "year",
+   "year": "1719",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "death": {
+   "date": "1754",
+   "date_en": "1754",
+   "precision": "year",
+   "year": "1754",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0071",
+  "mother": "I0072",
+  "spouses": [
+   "I0070"
+  ],
+  "children": [
+   "I0065"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Domenica Giurato"
+  ],
+  "notes": "Public tree: Olivo Cendron 1719-1754, husband of Domenica Giurato (died 1768), father of Sante (1754). No record seen: parish registers only.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0070",
+  "first": "Domenica",
+  "surname": "Giurato",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": {
+   "date": "1768",
+   "date_en": "1768",
+   "precision": "year",
+   "year": "1768",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0069"
+  ],
+  "children": [
+   "I0065"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Olivo Cendron"
+  ],
+  "notes": "Public tree: wife of Olivo Cendron, died 1768. No record seen.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0071",
+  "first": "Angelo (Anzolo)",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [
+   "Anzolo (Venetian form)"
+  ],
+  "birth": {
+   "date": "1692",
+   "date_en": "1692",
+   "precision": "year",
+   "year": "1692",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0073",
+  "mother": "I0074",
+  "spouses": [
+   "I0072"
+  ],
+  "children": [
+   "I0069"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Maddalena (surname not given)"
+  ],
+  "notes": "Public tree: Angelo (Anzolo) Cendron 1692-?, husband of Maddalena (1696- circa 1756), father of Olivo (1719). Son of Leonardo Cendron and Angela: the tree itself marks this as uncertain. No record seen.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0072",
+  "first": "Maddalena",
+  "surname": "",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1696",
+   "date_en": "1696",
+   "precision": "year",
+   "year": "1696",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only",
+   "note": null
+  },
+  "death": {
+   "date": "1756",
+   "date_en": "1756",
+   "precision": "year",
+   "year": "1756",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "public tree only ('circa')",
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0071"
+  ],
+  "children": [
+   "I0069"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Angelo (Anzolo) Cendron"
+  ],
+  "notes": "Public tree: Maddalena 1696-circa 1756, wife of Angelo Cendron; surname not given in the tree. No record seen.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": [
+   "S0037"
+  ]
+ },
+ {
+  "id": "I0073",
+  "first": "Leonardo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0074"
+  ],
+  "children": [
+   "I0071"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Angela (surname not given)"
+  ],
+  "notes": "Public tree: Leonardo Cendron, husband of Angela, father of Angelo (1692) — marked uncertain in the tree itself. The earliest Cendron it names. No record seen.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only",
+   "uncertain even in the tree"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0074",
+  "first": "Angela",
+  "surname": "",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": null,
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0073"
+  ],
+  "children": [
+   "I0071"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Leonardo Cendron"
+  ],
+  "notes": "Public tree: wife of Leonardo Cendron; surname not given. Uncertain in the tree. No record seen.",
+  "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
+  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "flags": [
+   "tree only"
+  ],
+  "sources": []
+ },
+ {
+  "id": "I0075",
+  "first": "Attilio Stanislao",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": "Don (priest of the Società San Paolo)",
+  "variants": [],
+  "birth": {
+   "date": "13/01/1914",
+   "date_en": "1914-01-13",
+   "precision": "day",
+   "year": "1914",
+   "place": "Villanova d'Istrana",
+   "confidence": "PROBABLE",
+   "basis": "obituary snippet",
+   "note": null
+  },
+  "death": null,
+  "occupation": "priest, missionary in Colombia (Società San Paolo)",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Born at Villanova d'Istrana on 13 January 1914, the year after our Giuseppe's daughter and the generation of Giuseppe's sons; entered the Paulists at Alba; missionary in Colombia. A public figure. Relationship to our family not established: a son of Tarquinio (b. 1874) or of another Cendron of Villanova is possible.",
+  "bio_it": "Don Attilio Stanislao Cendron, nato a Villanova d'Istrana il 13 gennaio 1914, sacerdote della Società San Paolo e missionario in Colombia. Della stessa generazione dei figli di Giuseppe: la parentela esatta non è accertata.",
+  "bio_en": "Don Attilio Stanislao Cendron, born at Villanova d'Istrana on 13 January 1914, priest of the Società San Paolo and missionary in Colombia. Of the same generation as Giuseppe's children: the exact relationship is not established.",
+  "flags": [
+   "public figure",
+   "relationship unproven"
+  ],
+  "sources": [
+   "S0053"
+  ]
+ },
+ {
+  "id": "I0076",
+  "first": "Ireneo Clemente",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": true,
+  "status": "lead",
+  "title": "Don (diocesan priest)",
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": "year",
+   "year": null,
+   "place": "Villanova d'Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "diocesan directory",
+   "note": null
+  },
+  "death": null,
+  "occupation": "priest: parish priest of Fossalta di Piave; ordained 19 May 1990",
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Living person. Public professional information only (Diocesi di Treviso directory). Born at Villanova d'Istrana; ordained in 1990, so born around 1960-1965: the generation of Pietro's grandchildren. Shares the name Ireno with Pietro's son Ireno (1944-1996): possibly his son — not established. never to be published.",
+  "bio_it": "Don Ireneo Clemente Cendron, sacerdote, nato a Villanova d'Istrana, ordinato il 19 maggio 1990, parroco di Fossalta di Piave (annuario della Diocesi di Treviso). Porta il nome di Ireno, figlio di Pietro: la parentela non è accertata.",
+  "bio_en": "Don Ireneo Clemente Cendron, priest, born at Villanova d'Istrana, ordained on 19 May 1990, parish priest of Fossalta di Piave (Diocese of Treviso directory). He shares the name of Ireno, Pietro's son: the relationship is not established.",
+  "flags": [
+   "living",
+   "public figure",
+   "relationship unproven"
+  ],
+  "sources": [
+   "S0054"
+  ]
+ }
+]

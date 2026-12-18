@@ -1,0 +1,792 @@
+0 HEAD
+1 SOUR LegionBrain-Cendron
+2 VERS 1.0
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @SUBM@
+0 @SUBM@ SUBM
+1 NAME Stefano Cendron
+0 @I0001@ INDI
+1 NAME Pietro /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1909
+2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: VERIFIED
+1 DEAT
+2 DATE 22 AUG 1986
+2 NOTE confidence: VERIFIED
+1 NOTE Pietro Cendron, written Piero in the records, was born on 30 August 1909 at Villanova d'Istrana, son of the farmer Giuseppe Cendron and of Luigia Tessaro of Vedelago. On 22 February 1933 (year XI of the Fascist era) he married at the town h
+1 SOUR @S0040@
+1 SOUR @S0041@
+0 @I0002@ INDI
+1 NAME Arpalice /Sartor/
+1 SEX F
+1 NOTE Candida Sartor, whom the family calls Arpalice, was born on 5 November 1911 (gravestone) and married Pietro Cendron in 1933. The marriage act names her as daughter of Augusto Sartor and of Claudia Lorenzetto of Villanova d'Istrana. They had
+0 @I0003@ INDI
+1 NAME Candida /Sartor/
+1 SEX F
+1 BIRT
+2 DATE 5 NOV 1911
+2 NOTE confidence: VERIFIED
+1 DEAT
+2 DATE 25 AUG 2011
+2 NOTE confidence: VERIFIED
+1 NOTE The same person as Arpalice: the gravestone at Cendon reads Candida, born 5 November 1911, died 25 August 2011.
+1 SOUR @S0040@
+1 SOUR @S0041@
+0 @I0004@ INDI
+1 NAME Guido /Cendron/
+1 _LIVING Y
+1 SEX M
+1 BIRT
+2 DATE ABT 1948
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 NOTE Guido Cendron, born at Istrana on 8 Oct 1948 (owner's statement), son of Pietro and Candida, father of Rossella. Living.
+1 SOUR @S0022@
+0 @I0005@ INDI
+1 NAME Rossella /Cendron/
+1 _LIVING Y
+1 SEX F
+1 NOTE Rossella Cendron, daughter of Guido Cendron and granddaughter of Pietro and Candida (owner's statement). Mayor of Silea since 2025 (secondary web sources, S0019). Living.
+0 @I0006@ INDI
+1 NAME Nicola /Cendron/
+1 _LIVING Y
+1 SEX M
+1 NOTE Nicola Cendron, son of Augusto Cendron and grandson of Pietro and Candida (owner's statement). Journalist (TrevisoToday) from Silea. Living.
+0 @I0007@ INDI
+1 NAME Giacomo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1845
+2 PLAC Monigo, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Parents per narrative: Antonio Cendron and Bona Franchin, married 10 Feb 1836 in Monigo. Kept as the carrier of the documented sobriquet that matches the family's Istrana nickname 'Pitussi' (hypothesis H7). Transcription is secondary: the o
+1 SOUR @S0014@
+1 SOUR @S0024@
+0 @I0008@ INDI
+1 NAME Giuseppe /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1847
+2 PLAC Monigo, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Brother of I0007; the two brothers married two sisters (Emilia and Angela Galliazza). Monigo line; lead only.
+1 SOUR @S0014@
+1 SOUR @S0024@
+0 @I0009@ INDI
+1 NAME Giuseppe /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1891
+2 NOTE confidence: PROBABLE
+1 NOTE Son of Giacomo (I0007) and Emilia Galliazza; married 4 Apr 1918. Alpini in the First World War. His line is the subject of the cendron.eu site. Had a very large family born 1917-1938 in Monigo — a look-alike pattern that must not be confuse
+1 SOUR @S0014@
+1 SOUR @S0024@
+0 @I0010@ INDI
+1 NAME Zuanne /Zendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1792
+2 PLAC Monigo, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Earliest dated record of the sobriquet quoted by cendron.eu. Father: Giacomo Zendron. Monigo line; lead only.
+1 SOUR @S0024@
+0 @I0011@ INDI
+1 NAME Domenico /Cendron/
+1 SEX M
+1 DEAT
+2 DATE ABT 1811
+2 PLAC Paese, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Would have been born about 1756. Berti remarks he may belong to the Monigo family. Lead only.
+0 @I0012@ INDI
+1 NAME Augusto /Cendron/
+1 SEX M
+1 NOTE Vital status, dates and places not stated.
+0 @I0013@ INDI
+1 NAME Evaristo /Cendron/
+1 SEX M
+1 NOTE Stated deceased; no dates known.
+0 @I0014@ INDI
+1 NAME Ilario /Cendron/
+1 SEX M
+1 NOTE Vital status, dates and places not stated.
+0 @I0015@ INDI
+1 NAME Ireno /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 3 SEP 1944
+2 NOTE confidence: VERIFIED
+1 DEAT
+2 DATE 11 OCT 1996
+2 NOTE confidence: VERIFIED
+1 NOTE Spelled IRENO on the gravestone. Son of Pietro and Arpalice/Candida (owner's certain statement).
+1 SOUR @S0028@
+1 SOUR @S0040@
+1 SOUR @S0041@
+0 @I0016@ INDI
+1 NAME Vittoria /Cendron/
+1 SEX F
+1 NOTE Vital status, dates and places not stated.
+0 @I0017@ INDI
+1 NAME Gino /Cendron/
+1 SEX M
+1 NOTE Vital status, dates and places not stated.
+0 @I0018@ INDI
+1 NAME Gabriella /Cendron/
+1 SEX F
+1 NOTE Vital status, dates and places not stated.
+0 @I0019@ INDI
+1 NAME Oliviero /Cendron/
+1 SEX M
+1 NOTE Vital status, dates and places not stated.
+0 @I0020@ INDI
+1 NAME Elena /Cendron/
+1 SEX F
+1 NOTE Vital status, dates and places not stated.
+0 @I0021@ INDI
+1 NAME Paola /Cendron/
+1 SEX F
+1 NOTE Vital status, dates and places not stated.
+0 @I0022@ INDI
+1 NAME Luigi /Cendron/
+1 SEX M
+1 NOTE Vital status, dates and places not stated.
+0 @I0023@ INDI
+1 NAME Roberta /Cendron/
+1 SEX F
+1 NOTE Vital status, dates and places not stated.
+0 @I0024@ INDI
+1 NAME ? /Cendron/
+1 NOTE A fourteenth birth: 'another kid was given birth but deceased within weeks'. Sex, name, year unknown. Birth position in the family unknown.
+0 @I0029@ INDI
+1 NAME Pietro /Cendron/
+1 SEX M
+1 BIRT
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Pietro Cendron born 1910 in Istrana in the public tree of Francesca Bortolanza: son of Guglielmo Cendron and Eugenia Rossi, brother of Candida 1901, Maria 1902, Giovanni 1903, Candida 1904, Giovanni 1909, Teresa 1912, Isacco 1913, Elisa 191
+1 SOUR @S0037@
+0 @I0025@ INDI
+1 NAME Guglielmo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 25 APR 1877
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 NOTE Guglielmo Cendron, born 25 Apr 1877 at Istrana (military-roll index; two public trees), son of Luigi Cendron and Candida Zanatta; husband of Eugenia Rossi. His son Pietro (born 1910) is a different man from our Pietro (born 1909, son of Giu
+1 SOUR @S0037@
+1 SOUR @S0038@
+1 SOUR @S0039@
+0 @I0026@ INDI
+1 NAME Eugenia /Rossi/
+1 SEX F
+1 NOTE Eugenia Rossi, wife of Guglielmo Cendron; parents Bortolo Rossi and Anna Rossi per the public tree. Her son Pietro (born 1910) is not our Pietro (born 1909, son of Giuseppe Cendron).
+1 SOUR @S0037@
+0 @I0027@ INDI
+1 NAME Luigi /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1844
+2 PLAC Santa Bona, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Luigi Cendron, born about 1844 at Santa Bona, married at Villanova d'Istrana; wife Candida Zanatta; sons Eugenio (1876) and Guglielmo (1877) born at Istrana (military-roll index). Branch of the same nickname ('Pitussi'); exact link to our l
+1 SOUR @S0038@
+0 @I0028@ INDI
+1 NAME Candida /Zanata/
+1 SEX F
+1 NOTE Wife of Luigi Cendron. The given name Candida recurs in this family (her, two granddaughters born 1901 and 1904, and the name on Pietro's wife's gravestone).
+1 SOUR @S0037@
+1 SOUR @S0038@
+0 @I0033@ INDI
+1 NAME Eugenio /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 30 JAN 1876
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Son of Luigi Cendron (I0027) and Candida Zanata (I0028) per the roll and two public trees. Brother of Guglielmo (I0025).
+1 SOUR @S0039@
+0 @I0034@ INDI
+1 NAME Olivo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1876
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Olivo Cendron, born 12 Dec 1876 at Istrana, farmer, son of Sante Cendron and Adriana Rizzato (military-roll index). Spouse and children not known. Not the father of our Pietro (the marriage act of 1933 names Giuseppe).
+1 SOUR @S0039@
+0 @I0035@ INDI
+1 NAME Amedeo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1879
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Amedeo Cendron, born 24 Mar 1879 at Istrana, farmer, son of Santo Cendron and Andreanna Rizzato (military-roll index). Spouse and children not known. Not the father of our Pietro (the marriage act of 1933 names Giuseppe).
+1 SOUR @S0039@
+0 @I0036@ INDI
+1 NAME Angelo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 29 MAY 1878
+2 PLAC Villorba, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Villorba line.
+1 SOUR @S0039@
+0 @I0037@ INDI
+1 NAME Giuseppe /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1879
+2 PLAC Villorba, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Villorba line.
+1 SOUR @S0039@
+0 @I0038@ INDI
+1 NAME Ettore /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 24 APR 1879
+2 PLAC Paese, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Paese line; brother of Luigi (I0040).
+1 SOUR @S0039@
+0 @I0039@ INDI
+1 NAME Umberto /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1880
+2 PLAC Treviso, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Treviso city line.
+1 SOUR @S0039@
+0 @I0040@ INDI
+1 NAME Luigi /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 30 APR 1875
+2 PLAC Paese, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Paese line; brother of Ettore (I0038).
+1 SOUR @S0039@
+0 @I0041@ INDI
+1 NAME Sante /Cendron/
+1 SEX M
+1 NOTE Father of the conscript Olivo (I0034); known from the roll index only.
+0 @I0042@ INDI
+1 NAME Santo /Cendron/
+1 SEX M
+1 NOTE Father of the conscript Amedeo (I0035); known from the roll index only. Sante and Santo may be brothers (wives Adriana and Andreanna Rizzato may be sisters): not shown.
+0 @I0043@ INDI
+1 NAME Carlo /Cendron/
+1 SEX M
+1 NOTE Istrana farmer's family in the civil index 1892-1902: children Matilde (b. 1892), Riccardo (b. 1895), Virginio (b. 1897), Angelo (b. 1898), Agnese (b. 1902) (S0045). Relation to our family unknown.
+0 @I0044@ INDI
+1 NAME Angela /Borsato/
+1 SEX F
+1 NOTE Wife of Carlo Cendron of Istrana; five children in the civil index 1892-1902 (S0045).
+0 @I0045@ INDI
+1 NAME Giovanni /Cendron/
+1 SEX M
+1 NOTE Istrana; father of Agnese Cendron (1885-1901) per the death index (S0045).
+0 @I0046@ INDI
+1 NAME Giuseppe /Cendron/
+1 SEX M
+1 BIRT
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 OCCU contadino
+1 NOTE Giuseppe Cendron, farmer of Istrana, born before 1881, son of Michele Cendron and Veneranda Rizzato. In January 1902 his banns with Luigia Tessaro of Vedelago were published; she was under age, daughter of Pietro and Teresa Armatore, and th
+1 SOUR @S0049@
+0 @I0047@ INDI
+1 NAME Luigia /Tessaro/
+1 SEX F
+1 BIRT
+2 PLAC Vedelago, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 OCCU contadina
+1 NOTE Luigia Tessaro was born at Vedelago between 1881 and 1885, daughter of the farmers Pietro Tessaro and Teresa Armatore. In 1902 she married Giuseppe Cendron of Istrana. She had died before February 1933, when her son Pietro married.
+1 SOUR @S0049@
+0 @I0048@ INDI
+1 NAME Augusto /Sartor/
+1 SEX M
+1 NOTE Father of Candida Sartor (I0002/I0003) per the marriage act of 1933 (S0046). Not yet linked to the Sartor families of Istrana in the index.
+0 @I0049@ INDI
+1 NAME Claudia /Lorenzetto/
+1 SEX F
+1 NOTE Mother of Candida Sartor per the marriage act of 1933 (S0046). Istrana Lorenzetto families exist in the index (Angelo x Margherita Pozzobon; Cesare b. 1892): not yet linked.
+0 @I0050@ INDI
+1 NAME Michele /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1829
+2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadino
+1 NOTE Michele Cendron, farmer of Istrana: father of Anna (1868), Tarquinio (1874) and Giuseppe, husband of Veneranda Rizzato. A public tree gives him as born in 1829 at Villanova d'Istrana, son of Francesco Cendron and Maria Maggiolo: not yet pro
+1 SOUR @S0037@
+1 SOUR @S0045@
+0 @I0051@ INDI
+1 NAME Veneranda /Rizzato/
+1 SEX F
+1 OCCU contadina
+1 NOTE Veneranda Rizzato, wife of Michele Cendron and mother of Anna, Tarquinio and Giuseppe. Born in 1831 or in 1851 according to the public tree; alive in January 1902.
+1 SOUR @S0037@
+0 @I0052@ INDI
+1 NAME Pietro /Tessaro/
+1 SEX M
+1 OCCU contadino
+1 NOTE Pietro Tessaro, farmer of Vedelago, son of Luigi Tessaro and Marianna Antonello. He married Teresa Armatore on 27 February 1873 at Vedelago (civil index). Father of Luigia, Maria and Marianna.
+0 @I0053@ INDI
+1 NAME Teresa /Armatore/
+1 SEX F
+1 BIRT
+2 DATE 16 AUG 1851
+2 PLAC Albaredo (frazione di Vedelago), Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU contadina
+1 NOTE Teresa Armatore was born on 16 August 1851 at Albaredo di Vedelago, daughter of Antonio Armatore and Angela Favaro. She married Pietro Tessaro on 27 February 1873. Her sister Maria married Angelo Bordignon in 1882.
+1 SOUR @S0050@
+0 @I0054@ INDI
+1 NAME Luigi /Tessaro/
+1 SEX M
+1 NOTE Father of Pietro Tessaro (I0052) per the marriage index entry of 1873 (S0050). Nothing else known.
+0 @I0055@ INDI
+1 NAME Marianna /Antonello/
+1 SEX F
+1 NOTE Mother of Pietro Tessaro (I0052) per the marriage index entry of 1873 (S0050).
+0 @I0056@ INDI
+1 NAME Antonio /Armatore/
+1 SEX M
+1 BIRT
+2 PLAC Treviso, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 DEAT
+2 DATE 17 NOV 1890
+2 PLAC Vedelago, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Antonio Armatore, born at Treviso in 1826, husband of Angela Favaro, father of Teresa (1851) and Maria (1856); died at Vedelago on 17 November 1890.
+1 SOUR @S0050@
+0 @I0057@ INDI
+1 NAME Angela /Favaro/
+1 SEX F
+1 NOTE Mother of Teresa Armatore (I0053) per her marriage entry (S0050).
+0 @I0058@ INDI
+1 NAME Maria /Armatore/
+1 SEX F
+1 BIRT
+2 DATE ABT 1856
+2 PLAC Albaredo (frazione di Vedelago), Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Sister of Teresa Armatore; married Angelo Bordignon on 19 January 1882 (S0050).
+1 SOUR @S0050@
+0 @I0059@ INDI
+1 NAME Marianna /Tessaro/
+1 SEX F
+1 NOTE Daughter of Pietro Tessaro and Teresa Armatore (S0050: index entry as parent of Marianna Tessaro). Sister of Luigia (I0047); dates not read yet.
+0 @I0060@ INDI
+1 NAME Maria /Tessaro/
+1 SEX F
+1 NOTE Daughter of Pietro Tessaro and Teresa Armatore (S0050). Sister of Luigia (I0047); dates not read yet.
+0 @I0061@ INDI
+1 NAME Anna /Cendron/
+1 SEX F
+1 BIRT
+2 DATE ABT 1868
+2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Anna Cendron, daughter of Michele and Veneranda, born in 1868 at Villanova d'Istrana; married Ferdinando Marcon on 14 July 1889. Sister of Giuseppe.
+1 SOUR @S0045@
+0 @I0062@ INDI
+1 NAME Tarquinio /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1874
+2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 NOTE Tarquinio Cendron, son of Michele and Veneranda, born in 1874 at Villanova d'Istrana; married Eugenia Cavallin on 24 May 1897. Brother of Giuseppe.
+1 SOUR @S0045@
+0 @I0063@ INDI
+1 NAME Francesco /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1787
+2 NOTE confidence: POSSIBLE
+1 DEAT
+2 DATE ABT 1859
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree (mariludarkene): Francesco Cendron 1787-1859, husband of Maria Maggiolo, father of Olivo 1808, Giuseppe 1813, Santo 1815, Sante 1820, Francesco detto Petusso 1821, Bonifacio 1824, Giovanna 1828, Michele 1829; son of Sante Cendro
+1 SOUR @S0037@
+0 @I0064@ INDI
+1 NAME Maria /Maggiolo/
+1 SEX F
+1 BIRT
+2 DATE ABT 1789
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree: Maria Maggiolo 1789-, wife of Francesco Cendron, daughter of Francesco Maggiolo and Giovanna Olivasso. No record seen yet.
+1 SOUR @S0037@
+0 @I0065@ INDI
+1 NAME Sante /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1754
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree: Sante Cendron 1754-, husband of Mattea Zanon, father of Francesco (1787). Not the Sante Cendron who was father of the conscript Olivo (I0041).
+1 SOUR @S0037@
+0 @I0066@ INDI
+1 NAME Mattea /Zanon/
+1 SEX F
+1 NOTE Public tree: wife of Sante Cendron (1754), mother of Francesco (1787). No record seen yet.
+0 @I0067@ INDI
+1 NAME Francesco /Maggiolo/
+1 SEX M
+1 NOTE Public tree: father of Maria Maggiolo (1789). No record seen yet.
+0 @I0068@ INDI
+1 NAME Giovanna /Olivasso/
+1 SEX F
+1 NOTE Public tree: mother of Maria Maggiolo (1789). No record seen yet.
+0 @I0069@ INDI
+1 NAME Olivo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1719
+2 NOTE confidence: POSSIBLE
+1 DEAT
+2 DATE ABT 1754
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree: Olivo Cendron 1719-1754, husband of Domenica Giurato (died 1768), father of Sante (1754). No record seen: parish registers only.
+1 SOUR @S0037@
+0 @I0070@ INDI
+1 NAME Domenica /Giurato/
+1 SEX F
+1 DEAT
+2 DATE ABT 1768
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree: wife of Olivo Cendron, died 1768. No record seen.
+0 @I0071@ INDI
+1 NAME Angelo /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1692
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree: Angelo (Anzolo) Cendron 1692-?, husband of Maddalena (1696- circa 1756), father of Olivo (1719). Son of Leonardo Cendron and Angela: the tree itself marks this as uncertain. No record seen.
+1 SOUR @S0037@
+0 @I0072@ INDI
+1 NAME Maddalena //
+1 SEX F
+1 BIRT
+2 DATE ABT 1696
+2 NOTE confidence: POSSIBLE
+1 DEAT
+2 DATE ABT 1756
+2 NOTE confidence: POSSIBLE
+1 NOTE Public tree: Maddalena 1696-circa 1756, wife of Angelo Cendron; surname not given in the tree. No record seen.
+1 SOUR @S0037@
+0 @I0073@ INDI
+1 NAME Leonardo /Cendron/
+1 SEX M
+1 NOTE Public tree: Leonardo Cendron, husband of Angela, father of Angelo (1692) — marked uncertain in the tree itself. The earliest Cendron it names. No record seen.
+0 @I0074@ INDI
+1 NAME Angela //
+1 SEX F
+1 NOTE Public tree: wife of Leonardo Cendron; surname not given. Uncertain in the tree. No record seen.
+0 @I0075@ INDI
+1 NAME Attilio Stanislao /Cendron/
+1 SEX M
+1 BIRT
+2 DATE 13 JAN 1914
+2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU priest, missionary in Colombia (Società San Paolo)
+1 NOTE Don Attilio Stanislao Cendron, born at Villanova d'Istrana on 13 January 1914, priest of the Società San Paolo and missionary in Colombia. Of the same generation as Giuseppe's children: the exact relationship is not established.
+1 SOUR @S0053@
+0 @I0076@ INDI
+1 NAME Ireneo Clemente /Cendron/
+1 _LIVING Y
+1 SEX M
+1 BIRT
+2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 OCCU priest: parish priest of Fossalta di Piave; ordained 19 May 1990
+1 NOTE Don Ireneo Clemente Cendron, priest, born at Villanova d'Istrana, ordained on 19 May 1990, parish priest of Fossalta di Piave (Diocese of Treviso directory). He shares the name of Ireno, Pietro's son: the relationship is not established.
+1 SOUR @S0054@
+0 @F0001@ FAM
+1 HUSB @I0001@
+1 WIFE @I0002@
+1 CHIL @I0012@
+1 CHIL @I0013@
+1 CHIL @I0014@
+1 CHIL @I0015@
+1 CHIL @I0016@
+1 CHIL @I0017@
+1 CHIL @I0018@
+1 CHIL @I0019@
+1 CHIL @I0020@
+1 CHIL @I0021@
+1 CHIL @I0022@
+1 CHIL @I0023@
+1 CHIL @I0024@
+1 CHIL @I0004@
+1 MARR
+2 DATE 22 FEB 1933
+2 PLAC Istrana, Treviso, Veneto, Italia
+0 @F0002@ FAM
+1 HUSB @I0046@
+1 WIFE @I0047@
+1 CHIL @I0001@
+1 MARR
+2 DATE 18 JAN 1902
+2 PLAC Istrana, Treviso, Veneto, Italia
+0 @F0003@ FAM
+1 HUSB @I0052@
+1 WIFE @I0053@
+1 CHIL @I0047@
+1 CHIL @I0059@
+1 CHIL @I0060@
+1 MARR
+2 DATE 27 FEB 1873
+2 PLAC Vedelago, Treviso, Veneto, Italia
+0 @F0004@ FAM
+1 HUSB @I0054@
+1 WIFE @I0055@
+1 CHIL @I0052@
+1 NOTE From the typed index (S0050) and the banns of 1902 (S0049); images not yet read. (confidence: STRONGLY SUPPORTED)
+0 @F0005@ FAM
+1 HUSB @I0056@
+1 WIFE @I0057@
+1 CHIL @I0053@
+1 CHIL @I0058@
+1 NOTE From the typed index (S0050) and the banns of 1902 (S0049); images not yet read. (confidence: STRONGLY SUPPORTED)
+0 @F0006@ FAM
+1 HUSB @I0050@
+1 WIFE @I0051@
+1 CHIL @I0061@
+1 CHIL @I0062@
+1 CHIL @I0046@
+1 NOTE Michele Cendron x Veneranda Rizzato: three children named in records; no marriage record online (before 1871: parish only). (confidence: STRONGLY SUPPORTED)
+0 @F0007@ FAM
+1 HUSB @I0063@
+1 WIFE @I0064@
+1 CHIL @I0050@
+1 NOTE Public tree only: Francesco Cendron x Maria Maggiolo; other children per the tree: Olivo 1808, Giuseppe 1813, Santo 1815, Sante 1820, Francesco 1821, Bonifacio 1824, Giovanna 1828. (confidence: POSSIBLE)
+0 @F0008@ FAM
+1 HUSB @I0065@
+1 WIFE @I0066@
+1 CHIL @I0063@
+1 NOTE Public tree only: Sante Cendron (1754) x Mattea Zanon, parents of Francesco (1787). (confidence: POSSIBLE)
+0 @F0009@ FAM
+1 HUSB @I0067@
+1 WIFE @I0068@
+1 CHIL @I0064@
+1 NOTE Public tree only. (confidence: POSSIBLE)
+0 @F0010@ FAM
+1 HUSB @I0069@
+1 WIFE @I0070@
+1 CHIL @I0065@
+1 NOTE Public tree only: Olivo Cendron x Domenica Giurato. (confidence: POSSIBLE)
+0 @F0011@ FAM
+1 HUSB @I0071@
+1 WIFE @I0072@
+1 CHIL @I0069@
+1 NOTE Public tree only: Angelo (Anzolo) Cendron x Maddalena. (confidence: POSSIBLE)
+0 @F0012@ FAM
+1 HUSB @I0073@
+1 WIFE @I0074@
+1 CHIL @I0071@
+1 NOTE Public tree only, uncertain in the tree itself: Leonardo Cendron x Angela. (confidence: POSSIBLE)
+0 @S0001@ SOUR
+1 TITL Richiesta certificazione di stato civile relativa ad atti formati da oltre un secolo
+1 NOTE URL: https://www.comune.silea.tv.it/home/servizi/servizio/Servizio-7.html
+0 @S0002@ SOUR
+1 TITL CENDON Santi Vittore e Corona martiri — Annuario
+1 NOTE URL: https://www.diocesitv.it/wd-annuario-enti/vicariato-di-monastier-818/cendon-santi-vittore-e-corona-martiri-144/
+0 @S0003@ SOUR
+1 TITL Archivio di Stato di Treviso — archive page
+1 NOTE URL: https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-treviso/
+0 @S0004@ SOUR
+1 TITL Portale Antenati — registry search, archive 259 (Treviso)
+1 NOTE URL: https://antenati.cultura.gov.it/search-registry/?archivio=259&descrizione=Archivio+di+Stato+di+Treviso&lang=it
+0 @S0005@ SOUR
+1 TITL Silea, Treviso, Veneto, Italy Genealogy
+1 NOTE URL: https://www.familysearch.org/en/wiki/Silea,_Treviso,_Veneto,_Italy_Genealogy
+0 @S0006@ SOUR
+1 TITL Italy, Treviso, Treviso, Civil Registration (Tribunale), 1871-1941
+1 NOTE URL: https://www.familysearch.org/search/collection/1947831
+0 @S0007@ SOUR
+1 TITL Italia, Treviso, Melma. Stato civile, Tribunale: 1900-1934
+1 NOTE URL: https://www.familysearch.org/en/search/catalog/1932147
+0 @S0008@ SOUR
+1 TITL Italia, Treviso, Cendon. Stato civile 1812-1815
+1 NOTE URL: https://www.familysearch.org/en/search/catalog/1948552
+0 @S0009@ SOUR
+1 TITL Italia, Treviso, Melma. Stato civile 1806-1815
+1 NOTE URL: https://www.familysearch.org/en/search/catalog/2478760
+0 @S0010@ SOUR
+1 TITL Italia, Treviso, Silea. Stato civile, Tribunale: 1806-1815
+1 NOTE URL: https://www.familysearch.org/search/catalog/2442663
+0 @S0011@ SOUR
+1 TITL Italia, Treviso, Silea. Stato civile 1806-1815
+1 NOTE URL: https://www.familysearch.org/en/search/catalog/1948624
+0 @S0012@ SOUR
+1 TITL Ecclesiae Venetae — diocesi di Treviso, elenco parrocchie (record 93: 'Parrocchia di Cendon, sec. XIX - sec. XX')
+1 NOTE URL: https://siusa-archivi.cultura.gov.it/cgi-bin/pagina.pl?TipoPag=comparc&Chiave=403970&RicProgetto=ev
+0 @S0013@ SOUR
+1 TITL Portale Archivi Nazionali — home and 'Ricerca per nome'
+1 NOTE URL: https://archivinazionali.cultura.gov.it/it/ricerca-per-nomi
+0 @S0014@ SOUR
+1 TITL Cendron (Pitusséti) — Famiglie d'altri tempi
+1 NOTE URL: http://marianoberti.it/index.php/famiglie-d-altri-tempi/44-cendron-pitusseti
+0 @S0015@ SOUR
+1 TITL ItalianParishRecords.org — Treviso
+1 NOTE URL: https://www.italianparishrecords.org/search-by-region/veneto/treviso
+0 @S0016@ SOUR
+1 TITL cimitero di Cendon — OpenStreetMap object
+1 NOTE URL: https://www.openstreetmap.org/way/184905970
+0 @S0017@ SOUR
+1 TITL Portale per le ricerche genealogiche in area trevigiana e veneta
+1 NOTE URL: http://ricerchegenealogiche.archiviodistatotreviso.beniculturali.it/
+0 @S0018@ SOUR
+1 TITL Archivio di Stato di Treviso — website
+1 NOTE URL: http://www.archiviodistatotreviso.beniculturali.it/
+0 @S0019@ SOUR
+1 TITL Public figures named Cendron in Silea (search snippets)
+1 NOTE URL: https://politici.openpolis.it/comune/silea/3584
+0 @S0020@ SOUR
+1 TITL Melma renamed Silea (search snippets)
+1 NOTE URL: https://www.comune.silea.tv.it/home/vivere/Territorio/territorio.html
+0 @S0021@ SOUR
+1 TITL Comune di Silea — Monografie
+1 NOTE URL: https://www.comune.silea.tv.it/home/vivere/Territorio/pubblicazioni/Monografie.html
+0 @S0022@ SOUR
+1 TITL Switch Luce e Gas ripensamento padre (vault note)
+1 NOTE URL: vault://00-Inbox/Switch Luce e Gas ripensamento padre.md
+0 @S0023@ SOUR
+1 TITL Italia, Treviso, Sant'Elena. Stato civile 1812-1815
+1 NOTE URL: https://www.familysearch.org/en/search/catalog/1948631
+0 @S0024@ SOUR
+1 TITL Famiglia Cendron — Storia
+1 NOTE URL: https://www.cendron.eu/pg002.html
+0 @S0025@ SOUR
+1 TITL Antenati di Francesco Cendron — family tree (Legacy 9.0 export, created 16 Sep 2018)
+1 NOTE URL: https://www.cendron.eu/albero/index.htm
+0 @S0026@ SOUR
+1 TITL CENDRON: origin of last name and genealogy
+1 NOTE URL: https://en.geneanet.org/genealogy/cendron/CENDRON
+0 @S0027@ SOUR
+1 TITL Istrana Genealogy Resources and Vital Records
+1 NOTE URL: https://forebears.io/italy/veneto/province-of-treviso/istrana
+0 @S0028@ SOUR
+1 TITL Oral family history given by Stefano Cendron
+1 NOTE URL: vault://100-Cendron Family History/Project Brief (verbatim, 18 Dec 2026).md
+0 @S0029@ SOUR
+1 TITL Famiglie d'altri tempi — index
+1 NOTE URL: http://marianoberti.it/index.php/famiglie-d-altri-tempi
+0 @S0030@ SOUR
+1 TITL Istrana, il mercato compie cent'anni
+1 NOTE URL: https://www.ilgazzettino.it/nordest/treviso/mercato_settimanale_centenario_istrana_storia_famiglia_basso_chi_sono_cosa_e_successo-7245820.html
+0 @S0031@ SOUR
+1 TITL Cendron — Ancestry search
+1 NOTE URL: https://www.ancestry.com.au/search/categories/42/?name=_Cendron&name_x=1_1
+0 @S0032@ SOUR
+1 TITL Oral family history: children of Pietro and Arpalice; parentage of Rossella and Nicola Cendron
+1 NOTE URL: vault://100-Cendron Family History/research/Verbatim — Family statements (18 Dec 2026).md
+0 @S0033@ SOUR
+1 TITL Follow-up steers by Stefano Cendron (Discord, 18 Dec 2026)
+1 NOTE URL: vault://100-Cendron Family History/research/Verbatim — Family statements (18 Dec 2026).md
+0 @S0034@ SOUR
+1 TITL Project owner: the family relationships are certain ('absolutely sure cause they're my family'); FamilySearch verification e-mail not received; registered on Geneanet
+1 NOTE URL: vault://100-Cendron Family History/research/Verbatim — Family statements (18 Dec 2026).md
+0 @S0035@ SOUR
+1 TITL Lapidi cimiteriali di Cendon di Treviso (cemetery index 7070480) — names filtered: CENDRON
+1 NOTE URL: https://en.geneanet.org/cemetery/view/7070480/persons/?individu_filter=CENDRON
+0 @S0036@ SOUR
+1 TITL Lapidi cimiteriali di Silea (cemetery indexes 7072341, 7072770, 7073026) — names filtered: CENDRON
+1 NOTE URL: https://en.geneanet.org/cemetery/view/7072770/persons/?individu_filter=CENDRON
+0 @S0037@ SOUR
+1 TITL Public family tree 'mariludarkene' (Francesca BORTOLANZA) — Cendron of Istrana
+1 NOTE URL: https://gw.geneanet.org/mariludarkene?lang=en&n=cendron&p=giovanni
+0 @S0038@ SOUR
+1 TITL Public family tree 'samina60' (Daniela THOMAS) — Luigi Cendron and Candida Zanata
+1 NOTE URL: https://gw.geneanet.org/samina60?lang=en&n=cendron&p=luigi
+0 @S0039@ SOUR
+1 TITL Ruoli Matricolari 1874-1880 (collaborative index 98216) — Cendron entries
+1 NOTE URL: https://en.geneanet.org/collaborative-indexes/view/98216/10337
+0 @S0040@ SOUR
+1 TITL Photograph of the family gravestone, cemetery of Cendon (Pietro, Ireno, Candida)
+1 NOTE URL: vault://100-Cendron Family History/private-archive/photographs/Cendon cemetery - grave of Pietro, Ireno and Candida Cendron (photo Stefano Cendron, 18 Dec 2026).png
+0 @S0041@ SOUR
+1 TITL Geneanet cemetery index entries pasted by the owner (indexer gcaligiuri)
+1 NOTE URL: vault://100-Cendron Family History/research/Verbatim — Family statements (18 Dec 2026).md
+0 @S0042@ SOUR
+1 TITL Comune di Silea — Ufficio servizi cimiteriali
+1 NOTE URL: https://www.comune.silea.tv.it/home/amministrazione/uffici/Ufficio-25.html
+0 @S0043@ SOUR
+1 TITL FamilySearch — Historical Record Search, surname Cendron (logged-in tablet session)
+1 NOTE URL: https://www.familysearch.org/search/record/results?count=50&query=%2Bsurname%3A%22cendron%22&lang=en
+0 @S0044@ SOUR
+1 TITL FamilySearch — Family Tree Search, surname Cendron
+1 NOTE URL: https://www.familysearch.org/search/tree/results?count=50&query=%2Bsurname%3A%22cendron%22&lang=en
+0 @S0045@ SOUR
+1 TITL FamilySearch — Historical Record Search, Italy, Treviso, Treviso, Civil Registration (Tribunale), 1871-1941: Cendron by place and date window
+1 NOTE URL: https://www.familysearch.org/search/record/results?count=100&q.surname=Cendron&q.birthLikeDate.from=1900&q.birthLikeDate.to=1920&q.birthLikePlace=Istrana%2C%20Treviso%2C%20Italy&lang=en
+0 @S0046@ SOUR
+1 TITL Istrana, Matrimoni 1926, 1931-1935 (Tribunale di Treviso) — atto di matrimonio no. 7, Cendron Pietro x Sartor Candida
+1 NOTE URL: https://www.familysearch.org/search/image/index?owc=M8JP-MWL%3A248106201%2C248156101&wc=M8JP-MWL%3A248106201%2C248156101&cc=1947831&lang=en
+0 @S0047@ SOUR
+1 TITL Owner's copies of the marriage record: two images sent in Discord (messages 1583380457922498572)
+0 @S0048@ SOUR
+1 TITL Istrana, Matrimoni 1927-1930 (Tribunale di Treviso) — names in the left margins
+1 NOTE URL: https://www.familysearch.org/search/image/index?owc=M8JP-8NL%3A248106201%2C248176401&wc=M8JP-8NL%3A248106201%2C248176401&cc=1947831&lang=en
+0 @S0049@ SOUR
+1 TITL Istrana, Pubblicazioni 1902-1906 (Tribunale di Treviso) — banns no. 4: Cendron Giuseppe x Tessaro Luigia
+1 NOTE URL: https://www.familysearch.org/ark:/61903/3:1:33S7-LBHV-9M71?cc=1947831&wc=M8JP-JMS%3A248106201%2C248191301&lang=en
+0 @S0050@ SOUR
+1 TITL FamilySearch index, Treviso civil registration 1871-1941: Tessaro, Tesiaro, Armatore (Vedelago)
+1 NOTE URL: https://www.familysearch.org/search/record/results?count=50&f.collectionId=1947831&lang=en&q.surname=Armatore
+0 @S0051@ SOUR
+1 TITL FamilySearch — Italy, Treviso, Civil Registration (State Archive), 1806-1815: Istrana (Nati, Matrimoni, Morti and indexes) and Santa Bona (Nati, Morti 1812-1815)
+1 NOTE URL: https://www.familysearch.org/ark:/61903/3:1:33SQ-GRYR-SV14?cc=1928857&wc=M66D-JPP%3A223296801%2C223143501&lang=en
+0 @S0052@ SOUR
+1 TITL Portale Antenati — search for the registers of Istrana (Archivio di Stato di Treviso)
+1 NOTE URL: https://antenati.cultura.gov.it/search-registry/?archivio=259&descrizione=Istrana&lang=it
+0 @S0053@ SOUR
+1 TITL Società San Paolo — necrology of Don Attilio Stanislao Cendron (in Spanish)
+1 NOTE URL: https://paulus.net/index.php?Itemid=2277&catid=84&id=2318%3Acendron&lang=es&option=com_content&view=article
+0 @S0054@ SOUR
+1 TITL Diocesi di Treviso — annuario: Rev. Don Ireneo Clemente Cendron
+1 NOTE URL: https://www.diocesitv.it/wd-annuario-persone/ireneo-clemente-cendron-543/
+0 @S0055@ SOUR
+1 TITL Antenati Italiani — origin and history of the surname Cendron
+1 NOTE URL: https://www.antenati-italiani.org/en/surnames/6594-cendron
+0 @S0056@ SOUR
+1 TITL La Guerra all'orizzonte — Istrana: la battaglia aerea del 26 dicembre 1917
+1 NOTE URL: https://www.guerra-allorizzonte.it/Orizzonte/istrana.html
+0 @S0057@ SOUR
+1 TITL Geneanet — origine du nom CENDRE (J. Tosti): the derivative Cendron
+1 NOTE URL: https://www.geneanet.org/nom-de-famille/CENDRE
+0 @S0058@ SOUR
+1 TITL Wikipedia (it) — Cendon: origin of the place name
+1 NOTE URL: https://it.wikipedia.org/wiki/Cendon
+0 @S0059@ SOUR
+1 TITL Heraldry Institute — etymology of the surname ZENDRON
+1 NOTE URL: https://www.heraldrysinstitute.com/lang/en/origine/idc/Zendron/
+0 @S0060@ SOUR
+1 TITL Cognomix — distribution of the surname Cendron in Italy
+1 NOTE URL: https://www.cognomix.it/mappe-dei-cognomi-italiani/CENDRON
+0 @S0061@ SOUR
+1 TITL Cahiers du Val de Bargis — généalogie des familles Cendre et Cendron (Nièvre)
+1 NOTE URL: http://cahiersduvaldebargis.free.fr/cendronneries.html
+0 TRLR
