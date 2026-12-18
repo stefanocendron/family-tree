@@ -3,7 +3,7 @@
   'use strict';
   var ALIAS = { I0002: 'I0003' };
   var PEOPLE = [], BY = {}, EVENTS = [], SOURCES = {}, CONTENT = {}, lang = localStorage.getItem('cfh-lang') || 'it';
-  var NW = 152, NH = 46, SP = 12, GAP = 16, ROW = 96;
+  var NW = 172, NH = 50, SP = 12, GAP = 18, ROW = 104;
   var view = { k: 1, tx: 0, ty: 0 }, rootId = 'I0001', selId = null, hl = {}, highlights = [], suppressClick = false, collapsed = {}, popId = null;
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
@@ -21,6 +21,7 @@
     if (!p.first || p.first === '?') return l === 'en' ? 'Unnamed infant' : 'Neonato/a sconosciuto';
     return (p.first || '') + (p.surname ? ' ' + p.surname : (l === 'en' ? ' (surname unknown)' : ' (cognome sconosciuto)'));
   }
+  function shortName(p) { if (!p.first || p.first === '?') return fullName(p, lang); return (p.first + ' ' + (p.surname || '')).trim(); }
   function confClass(p) {
     if (p.living) return 'living';
     var c = p.birth && p.birth.confidence;
@@ -68,20 +69,19 @@
     var p = P(id); if (!p) return;
     var g = svgEl('g', { 'class': 'node c-' + confClass(p) + (id === selId ? ' sel' : '') + (hl[id] ? ' hl' : ''), transform: 'translate(' + x + ',' + y + ')', 'data-id': id }, parent);
     svgEl('rect', { width: NW, height: NH, rx: 6 }, g);
-    var nm = fullName(p, lang); if (nm.length > 23) nm = nm.slice(0, 22) + '…';
-    var t1 = svgEl('text', { x: NW / 2, y: 20, 'text-anchor': 'middle', 'class': 'nm' }, g); t1.textContent = nm;
-    var t2 = svgEl('text', { x: NW / 2, y: 36, 'text-anchor': 'middle', 'class': 'yr' }, g); t2.textContent = years(p) + (p.living ? '' : '');
-    if (id === 'I0003') { t1.textContent = lang === 'en' ? 'Candida Sartor (Arpalice)' : 'Candida Sartor (Arpalice)'; }
+    var nm = p.id === 'I0003' ? 'Candida Sartor' : shortName(p); if (nm.length > 24) nm = nm.slice(0, 23) + '…';
+    var t1 = svgEl('text', { x: NW / 2, y: 21, 'text-anchor': 'middle', 'class': 'nm' }, g); t1.textContent = nm;
+    var t2 = svgEl('text', { x: NW / 2, y: 39, 'text-anchor': 'middle', 'class': 'yr' }, g); t2.textContent = years(p) + (p.living ? '' : '');
   }
-  function drawCouple(parent, n) {
+  function drawCouple(parent, n, self) {
     var y = n.depth * ROW, ya, yb;
     if (n.b) { ya = n.cx - NW - SP / 2; yb = n.cx + SP / 2; svgEl('line', { x1: ya + NW, y1: y + NH / 2, x2: yb, y2: y + NH / 2, 'class': 'edge' }, parent); }
     else ya = n.cx - NW / 2;
-    drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y);
+    if (self !== false) { drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y); }
     if (n.kidsCount) { var tg = svgEl('g', { 'class': 'tgl', transform: 'translate(' + n.cx + ',' + (n.depth < 0 ? y - 27 : y + NH + 27) + ')', 'data-key': n.key, 'data-x': n.cx, 'data-y': (n.depth < 0 ? y - 27 : y + NH + 27) }, parent); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = collapsed[n.key] ? '+' : '\u2212'; }
     n.sub.forEach(function (m) {
       var x1 = n.cx, x2 = m.cx, y1 = n.depth < 0 ? y : y + NH, y2 = m.depth < 0 ? m.depth * ROW + NH : m.depth * ROW, key = [n.a, m.a].sort().join('|');
-      svgEl('line', { x1: x1, y1: y1, x2: x2, y2: y2, 'class': 'edge' + (highlights.indexOf(key) >= 0 ? ' hl' : '') }, parent);
+      var my = (y1 + y2) / 2; svgEl('path', { d: 'M' + x1 + ' ' + y1 + 'V' + my + 'H' + x2 + 'V' + y2, 'class': 'edge' + (highlights.indexOf(key) >= 0 ? ' hl' : '') }, parent);
       drawCouple(parent, m);
     });
   }
@@ -89,10 +89,10 @@
     var g = $('#tg'); while (g.firstChild) g.removeChild(g.firstChild);
     var a = rootId, b = firstSpouseOf(a, null);
     var up = layout(a, b, 0, -1), down = layout(a, b, 0, 1);
-    var w = Math.max(up.w, down.w); place(up, 0); place(down, 0);
+    var w = Math.max(up.w, down.w); place(up, (w - up.w) / 2); place(down, (w - down.w) / 2);
     var depthUp = 0; (function m(n) { depthUp = Math.min(depthUp, n.depth); n.sub.forEach(m); })(up);
     var depthDown = 0; (function m(n) { depthDown = Math.max(depthDown, n.depth); n.sub.forEach(m); })(down);
-    drawCouple(g, up); drawCouple(g, down);
+    drawCouple(g, up, true); drawCouple(g, down, false);
     return { w: w, h: (depthDown - depthUp + 1) * ROW, top: depthUp * ROW };
   }
   function applyView() { $('#tg').setAttribute('transform', 'translate(' + view.tx + ',' + view.ty + ') scale(' + view.k + ')'); var sc = Math.max(1, Math.min(4, 1 / view.k)); $$('.tgl', $('#tree')).forEach(function (g) { g.setAttribute('transform', 'translate(' + g.getAttribute('data-x') + ',' + g.getAttribute('data-y') + ') scale(' + sc + ')'); }); }
@@ -100,7 +100,7 @@
     var holder = $('#tree-holder'), W = holder.clientWidth, H = holder.clientHeight;
     var k = Math.min(W / (box.w + 40), H / (box.h + 40), 1.4); view.k = k; view.tx = (W - box.w * k) / 2; view.ty = -box.top * k + (H - box.h * k) / 2; applyView();
   }
-  function drawTree() { var box = renderTree(); if (!drawTree.fitted) { fitTree(box); drawTree.fitted = true; } else applyView(); }
+  function drawTree() { var box = renderTree(); if (!drawTree.fitted) { var holder = $('#tree-holder'), k = Math.max(0.8, Math.min(1.2, holder.clientWidth / 1100)); view.k = k; view.tx = holder.clientWidth / 2 - box.w / 2 * k; view.ty = holder.clientHeight * 0.42 - NH / 2 * k; applyView(); drawTree.fitted = true; } else applyView(); }
   function setRoot(id) { rootId = canon(id); selId = rootId; drawTree.fitted = false; drawTree(); }
   function centerOn(id, fy) { fy = fy || 0.5; var holder = $('#tree-holder'); var box = { w: 0, h: 0, top: 0 }; var g = $('#tg'); var node = g.querySelector('.node[data-id="' + id + '"]'); if (!node) return; var tr = node.getAttribute('transform').match(/[-\d.]+/g); view.tx = holder.clientWidth / 2 - parseFloat(tr[0]) * view.k - NW / 2 * view.k; view.ty = holder.clientHeight * fy - parseFloat(tr[1]) * view.k - NH / 2 * view.k; applyView(); }
   /* ---------- views ---------- */
@@ -138,13 +138,14 @@
     var bio = l === 'en' ? (p.bio_en || p.bio_it) : (p.bio_it || p.bio_en);
     var lst = function (ids) { return ids.length ? '<ul>' + ids.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') + '</ul>' : '<p class="hint">—</p>'; };
     var src = (p.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title)) + (s.institution ? ' <span class="chip">' + esc(s.institution) + '</span>' : '') + '</li>' : ''; }).join('');
+    var rels = '<div class="rels"><div><h3>' + esc(pr.parents) + '</h3>' + lst(r.fathers.concat(r.mothers)) + '</div><div><h3>' + esc(pr.spouses) + '</h3>' + lst(r.spouses) + '</div><div><h3>' + esc(pr.children) + '</h3>' + lst(r.children) + '</div>' + (sibs.length ? '<div><h3>' + esc(pr.siblings) + '</h3>' + lst(sibs) + '</div>' : '') + '</div>';
+    var facts = '<ul class="facts">' + (p.birth_text ? '<li>' + esc(p.birth_text) + '</li>' : '') + '<li>' + factLine(p.birth, (p.sex === 'F' ? pr.born_f : pr.born), l) + '</li>' + (p.death ? '<li>' + factLine(p.death, (p.sex === 'F' ? pr.died_f : pr.died), l) + '</li>' : '') + ((p.variants || []).length ? '<li><em>' + p.variants.map(esc).join(', ') + '</em></li>' : '') + '</ul>';
     return '<p class="lead"><span class="pk c-' + confClass(p) + '">' + esc(confLabel(p.birth && p.birth.confidence)) + '</span>' + (p.living ? ' <span class="chip">' + esc(pr.living) + '</span>' : '') + '</p>' +
       '<h' + (popup ? 2 : 1) + '>' + esc(fullName(p, l)) + '</h' + (popup ? 2 : 1) + '><p class="lead">' + esc(years(p)) + (p.occupation ? ' · ' + esc(p.occupation) : '') + (p.residence ? ' · ' + esc(p.residence) : '') + '</p>' +
+      facts + rels +
       (bio ? '<p>' + esc(bio) + '</p>' : (p.flags.indexOf('tree only') >= 0 ? '<p class="hint">' + esc(pr.tree_only) + '</p>' : '<p class="hint">' + esc(pr.no_bio) + '</p>')) +
-      '<ul class="facts">' + (p.birth_text ? '<li>' + esc(p.birth_text) + '</li>' : '') + '<li>' + factLine(p.birth, (p.sex === 'F' ? pr.born_f : pr.born), l) + '</li>' + (p.death ? '<li>' + factLine(p.death, (p.sex === 'F' ? pr.died_f : pr.died), l) + '</li>' : '') + ((p.variants || []).length ? '<li><em>' + p.variants.map(esc).join(', ') + '</em></li>' : '') + '</ul>' +
-      '<div class="rels"><div><h3>' + esc(pr.parents) + '</h3>' + lst(r.fathers.concat(r.mothers)) + '</div><div><h3>' + esc(pr.spouses) + '</h3>' + lst(r.spouses) + '</div><div><h3>' + esc(pr.children) + '</h3>' + lst(r.children) + '</div>' + (sibs.length ? '<div><h3>' + esc(pr.siblings) + '</h3>' + lst(sibs) + '</div>' : '') + '</div>' +
       '<h3>' + esc(pr.events) + '</h3>' + (evs.length ? evs.map(function (e) { var sp = e.spouse ? P(e.spouse) : null; return '<div class="ev"><strong>' + esc(e.type.replace('-', ' ')) + '</strong> · ' + esc(dateOf(e, l)) + (e.place ? ', ' + esc(e.place) : '') + (sp ? ' — ' + link(sp.id, l) : '') + ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' + (e.transcription ? '<details><summary>' + esc(pr.transcription) + '</summary><pre>' + esc(e.transcription) + '</pre>' + (e.translation ? '<pre>' + esc(e.translation) + '</pre>' : '') + '</details>' : '') + (e.note ? '<div class="hint">' + esc(e.note) + '</div>' : '') + '</div>'; }).join('') : '<p class="hint">—</p>') +
-      '<h3>' + esc(pr.sources) + '</h3>' + (src ? '<ul>' + src + '</ul>' : '<p class="hint">—</p>') +
+      '<h3>' + esc(pr.sources) + ' <span class="chip">' + (p.sources || []).length + '</span></h3>' + (src ? '<ul>' + src + '</ul>' : '<p class="hint">—</p>') +
       (p.notes ? '<h3>' + esc(pr.notes) + '</h3><p>' + esc(p.notes) + '</p>' : '');
   }
   function renderPerson(id) {
