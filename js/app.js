@@ -4,7 +4,7 @@
   var ALIAS = { I0002: 'I0003' };
   var PEOPLE = [], BY = {}, EVENTS = [], SOURCES = {}, CONTENT = {}, lang = localStorage.getItem('cfh-lang') || 'it';
   var NW = 152, NH = 46, SP = 12, GAP = 16, ROW = 96;
-  var view = { k: 1, tx: 0, ty: 0 }, rootId = 'I0001', selId = null, hl = {}, highlights = [];
+  var view = { k: 1, tx: 0, ty: 0 }, rootId = 'I0001', selId = null, hl = {}, highlights = [], suppressClick = false;
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -70,7 +70,7 @@
     var t1 = svgEl('text', { x: NW / 2, y: 20, 'text-anchor': 'middle', 'class': 'nm' }, g); t1.textContent = nm;
     var t2 = svgEl('text', { x: NW / 2, y: 36, 'text-anchor': 'middle', 'class': 'yr' }, g); t2.textContent = years(p) + (p.living ? '' : '');
     if (id === 'I0003') { t1.textContent = lang === 'en' ? 'Candida Sartor (Arpalice)' : 'Candida Sartor (Arpalice)'; }
-    g.addEventListener('click', function (ev) { ev.stopPropagation(); selId = id; drawTree(); location.hash = '#/person/' + id; });
+    g.addEventListener('click', function (ev) { ev.stopPropagation(); if (suppressClick) { suppressClick = false; return; } selId = id; drawTree(); location.hash = '#/person/' + id; });
     g.addEventListener('dblclick', function (ev) { ev.stopPropagation(); setRoot(id); });
   }
   function drawCouple(parent, n) {
@@ -188,7 +188,7 @@
     var path = bfs(a, b); if (!path) { out.innerHTML = '<p>' + esc(t('path.none')) + '</p>'; return; }
     var lines = [], rel; highlights = [];
     for (var i = 0; i < path.length - 1; i++) { var x = path[i], y = path[i + 1], p = P(x); highlights.push([x, y].sort().join('|'));
-      if (p.father === y) rel = t('path.father_of'); else if (p.mother === y) rel = t('path.mother_of'); else if (relList(p).children.indexOf(y) >= 0) rel = P(y).sex === 'F' ? t('path.daughter_of') : t('path.son_of'); else rel = t('path.spouse_of');
+      if (p.father === y || p.mother === y) rel = p.sex === 'F' ? t('path.daughter_of') : t('path.son_of'); else if (relList(p).children.indexOf(y) >= 0) rel = p.sex === 'F' ? t('path.mother_of') : t('path.father_of'); else rel = t('path.spouse_of');
       lines.push('<div class="path-step">' + link(x, lang) + ' &rarr; <em>' + esc(rel) + '</em> &rarr; ' + link(y, lang) + '</div>'); }
     out.innerHTML = '<h3>' + esc(t('path.result')) + ' <span class="chip">' + (path.length - 1) + ' ' + esc(t('path.steps')) + '</span></h3>' + lines.join('') + '<p><button class="btn" id="path-show">' + esc(t('nav.tree')) + '</button></p>';
     $('#path-show').addEventListener('click', function () { hl = {}; path.forEach(function (id) { hl[id] = 1; }); setRoot(path[0]); drawTree(); location.hash = '#/tree'; });
@@ -210,15 +210,18 @@
   }
   function route() {
     var h = (location.hash || '#/home').replace(/^#\/?/, ''), parts = h.split('/'), name = parts[0] || 'home';
-    if (name === 'person') { show('person'); renderPerson(parts[1]); } else { show(name); if (name === 'tree') { drawTree.fitted = false; drawTree(); } }
+    if (name === 'person') { show('person'); renderPerson(parts[1]); } else { show(name); if (name === 'tree') { drawTree.fitted = false; drawTree(); } if (name === 'path' && $('#path-result').innerHTML) renderPath(); }
     $$('#nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#/' + name); });
   }
   function initTreeControls() {
-    var holder = $('#tree-holder'), drag = null;
+    var holder = $('#tree-holder'), ptrs = {}, start = null;
     holder.addEventListener('wheel', function (e) { e.preventDefault(); var r = holder.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, f = e.deltaY < 0 ? 1.15 : 0.87, k = Math.min(3, Math.max(0.2, view.k * f)); f = k / view.k; view.tx = mx - (mx - view.tx) * f; view.ty = my - (my - view.ty) * f; view.k = k; applyView(); }, { passive: false });
-    holder.addEventListener('pointerdown', function (e) { if (e.target.closest('.node')) return; drag = { x: e.clientX, y: e.clientY, tx: view.tx, ty: view.ty }; holder.classList.add('drag'); holder.setPointerCapture(e.pointerId); });
-    holder.addEventListener('pointermove', function (e) { if (!drag) return; view.tx = drag.tx + e.clientX - drag.x; view.ty = drag.ty + e.clientY - drag.y; applyView(); });
-    holder.addEventListener('pointerup', function () { drag = null; holder.classList.remove('drag'); });
+    holder.addEventListener('pointerdown', function (e) { holder.setPointerCapture(e.pointerId); ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; var a = Object.keys(ptrs); if (a.length === 1) start = { x: e.clientX, y: e.clientY, tx: view.tx, ty: view.ty, moved: false }; else if (a.length === 2) { start.pinch = pdist(); start.k = view.k; start.mid = pmid(); start.tx = view.tx; start.ty = view.ty; } });
+    function pdist() { var a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return Math.max(1, Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y)); }
+    function pmid() { var r = holder.getBoundingClientRect(), a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return { x: (a[0].x + a[1].x) / 2 - r.left, y: (a[0].y + a[1].y) / 2 - r.top }; }
+    holder.addEventListener('pointermove', function (e) { if (!ptrs[e.pointerId]) return; ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; if (!start) return; if (Object.keys(ptrs).length >= 2 && start.pinch) { var k = Math.min(3, Math.max(0.08, start.k * pdist() / start.pinch)), m = pmid(); view.k = k; view.tx = m.x - (start.mid.x - start.tx) * k / start.k; view.ty = m.y - (start.mid.y - start.ty) * k / start.k; start.moved = true; applyView(); return; } var dx = e.clientX - start.x, dy = e.clientY - start.y; if (!start.moved && Math.hypot(dx, dy) < 5) return; start.moved = true; holder.classList.add('drag'); view.tx = start.tx + dx; view.ty = start.ty + dy; applyView(); });
+    function up(e) { var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (was) { suppressClick = true; setTimeout(function () { suppressClick = false; }, 250); } }
+    holder.addEventListener('pointerup', up); holder.addEventListener('pointercancel', up);
     $('#t-fit').addEventListener('click', function () { fitTree(renderTree()); }); $('#t-in').addEventListener('click', zoom(1.25)); $('#t-out').addEventListener('click', zoom(0.8));
     function zoom(f) { return function () { var h = $('#tree-holder'); view.tx = h.clientWidth / 2 - (h.clientWidth / 2 - view.tx) * f; view.ty = h.clientHeight / 2 - (h.clientHeight / 2 - view.ty) * f; view.k = Math.min(3, Math.max(0.2, view.k * f)); applyView(); }; }
     $('#tree-focus').addEventListener('change', function () { var q = this.value.toLowerCase(); var p = PEOPLE.find(function (p) { return fullName(p, lang).toLowerCase() === q; }); if (p) { selId = p.id; drawTree(); centerOn(p.id); this.value = ''; } });
