@@ -30,7 +30,7 @@ figure{margin:0}figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem}
 .btn{display:inline-block;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--paper2);border-radius:6px;padding:.4rem .8rem}
 .hint{font-size:.9rem;color:var(--muted);margin:.3rem 0 .6rem}
 .focus{font:inherit;padding:.4rem .7rem;border:1px solid var(--line);border-radius:6px;background:#fff;min-width:12rem}.focus.wide{width:100%;margin:.5rem 0}
-.tree-holder{position:relative;height:72vh;border:1px solid var(--line);border-radius:8px;background:var(--paper2);overflow:hidden;touch-action:none;cursor:grab}
+.tree-holder{position:relative;height:72vh;border:1px solid var(--line);border-radius:8px;background:var(--paper2);overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .tree-holder.drag{cursor:grabbing}
 #tree{width:100%;height:100%;display:block}
 .node{cursor:pointer}

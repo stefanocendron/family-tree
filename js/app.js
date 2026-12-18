@@ -18,7 +18,7 @@
   }
   function fullName(p, l) {
     if (!p) return '';
-    if (p.first === '?') return l === 'en' ? 'Unnamed infant' : 'Neonato/a sconosciuto';
+    if (!p.first || p.first === '?') return l === 'en' ? 'Unnamed infant' : 'Neonato/a sconosciuto';
     return (p.first || '') + (p.surname ? ' ' + p.surname : (l === 'en' ? ' (surname unknown)' : ' (cognome sconosciuto)'));
   }
   function confClass(p) {
@@ -78,7 +78,7 @@
     if (n.b) { ya = n.cx - NW - SP / 2; yb = n.cx + SP / 2; svgEl('line', { x1: ya + NW, y1: y + NH / 2, x2: yb, y2: y + NH / 2, 'class': 'edge' }, parent); }
     else ya = n.cx - NW / 2;
     drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y);
-    if (n.kidsCount) { var tg = svgEl('g', { 'class': 'tgl', transform: 'translate(' + n.cx + ',' + (n.depth < 0 ? y - 15 : y + NH + 15) + ')', 'data-key': n.key }, parent); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = collapsed[n.key] ? '+' : '\u2212'; }
+    if (n.kidsCount) { var tg = svgEl('g', { 'class': 'tgl', transform: 'translate(' + n.cx + ',' + (n.depth < 0 ? y - 15 : y + NH + 15) + ')', 'data-key': n.key, 'data-x': n.cx, 'data-y': (n.depth < 0 ? y - 15 : y + NH + 15) }, parent); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = collapsed[n.key] ? '+' : '\u2212'; }
     n.sub.forEach(function (m) {
       var x1 = n.cx, x2 = m.cx, y1 = n.depth < 0 ? y : y + NH, y2 = m.depth < 0 ? m.depth * ROW + NH : m.depth * ROW, key = [n.a, m.a].sort().join('|');
       svgEl('line', { x1: x1, y1: y1, x2: x2, y2: y2, 'class': 'edge' + (highlights.indexOf(key) >= 0 ? ' hl' : '') }, parent);
@@ -95,14 +95,14 @@
     drawCouple(g, up); drawCouple(g, down);
     return { w: w, h: (depthDown - depthUp + 1) * ROW, top: depthUp * ROW };
   }
-  function applyView() { $('#tg').setAttribute('transform', 'translate(' + view.tx + ',' + view.ty + ') scale(' + view.k + ')'); }
+  function applyView() { $('#tg').setAttribute('transform', 'translate(' + view.tx + ',' + view.ty + ') scale(' + view.k + ')'); var sc = Math.max(1, Math.min(5, 1 / view.k)); $$('.tgl', $('#tree')).forEach(function (g) { g.setAttribute('transform', 'translate(' + g.getAttribute('data-x') + ',' + g.getAttribute('data-y') + ') scale(' + sc + ')'); }); }
   function fitTree(box) {
     var holder = $('#tree-holder'), W = holder.clientWidth, H = holder.clientHeight;
     var k = Math.min(W / (box.w + 40), H / (box.h + 40), 1.4); view.k = k; view.tx = (W - box.w * k) / 2; view.ty = -box.top * k + (H - box.h * k) / 2; applyView();
   }
   function drawTree() { var box = renderTree(); if (!drawTree.fitted) { fitTree(box); drawTree.fitted = true; } else applyView(); }
   function setRoot(id) { rootId = canon(id); selId = rootId; drawTree.fitted = false; drawTree(); }
-  function centerOn(id) { var holder = $('#tree-holder'); var box = { w: 0, h: 0, top: 0 }; var g = $('#tg'); var node = g.querySelector('.node[data-id="' + id + '"]'); if (!node) return; var tr = node.getAttribute('transform').match(/[-\d.]+/g); view.tx = holder.clientWidth / 2 - parseFloat(tr[0]) * view.k - NW / 2 * view.k; view.ty = holder.clientHeight / 2 - parseFloat(tr[1]) * view.k - NH / 2 * view.k; applyView(); }
+  function centerOn(id, fy) { fy = fy || 0.5; var holder = $('#tree-holder'); var box = { w: 0, h: 0, top: 0 }; var g = $('#tg'); var node = g.querySelector('.node[data-id="' + id + '"]'); if (!node) return; var tr = node.getAttribute('transform').match(/[-\d.]+/g); view.tx = holder.clientWidth / 2 - parseFloat(tr[0]) * view.k - NW / 2 * view.k; view.ty = holder.clientHeight * fy - parseFloat(tr[1]) * view.k - NH / 2 * view.k; applyView(); }
   /* ---------- views ---------- */
   function show(name) { $$('.view').forEach(function (v) { v.classList.toggle('on', v.id === 'view-' + name); }); if (name !== 'tree') { popId = null; $('#pop').hidden = true; } $$('#nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#/' + name); }); window.scrollTo(0, 0); }
   function link(id, l) { var p = P(id); return p ? '<a href="#/person/' + p.id + '">' + esc(fullName(p, l)) + '</a>' : ''; }
@@ -158,8 +158,8 @@
     pop.hidden = false;
     $('#p-tree').addEventListener('click', function () { setRoot(p.id); pop.hidden = true; popId = null; });
     pop.querySelector('.pop-x').addEventListener('click', function () { pop.hidden = true; popId = null; selId = null; drawTree(); });
-    pop.onclick = function (ev) { var a = ev.target.closest('a[href^="#/person/"]'); if (a && !a.classList.contains('btn')) { ev.preventDefault(); openPop(a.getAttribute('href').slice(8)); } };
-    if (!keep) drawTree();
+    pop.onclick = function (ev) { var a = ev.target.closest('a[href^="#/person/"]'); if (a && !a.classList.contains('btn')) { ev.preventDefault(); openPop(a.getAttribute('href').slice(9)); } };
+    if (!keep) { drawTree(); if (window.innerWidth < 761) centerOn(id, 0.22); }
   }
   function renderStories() { $('#stories').innerHTML = t('stories').sections.map(function (s) { return '<div class="story"><h3>' + esc(s.t) + '</h3><p>' + esc(lang === 'en' ? s.en : s.it) + '</p></div>'; }).join(''); }
   function renderSources() {
@@ -217,12 +217,11 @@
   function initTreeControls() {
     var holder = $('#tree-holder'), ptrs = {}, start = null;
     holder.addEventListener('wheel', function (e) { e.preventDefault(); var r = holder.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, f = e.deltaY < 0 ? 1.15 : 0.87, k = Math.min(3, Math.max(0.2, view.k * f)); f = k / view.k; view.tx = mx - (mx - view.tx) * f; view.ty = my - (my - view.ty) * f; view.k = k; applyView(); }, { passive: false });
-    holder.addEventListener('pointerdown', function (e) { suppressClick = false; try { holder.setPointerCapture(e.pointerId); } catch (err) { /* pointer not active */ } ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; var a = Object.keys(ptrs); if (a.length === 1) start = { x: e.clientX, y: e.clientY, tx: view.tx, ty: view.ty, moved: false }; else if (a.length === 2) { start.pinch = pdist(); start.k = view.k; start.mid = pmid(); start.tx = view.tx; start.ty = view.ty; } });
+    holder.addEventListener('pointerdown', function (e) { if (e.target.closest && e.target.closest('#pop')) return; suppressClick = false; try { holder.setPointerCapture(e.pointerId); } catch (err) { /* pointer not active */ } ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; var a = Object.keys(ptrs); if (a.length === 1) start = { x: e.clientX, y: e.clientY, tx: view.tx, ty: view.ty, moved: false }; else if (a.length === 2) { start.pinch = pdist(); start.k = view.k; start.mid = pmid(); start.tx = view.tx; start.ty = view.ty; } });
     function pdist() { var a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return Math.max(1, Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y)); }
     function pmid() { var r = holder.getBoundingClientRect(), a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return { x: (a[0].x + a[1].x) / 2 - r.left, y: (a[0].y + a[1].y) / 2 - r.top }; }
     holder.addEventListener('pointermove', function (e) { if (!ptrs[e.pointerId]) return; ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; if (!start) return; if (Object.keys(ptrs).length >= 2 && start.pinch) { var k = Math.min(3, Math.max(0.08, start.k * pdist() / start.pinch)), m = pmid(); view.k = k; view.tx = m.x - (start.mid.x - start.tx) * k / start.k; view.ty = m.y - (start.mid.y - start.ty) * k / start.k; start.moved = true; applyView(); return; } var dx = e.clientX - start.x, dy = e.clientY - start.y; if (!start.moved && Math.hypot(dx, dy) < 5) return; start.moved = true; holder.classList.add('drag'); view.tx = start.tx + dx; view.ty = start.ty + dy; applyView(); });
-    function up(e) { var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (!was) { var el = document.elementFromPoint(e.clientX, e.clientY); var tg = el && el.closest ? el.closest('.tgl') : null; var g = el && el.closest ? el.closest('.node') : null; if (tg) { var k = tg.getAttribute('data-key'); if (collapsed[k]) delete collapsed[k]; else collapsed[k] = 1; drawTree(); } else if (g) openPop(g.getAttribute('data-id')); } }
-    holder.addEventListener('click', function (ev) { ev.preventDefault(); }, false);
+    function up(e) { if (!ptrs[e.pointerId]) return; var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (!was) { var el = document.elementFromPoint(e.clientX, e.clientY); var tg = el && el.closest ? el.closest('.tgl') : null; var g = el && el.closest ? el.closest('.node') : null; if (tg) { var k = tg.getAttribute('data-key'); if (collapsed[k]) delete collapsed[k]; else collapsed[k] = 1; drawTree(); } else if (g) openPop(g.getAttribute('data-id')); } }
     holder.addEventListener('pointerup', up); holder.addEventListener('pointercancel', up);
     $('#t-fit').addEventListener('click', function () { fitTree(renderTree()); }); $('#t-in').addEventListener('click', zoom(1.25)); $('#t-out').addEventListener('click', zoom(0.8));
     function zoom(f) { return function () { var h = $('#tree-holder'); view.tx = h.clientWidth / 2 - (h.clientWidth / 2 - view.tx) * f; view.ty = h.clientHeight / 2 - (h.clientHeight / 2 - view.ty) * f; view.k = Math.min(3, Math.max(0.2, view.k * f)); applyView(); }; }
