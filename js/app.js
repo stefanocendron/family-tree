@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var ALIAS = { I0002: 'I0003' };
-  var PEOPLE = [], BY = {}, EVENTS = [], SOURCES = {}, CONTENT = {}, lang = 'it';
+  var PEOPLE = [], BY = {}, EVENTS = [], SOURCES = {}, CONTENT = {}, DOCS = [], DOCS_BY = {}, lang = 'it';
   var NW = 172, NH = 50, SP = 12, GAP = 18, ROW = 104;
   var view = { k: 1, tx: 0, ty: 0 }, rootId = 'I0001', selId = null, hl = {}, highlights = [], suppressClick = false, branch = {}, popId = null;
   function $(s, r) { return (r || document).querySelector(s); }
@@ -157,6 +157,8 @@
     var bio = l === 'en' ? (p.bio_en || p.bio_it) : (p.bio_it || p.bio_en);
     var lst = function (ids) { return ids.length ? '<ul>' + ids.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') + '</ul>' : '<p class="hint">—</p>'; };
     var src = (p.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title)) + (s.institution ? '<div class="where">' + esc(t('sources.where')) + ': ' + esc(s.institution) + '</div>' : '') + (s.url ? '<div class="where">' + esc(s.url) + '</div>' : '') + (s.notes ? '<details><summary>' + esc(t('sources.how')) + '</summary><div>' + esc(s.notes) + '</div></details>' : '') + '</li>' : ''; }).join('');
+    var docThumb = function (id) { var d = DOCS_BY[id]; return d ? '<a class="doc-th" href="' + d.file + '" data-doc="' + id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' : ''; };
+    var personDocs = DOCS.filter(function (d) { return (d.persons || []).indexOf(p.id) >= 0; });
     var evtSrc = function (e) { var l = (e.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' + (s.institution ? ' <span class="chip">' + esc(s.institution) + '</span>' : '') : sid; }); return l.length ? '<div class="where">' + esc(t('profile.event_sources')) + ': ' + l.join('; ') + '</div>' : ''; };
     var rels = '<div class="rels"><div><h3>' + esc(pr.parents) + '</h3>' + lst(r.fathers.concat(r.mothers)) + '</div><div><h3>' + esc(pr.spouses) + '</h3>' + lst(r.spouses) + '</div><div><h3>' + esc(pr.children) + '</h3>' + lst(r.children) + '</div>' + (sibs.length ? '<div><h3>' + esc(pr.siblings) + '</h3>' + lst(sibs) + '</div>' : '') + '</div>';
     var facts = '<ul class="facts">' + (p.birth_text ? '<li>' + esc(p.birth_text) + '</li>' : '') + '<li>' + factLine(p.birth, (p.sex === 'F' ? pr.born_f : pr.born), l) + '</li>' + (p.death ? '<li>' + factLine(p.death, (p.sex === 'F' ? pr.died_f : pr.died), l) + '</li>' : '') + ((p.variants || []).length ? '<li><em>' + p.variants.map(esc).join(', ') + '</em></li>' : '') + '</ul>';
@@ -164,7 +166,8 @@
       '<h' + (popup ? 2 : 1) + '>' + esc(fullName(p, l)) + '</h' + (popup ? 2 : 1) + '><p class="lead">' + esc(years(p)) + (p.occupation ? ' · ' + esc(p.occupation) : '') + (p.residence ? ' · ' + esc(p.residence) : '') + '</p>' +
       facts +
       (bio ? '<p>' + esc(bio) + '</p>' : (p.flags.indexOf('tree only') >= 0 ? '<p class="hint">' + esc(pr.tree_only) + '</p>' : '<p class="hint">' + esc(pr.no_bio) + '</p>')) + rels +
-      '<h3>' + esc(pr.events) + '</h3>' + (evs.length ? evs.map(function (e) { var sp = e.spouse ? P(e.spouse) : null; return '<div class="ev"><strong>' + esc(e.type.replace('-', ' ')) + '</strong> · ' + esc(dateOf(e, l)) + (e.place ? ', ' + esc(e.place) : '') + (sp ? ' — ' + link(sp.id, l) : '') + ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' + (e.transcription ? '<details><summary>' + esc(pr.transcription) + '</summary><pre>' + esc(e.transcription) + '</pre>' + (e.translation ? '<pre>' + esc(e.translation) + '</pre>' : '') + '</details>' : '') + evtSrc(e) + (e.note ? '<div class="hint">' + esc(e.note) + '</div>' : '') + '</div>'; }).join('') : '<p class="hint">—</p>') +
+      '<h3>' + esc(pr.events) + '</h3>' + (evs.length ? evs.map(function (e) { var sp = e.spouse ? P(e.spouse) : null; return '<div class="ev"><strong>' + esc(e.type.replace('-', ' ')) + '</strong> · ' + esc(dateOf(e, l)) + (e.place ? ', ' + esc(e.place) : '') + (sp ? ' — ' + link(sp.id, l) : '') + ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' + (e.transcription ? '<details><summary>' + esc(pr.transcription) + '</summary><pre>' + esc(e.transcription) + '</pre>' + (e.translation ? '<pre>' + esc(e.translation) + '</pre>' : '') + '</details>' : '') + evtSrc(e) + docThumb(e.doc) + (e.note ? '<div class="hint">' + esc(e.note) + '</div>' : '') + '</div>'; }).join('') : '<p class="hint">—</p>') +
+      (personDocs.length && !(evs.length && evs.every(function (e) { return e.doc; })) ? '<h3>' + esc(t('docs.card_docs')) + '</h3><div class="doc-row">' + personDocs.map(function (d) { return docThumb(d.id); }).join('') + '</div>' : '') +
       '<h3>' + esc(pr.sources) + ' <span class="chip">' + (p.sources || []).length + '</span></h3>' + (src ? '<ul>' + src + '</ul>' : '<p class="hint">—</p>') +
       (p.notes ? '<h3>' + esc(pr.notes) + '</h3><p>' + esc(p.notes) + '</p>' : '');
   }
@@ -189,6 +192,19 @@
     Object.keys(SOURCES).sort().forEach(function (k) { var s = SOURCES[k]; (groups[s.state] = groups[s.state] || []).push(s); });
     $('#sources').innerHTML = ['record verified', 'searched', 'accessed', 'discovered'].map(function (g) { return groups[g] ? '<h3>' + esc(st[g] || g) + ' <span class="chip">' + groups[g].length + '</span></h3>' + groups[g].map(function (s) { return '<div class="src"><strong>' + esc(s.title) + '</strong><br><span class="st">' + esc(s.institution || '') + (s.type ? ' · ' + esc(s.type) : '') + (s.rank ? ' · affidabilità ' + s.rank : '') + (s.accessed ? ' · ' + esc(t('sources.accessed')) + ' ' + esc(s.accessed) : '') + (s.free === 'login' ? ' · ' + esc(t('sources.login')) : '') + '</span>' + (s.url ? '<div class="where"><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.url) + '</a></div>' : '') + (s.notes ? '<details><summary>' + esc(t('sources.how')) + '</summary><div>' + esc(s.notes) + '</div></details>' : '') + '</div>'; }).join('') : ''; }).join('');
   }
+  function renderDocs() {
+    var c = t('docs');
+    $('#docs').innerHTML = DOCS.map(function (d) { return '<article class="doc"><a class="doc-img" href="' + d.file + '" data-doc="' + d.id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' +
+      '<div class="doc-body"><h3>' + esc(d.title) + '</h3><p class="lead">' + esc(d.subtitle) + '</p>' +
+      '<p class="where"><strong>' + esc(c.cite) + ':</strong> ' + esc(d.cite) + '</p>' +
+      (d.transcription ? '<details><summary>' + esc(c.transcription) + '</summary><pre>' + esc(d.transcription) + '</pre></details>' : '') +
+      '<h4>' + esc(d.where_title || c.where) + '</h4><ol class="steps">' + (d.where || []).map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ol>' +
+      (d.link ? '<p><a class="btn" href="' + esc(d.link) + '" target="_blank" rel="noopener">' + esc(d.link_text || c.open) + '</a></p>' : '') +
+      '<p class="where">' + esc(c.persons) + ': ' + (d.persons || []).map(function (id) { return link(id, lang); }).join(', ') + (d.sources && d.sources.length ? ' · ' + esc(c.sources) + ': ' + d.sources.map(function (sid) { return SOURCES[sid] ? '<a href="#/sources">' + esc(SOURCES[sid].title) + '</a>' : sid; }).join('; ') : '') + '</p>' +
+      (d.shot ? '<details><summary>' + esc(c.shot) + '</summary><img class="shot" src="' + d.shot + '" alt="' + esc(c.shot) + '" loading="lazy"></details>' : '') +
+      '</div></article>'; }).join('');
+  }
+  function openLightbox(id) { var d = DOCS_BY[id]; if (!d) return; $('#lb-img').src = d.file; $('#lb-img').alt = d.alt; $('#lb-cap').textContent = d.title + ' — ' + d.subtitle; $('#lightbox').hidden = false; }
   function renderTimeline() {
     var items = [], l = lang;
     PEOPLE.forEach(function (p) { [['birth', p.sex === 'F' ? t('profile.born_f') : t('profile.born')], ['death', p.sex === 'F' ? t('profile.died_f') : t('profile.died')]].forEach(function (kv) { var e = p[kv[0]]; if (e && (e.year || e.date)) items.push({ y: parseInt(e.year || e.date.slice(0, 4), 10), txt: kv[1] + ': ' + link(p.id, l) + (e.place ? ', ' + esc(e.place) : ''), c: confClass(p) }); }); });
@@ -221,10 +237,10 @@
     document.documentElement.lang = 'it';
     $$('[data-i]').forEach(function (el) { var v = t(el.getAttribute('data-i')); if (v) el.textContent = v; });
     $$('[data-ph]').forEach(function (el) { el.placeholder = t(el.getAttribute('data-ph')); });
-    var nav = $('#nav'); nav.innerHTML = ['home', 'tree', 'people', 'stories', 'timeline', 'sources', 'path'].map(function (k) { return '<a href="#/' + k + '">' + esc(t('nav.' + k)) + '</a>'; }).join('');
+    var nav = $('#nav'); nav.innerHTML = ['home', 'tree', 'people', 'stories', 'timeline', 'sources', 'docs', 'path'].map(function (k) { return '<a href="#/' + k + '">' + esc(t('nav.' + k)) + '</a>'; }).join('');
     $('#footer').textContent = t('footer'); $('#tree-focus').placeholder = t('tree.focus');
     $('#legend').innerHTML = legendHtml(t('home').legend);
-    renderHome(); renderStories(); renderSources(); renderTimeline(); fillSelects(); renderPeople($('#people-q').value); drawTree(); if (popId && !$('#pop').hidden) openPop(popId, true);
+    renderHome(); renderStories(); renderSources(); renderDocs(); renderTimeline(); fillSelects(); renderPeople($('#people-q').value); drawTree(); if (popId && !$('#pop').hidden) openPop(popId, true);
   }
   function fillSelects() {
     var opts = PEOPLE.slice().sort(function (a, b) { return fullName(a, lang).localeCompare(fullName(b, lang)); }).map(function (p) { return '<option value="' + p.id + '">' + esc(fullName(p, lang)) + ' (' + esc(years(p)) + ')</option>'; }).join('');
@@ -251,12 +267,15 @@
     $('#tree-focus').addEventListener('change', function () { var q = this.value.toLowerCase(); var p = PEOPLE.find(function (p) { return fullName(p, lang).toLowerCase() === q; }); if (p) { selId = p.id; drawTree(); if (!$('#tg [data-id="' + p.id + '"]')) setRoot(p.id); else centerOn(p.id); this.value = ''; } });
     window.addEventListener('resize', function () { if ($('#view-tree').classList.contains('on')) fitTree(renderTree()); });
   }
-  Promise.all(['people', 'events', 'sources', 'content'].map(function (n) { return fetch('data/' + n + '.json').then(function (r) { return r.json(); }); })).then(function (d) {
+  Promise.all(['people', 'events', 'sources', 'content', 'documents'].map(function (n) { return fetch('data/' + n + '.json').then(function (r) { return r.json(); }); })).then(function (d) {
     PEOPLE = d[0].filter(function (p) { return p.id !== 'I0002'; }); BY = {}; PEOPLE.forEach(function (p) { BY[p.id] = p; });
     PEOPLE.forEach(function (p) { if (p.father) p.father = canon(p.father); if (p.mother) p.mother = canon(p.mother); });
-    EVENTS = d[1]; d[2].forEach(function (s) { SOURCES[s.id] = s; }); CONTENT = d[3];
+    EVENTS = d[1]; d[2].forEach(function (s) { SOURCES[s.id] = s; }); CONTENT = d[3]; DOCS = d[4]; DOCS.forEach(function (x) { DOCS_BY[x.id] = x; });
     $('#people-q').addEventListener('input', function () { renderPeople(this.value); });
     $('#path-go').addEventListener('click', renderPath);
+    document.addEventListener('click', function (ev) { var a = ev.target.closest('[data-doc]'); if (a) { ev.preventDefault(); openLightbox(a.getAttribute('data-doc')); } });
+    $('#lb-x').addEventListener('click', function () { $('#lightbox').hidden = true; }); $('#lightbox').addEventListener('click', function (e) { if (e.target === this) this.hidden = true; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') $('#lightbox').hidden = true; });
     initTreeControls(); applyLang(); window.addEventListener('hashchange', route); route();
   }).catch(function (e) { console.error(e); document.body.innerHTML = '<p class="wrap">Errore nel caricamento dei dati: ' + esc(e) + '</p>'; });
 })();

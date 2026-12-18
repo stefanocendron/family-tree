@@ -9,7 +9,8 @@
    "stories": "Storie",
    "sources": "Fonti",
    "timeline": "Cronologia",
-   "path": "Parentela"
+   "path": "Parentela",
+   "docs": "Documenti"
   },
   "home": {
    "kicker": "Pietro Cendron e Candida Sartor, detta Arpalice",
@@ -178,6 +179,18 @@
   "pop": {
    "full": "Scheda completa",
    "close": "Chiudi"
+  },
+  "docs": {
+   "title": "Documenti",
+   "intro": "Gli atti originali letti per questa ricerca: l'immagine, la trascrizione e il percorso esatto per ritrovare quella pagina sul sito dell'archivio.",
+   "transcription": "Trascrizione",
+   "where": "Come si arriva a questa immagine",
+   "shot": "Schermata del visualizzatore: raccolta, comune, registro e numero dell'immagine",
+   "persons": "Persone",
+   "sources": "Fonti",
+   "open": "Apri il documento sul sito dell'archivio",
+   "cite": "Come citarlo",
+   "card_docs": "Documenti"
   }
  }
 }

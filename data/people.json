@@ -8,7 +8,7 @@
   "status": "provisional",
   "title": null,
   "variants": [
-   "Piero (as written in the marriage record)"
+   "Piero (come scritto nell'atto di matrimonio)"
   ],
   "birth": {
    "date": "30/08/1909",
@@ -57,9 +57,9 @@
   "father_name": "Giuseppe Cendron (I0046)",
   "mother_name": "Luigia Tessaro (I0047), 'fu' in 1933",
   "spouse_names": [],
-  "notes": "Pietro Cendron, written Piero in the margin of his marriage record. Born 30 Aug 1909, died 22 Aug 1986 (gravestone at Cendon di Silea, dates declared final by the owner). Born at Villanova d'Istrana per his marriage act. Married at Istrana on 22 Feb 1933 (year XI E.F.) Candida Sartor, called Arpalice in the family; thirteen named children and one infant (owner's list).",
-  "bio_it": "Pietro Cendron, detto Piero negli atti, nacque il 30 agosto 1909 a Villanova d'Istrana da Giuseppe Cendron, contadino, e da Luigia Tessaro di Vedelago. Il 22 febbraio 1933 (anno XI E.F.) sposò in municipio a Istrana Candida Sartor, in famiglia chiamata Arpalice. Ebbero quattordici figli, tredici dei quali nominati. Pietro morì il 22 agosto 1986 ed è sepolto nel cimitero di Cendon di Silea accanto alla moglie.",
-  "bio_en": "Pietro Cendron, written Piero in the records, was born on 30 August 1909 at Villanova d'Istrana, son of the farmer Giuseppe Cendron and of Luigia Tessaro of Vedelago. On 22 February 1933 (year XI of the Fascist era) he married at the town hall of Istrana Candida Sartor, whom the family called Arpalice. They had fourteen children, thirteen of them named. Pietro died on 22 August 1986 and is buried in the cemetery of Cendon di Silea beside his wife.",
+  "notes": "Pietro Cendron, scritto «Piero» a margine dell'atto di matrimonio. Nato il 30 agosto 1909 e morto il 22 agosto 1986 (lapide nel cimitero di Cendon di Silea; date confermate dalla famiglia). Nato a Villanova d'Istrana secondo l'atto di matrimonio. Sposò a Istrana il 22 febbraio 1933 (anno XI dell'era fascista) Candida Sartor, in famiglia chiamata Arpalice. Tredici figli nominati e un neonato morto poche settimane dopo la nascita.",
+  "bio_it": "Pietro Cendron, detto Piero negli atti, nacque il 30 agosto 1909 a Villanova d'Istrana da Giuseppe Cendron, contadino, e da Luigia Tessaro di Vedelago. Il 22 febbraio 1933 (anno XI dell'era fascista) sposò in municipio a Istrana Candida Sartor, in famiglia chiamata Arpalice. Ebbero quattordici figli, tredici dei quali nominati. Pietro morì il 22 agosto 1986 ed è sepolto nel cimitero di Cendon di Silea accanto alla moglie.",
+  "bio_en": null,
   "flags": [
    "no dates",
    "no marriage record",
@@ -80,7 +80,7 @@
   "status": "provisional",
   "title": null,
   "variants": [
-   "Arpalice (family)"
+   "Arpalice (nome usato in famiglia)"
   ],
   "birth": {
    "date": "05/11/1911",
@@ -129,9 +129,9 @@
   "father_name": "Augusto Sartor (I0048)",
   "mother_name": "Claudia Lorenzetto (I0049)",
   "spouse_names": [],
-  "notes": "Candida Sendron [Cendron] on the gravestone at Cendon di Silea: born 5 Nov 1911, died 25 Aug 2011 (dates read on the stone and declared final by the owner). Wife of Pietro Cendron (I0001) as Candida Sartor in the marriage act of 1933; same woman as I0002.",
-  "bio_it": "La stessa persona di Arpalice: sul la lapide di Cendon è scritta Candida, nata il 5 novembre 1911 e morta il 25 agosto 2011.",
-  "bio_en": "The same person as Arpalice: the gravestone at Cendon reads Candida, born 5 November 1911, died 25 August 2011.",
+  "notes": "Sulla lapide, a Cendon di Silea, è scritta «Candida Sendron [Cendron]»: nata il 5 novembre 1911, morta il 25 agosto 2011 (date lette sulla pietra e confermate dalla famiglia). L'atto di matrimonio del 1933 la chiama Candida, figlia di Augusto Sartor; «Arpalice» è il nome usato in famiglia. Perché la famiglia la chiamasse Arpalice non è ancora spiegato: a Villanova d'Istrana una famiglia Sartor aveva una madre chiamata Arpalice Cavallin.",
+  "bio_it": "Candida Sartor, che la famiglia chiama Arpalice, nacque il 5 novembre 1911 (lapide) e sposò Pietro Cendron nel 1933. L'atto di matrimonio la dice figlia di Augusto Sartor e di Claudia Lorenzetto di Villanova d'Istrana. Ebbero quattordici figli. Morì il 25 agosto 2011 ed è sepolta a Cendon di Silea.",
+  "bio_en": null,
   "flags": [
    "identity vs I0002 unresolved"
   ],
@@ -172,7 +172,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Guido Cendron, born at Istrana on 8 Oct 1948 (owner's statement), son of Pietro and Candida, father of Rossella. Living.",
+  "notes": "Guido Cendron, nato a Istrana l'8 ottobre 1948 (dato di famiglia), figlio di Pietro e Candida, padre di Rossella. Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -201,7 +201,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Rossella Cendron, daughter of Guido Cendron and granddaughter of Pietro and Candida (owner's statement). Mayor of Silea since 2025 (secondary web sources, S0019). Living.",
+  "notes": "Rossella Cendron, figlia di Guido Cendron e nipote di Pietro e Candida (dato di famiglia). Sindaca di Silea dal 2025 (fonti web secondarie). Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -231,7 +231,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Nicola Cendron, son of Augusto Cendron and grandson of Pietro and Candida (owner's statement). Journalist (TrevisoToday) from Silea. Living.",
+  "notes": "Nicola Cendron, figlio di Augusto Cendron e nipote di Pietro e Candida (dato di famiglia). Giornalista (TrevisoToday), di Silea. Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -274,7 +274,7 @@
   "spouse_names": [
    "Emilia Galliazza (detta Silia)"
   ],
-  "notes": "Parents per narrative: Antonio Cendron and Bona Franchin, married 10 Feb 1836 in Monigo. Kept as the carrier of the documented sobriquet that matches the family's Istrana nickname 'Pitussi' (hypothesis H7). Transcription is secondary: the original parish book has not been viewed.",
+  "notes": "Linea di Monigo («Pitusséti»): non è dimostrato che sia la nostra famiglia. Genitori secondo il racconto storico: Antonio Cendron e Bona Franchin, sposati a Monigo il 10 febbraio 1836. Tenuto come termine di confronto.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -320,7 +320,7 @@
   "spouse_names": [
    "Angela Galliazza"
   ],
-  "notes": "Brother of I0007; the two brothers married two sisters (Emilia and Angela Galliazza). Monigo line; lead only.",
+  "notes": "Fratello di Giacomo (I0007): i due fratelli sposarono due sorelle, Emilia e Angela Galliazza. Linea di Monigo: solo indizio.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -364,7 +364,7 @@
   "spouse_names": [
    "Maria Pallavisini (1896, Lestizza di Mortegliano, Udine)"
   ],
-  "notes": "Son of Giacomo (I0007) and Emilia Galliazza; married 4 Apr 1918. Alpini in the First World War. His line is the subject of the cendron.eu site. Had a very large family born 1917-1938 in Monigo — a look-alike pattern that must not be confused with Pietro's family.",
+  "notes": "Figlio di Giacomo (I0007) e di Emilia Galliazza; sposato il 4 aprile 1918. Alpino nella prima guerra mondiale. È la linea raccontata dal sito cendron.eu.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -408,7 +408,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Earliest dated record of the sobriquet quoted by cendron.eu. Father: Giacomo Zendron. Monigo line; lead only.",
+  "notes": "Zuanne (Giovanni) Zendron, nato il 24 maggio 1792: la data più antica del soprannome riportata da cendron.eu. Padre: Giacomo Zendron. Linea di Monigo: solo indizio.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -449,7 +449,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Would have been born about 1756. Berti remarks he may belong to the Monigo family. Lead only.",
+  "notes": "Domenico Cendron, morto l'11 giugno 1811: sarebbe nato intorno al 1756. Lo storico locale osserva che potrebbe appartenere alla famiglia di Monigo. Solo indizio.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -501,7 +501,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlio di Pietro e Candida (elenco dei figli dato dalla famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -550,7 +550,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Stated deceased; no dates known.",
+  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Dichiarato deceduto; nessuna data nota.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -599,7 +599,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -648,7 +648,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Spelled IRENO on the gravestone. Son of Pietro and Arpalice/Candida (owner's certain statement).",
+  "notes": "Sulla lapide è scritto IRENO: nato il 3 settembre 1944, morto l'11 ottobre 1996. Figlio di Pietro e Candida (certezza della famiglia).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -701,7 +701,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlia di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -750,7 +750,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -799,7 +799,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlia di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -848,7 +848,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -897,7 +897,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlia di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -946,7 +946,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlia di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -995,7 +995,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1044,7 +1044,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Vital status, dates and places not stated.",
+  "notes": "Figlia di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1093,7 +1093,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "A fourteenth birth: 'another kid was given birth but deceased within weeks'. Sex, name, year unknown. Birth position in the family unknown.",
+  "notes": "Un quattordicesimo figlio, morto poche settimane dopo la nascita (ricordo della famiglia): sesso, nome e anno non noti.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1142,7 +1142,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Pietro Cendron born 1910 in Istrana in the public tree of Francesca Bortolanza: son of Guglielmo Cendron and Eugenia Rossi, brother of Candida 1901, Maria 1902, Giovanni 1903, Candida 1904, Giovanni 1909, Teresa 1912, Isacco 1913, Elisa 1916, Virginio 1917, Virginio 1920-1969. His own page (spouse, children) not yet read. 18 Dec: his tree page shows no spouse and no children; his birth date (13 Jul 1910) differs from the gravestone's Pietro (30 Aug 1909) — most likely NOT the same person (contradicting dates).",
+  "notes": "Pietro Cendron nato nel 1910 a Istrana nell'albero pubblico di Francesca Bortolanza: figlio di Guglielmo Cendron e di Eugenia Rossi. Non è il nostro Pietro, nato il 30 agosto 1909 da Giuseppe.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1195,7 +1195,7 @@
   "spouse_names": [
    "Eugenia Rossi (1878-1945)"
   ],
-  "notes": "Guglielmo Cendron, born 25 Apr 1877 at Istrana (military-roll index; two public trees), son of Luigi Cendron and Candida Zanatta; husband of Eugenia Rossi. His son Pietro (born 1910) is a different man from our Pietro (born 1909, son of Giuseppe): the marriage act of 1933 gives Giuseppe as father. Branch related by nickname and place, exact link not shown.",
+  "notes": "Guglielmo Cendron, nato il 25 aprile 1877 a Istrana (indice dei ruoli matricolari; due alberi pubblici), figlio di Luigi Cendron e di Candida Zanatta, marito di Eugenia Rossi. Suo figlio Pietro (nato nel 1910) non è il nostro Pietro (nato nel 1909, figlio di Giuseppe): l'atto di matrimonio del 1933 dà Giuseppe come padre. Ramo legato dal soprannome e dal luogo; legame esatto non dimostrato.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1250,7 +1250,7 @@
   "spouse_names": [
    "Guglielmo Cendron (1877-1966)"
   ],
-  "notes": "Eugenia Rossi, wife of Guglielmo Cendron; parents Bortolo Rossi and Anna Rossi per the public tree. Her son Pietro (born 1910) is not our Pietro (born 1909, son of Giuseppe Cendron).",
+  "notes": "Eugenia Rossi, moglie di Guglielmo Cendron; genitori Bortolo Rossi e Anna Rossi secondo l'albero pubblico. Suo figlio Pietro (nato nel 1910) non è il nostro Pietro (nato nel 1909, figlio di Giuseppe Cendron).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1304,7 +1304,7 @@
   "spouse_names": [
    "Candida Zanata (1846)"
   ],
-  "notes": "Luigi Cendron, born about 1844 at Santa Bona, married at Villanova d'Istrana; wife Candida Zanatta; sons Eugenio (1876) and Guglielmo (1877) born at Istrana (military-roll index). Branch of the same nickname ('Pitussi'); exact link to our line not shown.",
+  "notes": "Luigi Cendron, nato intorno al 1844 a Santa Bona, sposato a Villanova d'Istrana; moglie Candida Zanatta; figli Eugenio (1876) e Guglielmo (1877) nati a Istrana (indice dei ruoli matricolari). Ramo dello stesso soprannome («Pitussi»); legame esatto con la nostra linea non dimostrato.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1361,7 +1361,7 @@
   "spouse_names": [
    "Luigi Cendron (1844-)"
   ],
-  "notes": "Wife of Luigi Cendron. The given name Candida recurs in this family (her, two granddaughters born 1901 and 1904, and the name on Pietro's wife's gravestone).",
+  "notes": "Moglie di Luigi Cendron. Il nome Candida ricorre in questa famiglia: lei, due nipoti nate nel 1901 e nel 1904, e il nome sulla lapide della moglie di Pietro.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1402,7 +1402,7 @@
   "father_name": "Luigi Cendron",
   "mother_name": "Candida Zanatta",
   "spouse_names": [],
-  "notes": "Son of Luigi Cendron (I0027) and Candida Zanata (I0028) per the roll and two public trees. Brother of Guglielmo (I0025).",
+  "notes": "Figlio di Luigi Cendron (I0027) e di Candida Zanatta (I0028) secondo l'indice dei ruoli matricolari e due alberi pubblici. Fratello di Guglielmo (I0025).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1442,7 +1442,7 @@
   "father_name": "Sante Cendron",
   "mother_name": "Adriana Rizzato",
   "spouse_names": [],
-  "notes": "Olivo Cendron, born 12 Dec 1876 at Istrana, farmer, son of Sante Cendron and Adriana Rizzato (military-roll index). Spouse and children not known. Not the father of our Pietro (the marriage act of 1933 names Giuseppe).",
+  "notes": "Olivo Cendron, nato il 12 dicembre 1876 a Istrana, contadino, figlio di Sante Cendron e di Adriana Rizzato (indice dei ruoli matricolari). Coniuge e figli non noti. Non è il padre del nostro Pietro: l'atto di matrimonio del 1933 indica Giuseppe.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1482,7 +1482,7 @@
   "father_name": "Santo Cendron",
   "mother_name": "Andreanna Rizzato",
   "spouse_names": [],
-  "notes": "Amedeo Cendron, born 24 Mar 1879 at Istrana, farmer, son of Santo Cendron and Andreanna Rizzato (military-roll index). Spouse and children not known. Not the father of our Pietro (the marriage act of 1933 names Giuseppe).",
+  "notes": "Amedeo Cendron, nato il 24 marzo 1879 a Istrana, contadino, figlio di Santo Cendron e di Andreanna Rizzato (indice dei ruoli matricolari). Coniuge e figli non noti. Non è il padre del nostro Pietro: l'atto di matrimonio del 1933 indica Giuseppe.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1522,7 +1522,7 @@
   "father_name": "Antonio Cendron",
   "mother_name": "Luigia Cocchetto",
   "spouse_names": [],
-  "notes": "Villorba line.",
+  "notes": "Linea di Villorba: Angelo Cendron, nato il 29 maggio 1878, contadino, figlio di Antonio Cendron e di Luigia Cocchetto (indice dei ruoli matricolari). Legame con la nostra famiglia non accertato.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1562,7 +1562,7 @@
   "father_name": "Lodovico Cendron",
   "mother_name": "Luigia Meneghetti",
   "spouse_names": [],
-  "notes": "Villorba line.",
+  "notes": "Linea di Villorba: Giuseppe Cendron, nato il 15 ottobre 1879, contadino, figlio di Lodovico Cendron e di Luigia Meneghetti (indice dei ruoli matricolari). Legame non accertato.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1602,7 +1602,7 @@
   "father_name": "Giuseppe Cendron",
   "mother_name": "Angela Galeazzo",
   "spouse_names": [],
-  "notes": "Paese line; brother of Luigi (I0040).",
+  "notes": "Linea di Paese: Ettore Cendron, nato il 24 aprile 1879, contadino, figlio di Giuseppe Cendron e di Angela Galeazzo (indice dei ruoli matricolari); fratello di Luigi (I0040).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1642,7 +1642,7 @@
   "father_name": "Luigi Cendron",
   "mother_name": "Virginia Bortoletto",
   "spouse_names": [],
-  "notes": "Treviso city line.",
+  "notes": "Linea della città di Treviso: Umberto Cendron, nato il 1º giugno 1880, contadino, figlio di Luigi Cendron e di Virginia Bortoletto (indice dei ruoli matricolari).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1682,7 +1682,7 @@
   "father_name": "Giuseppe Cendron",
   "mother_name": "Angela Galeazzo",
   "spouse_names": [],
-  "notes": "Paese line; brother of Ettore (I0038).",
+  "notes": "Linea di Paese: Luigi Cendron, nato il 30 aprile 1875, contadino, figlio di Giuseppe Cendron e di Angela Galeazzo (indice dei ruoli matricolari); fratello di Ettore (I0038).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1717,7 +1717,7 @@
   "spouse_names": [
    "Adriana Rizzato"
   ],
-  "notes": "Father of the conscript Olivo (I0034); known from the roll index only.",
+  "notes": "Padre del coscritto Olivo (I0034); noto solo dall'indice dei ruoli matricolari.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -1748,7 +1748,7 @@
   "spouse_names": [
    "Andreanna Rizzato"
   ],
-  "notes": "Father of the conscript Amedeo (I0035); known from the roll index only. Sante and Santo may be brothers (wives Adriana and Andreanna Rizzato may be sisters): not shown.",
+  "notes": "Padre del coscritto Amedeo (I0035); noto solo dall'indice. Sante e Santo potrebbero essere fratelli (le mogli Adriana e Andreanna Rizzato forse sorelle).",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -1777,7 +1777,7 @@
   "spouse_names": [
    "Angela Borsato (Barsato)"
   ],
-  "notes": "Istrana farmer's family in the civil index 1892-1902: children Matilde (b. 1892), Riccardo (b. 1895), Virginio (b. 1897), Angelo (b. 1898), Agnese (b. 1902) (S0045). Relation to our family unknown.",
+  "notes": "Famiglia di contadini di Istrana nell'indice di stato civile 1892-1902: cinque figli tra il 1892 e il 1902 (con la moglie Angela Borsato, I0044).",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1810,7 +1810,7 @@
   "spouse_names": [
    "Carlo Cendron"
   ],
-  "notes": "Wife of Carlo Cendron of Istrana; five children in the civil index 1892-1902 (S0045).",
+  "notes": "Moglie di Carlo Cendron di Istrana; cinque figli nell'indice di stato civile 1892-1902.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1841,7 +1841,7 @@
   "spouse_names": [
    "Marianna Colusso"
   ],
-  "notes": "Istrana; father of Agnese Cendron (1885-1901) per the death index (S0045).",
+  "notes": "Di Istrana; padre di Agnese Cendron (1885-1901) secondo l'indice delle morti.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -1885,9 +1885,9 @@
   "spouse_names": [
    "Luigia Tessaro (or Cessaro)"
   ],
-  "notes": "Husband of Luigia Tessaro and father of Pietro (I0001): marriage act of 1933 (S0046) and banns of January 1902 (S0049). Son of Michele Cendron and Veneranda Rizzato, so neither the Giuseppe born 1868 (son of Francesco detto Petusso) nor the Giuseppe born 1879 at Villorba (son of Lodovico).",
+  "notes": "Marito di Luigia Tessaro e padre di Pietro (I0001): atto di matrimonio del 1933 e pubblicazioni del gennaio 1902. Figlio di Michele Cendron e di Veneranda Rizzato, contadini di Istrana. Le pubblicazioni lo dicono nato e residente a Istrana, maggiorenne nel gennaio 1902: nato quindi prima del 1881. La sua nascita non è nei registri online di Istrana.",
   "bio_it": "Giuseppe Cendron, contadino di Istrana, nato prima del 1881, figlio di Michele Cendron e di Veneranda Rizzato. Nel gennaio 1902 furono pubblicate le nozze con Luigia Tessaro di Vedelago, minorenne, figlia di Pietro e Teresa Armatore; il matrimonio fu celebrato a Vedelago. Padre di Anna (1868), Tarquinio (1874) e Pietro (1909).",
-  "bio_en": "Giuseppe Cendron, farmer of Istrana, born before 1881, son of Michele Cendron and Veneranda Rizzato. In January 1902 his banns with Luigia Tessaro of Vedelago were published; she was under age, daughter of Pietro and Teresa Armatore, and the marriage was celebrated at Vedelago. Father of Anna (1868), Tarquinio (1874) and Pietro (1909).",
+  "bio_en": null,
   "flags": [
    "birth record not online (Istrana)",
    "identity established by two records"
@@ -1905,7 +1905,7 @@
   "status": "provisional",
   "title": null,
   "variants": [
-   "Cessaro (same surname, spelled either way in the index)"
+   "Cessaro (lo stesso cognome, scritto in entrambi i modi nell'indice)"
   ],
   "birth": {
    "date": null,
@@ -1934,9 +1934,9 @@
   "spouse_names": [
    "Giuseppe Cendron"
   ],
-  "notes": "Wife of Giuseppe Cendron, mother of Pietro: banns of 1902 (S0049) and marriage act of 1933 ('fu', deceased before February 1933). Born at Vedelago, under age in January 1902; daughter of Pietro Tessaro and Teresa Armatore. Her parents' marriage: Vedelago, 27 February 1873 (index S0050).",
+  "notes": "Moglie di Giuseppe Cendron, madre di Pietro: pubblicazioni del 1902 e atto di matrimonio del 1933 («fu»: era già morta nel febbraio 1933). Nata a Vedelago, minorenne nel gennaio 1902: nata quindi dopo il 1880. La data di nascita non è ancora stata trovata.",
   "bio_it": "Luigia Tessaro nacque a Vedelago tra il 1881 e il 1885 da Pietro Tessaro e Teresa Armatore, contadini. Nel 1902 sposò Giuseppe Cendron di Istrana. Era già morta nel febbraio 1933, quando il figlio Pietro si sposò.",
-  "bio_en": "Luigia Tessaro was born at Vedelago between 1881 and 1885, daughter of the farmers Pietro Tessaro and Teresa Armatore. In 1902 she married Giuseppe Cendron of Istrana. She had died before February 1933, when her son Pietro married.",
+  "bio_en": null,
   "flags": [
    "surname to verify"
   ],
@@ -1969,7 +1969,7 @@
   "spouse_names": [
    "Claudia Lorenzetto"
   ],
-  "notes": "Father of Candida Sartor (I0002/I0003) per the marriage act of 1933 (S0046). Not yet linked to the Sartor families of Istrana in the index.",
+  "notes": "Padre di Candida Sartor secondo l'atto di matrimonio del 1933. Non ancora collegato alle famiglie Sartor di Istrana presenti nell'indice.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2000,7 +2000,7 @@
   "spouse_names": [
    "Augusto Sartor"
   ],
-  "notes": "Mother of Candida Sartor per the marriage act of 1933 (S0046). Istrana Lorenzetto families exist in the index (Angelo x Margherita Pozzobon; Cesare b. 1892): not yet linked.",
+  "notes": "Madre di Candida Sartor secondo l'atto di matrimonio del 1933. Nell'indice compaiono famiglie Lorenzetto di Istrana; nessun legame ancora stabilito.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2044,9 +2044,9 @@
   "spouse_names": [
    "Veneranda Rizzato"
   ],
-  "notes": "Michele Cendron, farmer of Istrana: husband of Veneranda Rizzato and father of Giuseppe (banns of 1902, S0049), of Anna (b. 1868) and of Tarquinio (b. 1874) (index, S0045). The public tree gives him as born in 1829 at Villanova d'Istrana, son of Francesco Cendron and Maria Maggiolo — not yet verified by a record. Both he and Veneranda were alive in January 1902 (the banns do not mark them 'fu'). His own birth and marriage fall before civil registration (1871): parish registers only.",
+  "notes": "Michele Cendron, contadino di Istrana: marito di Veneranda Rizzato e padre di Giuseppe (pubblicazioni del 1902), di Anna (1868) e di Tarquinio (1874). Un albero pubblico lo dice nato nel 1829 a Villanova d'Istrana, figlio di Francesco Cendron e Maria Maggiolo: non ancora provato da un atto.",
   "bio_it": "Michele Cendron, contadino di Istrana: padre di Anna (1868), Tarquinio (1874) e Giuseppe, marito di Veneranda Rizzato. Un albero pubblico lo dice nato nel 1829 a Villanova d'Istrana, figlio di Francesco Cendron e Maria Maggiolo: non ancora provato da un atto. Lui e la moglie erano vivi nel gennaio 1902.",
-  "bio_en": "Michele Cendron, farmer of Istrana: father of Anna (1868), Tarquinio (1874) and Giuseppe, husband of Veneranda Rizzato. A public tree gives him as born in 1829 at Villanova d'Istrana, son of Francesco Cendron and Maria Maggiolo: not yet proved by a record. He and his wife were alive in January 1902.",
+  "bio_en": null,
   "flags": [
    "parents unknown"
   ],
@@ -2093,9 +2093,9 @@
   "spouse_names": [
    "Michele Cendron"
   ],
-  "notes": "Wife of Michele Cendron, mother of Anna (1868), Tarquinio (1874) and Giuseppe (banns 1902, S0049; index S0045). Born 1831 or 1851 per the public tree (two readings); alive in January 1902.",
+  "notes": "Moglie di Michele Cendron, madre di Anna (1868), Tarquinio (1874) e Giuseppe. Nata nel 1831 o nel 1851 secondo l'albero pubblico; viva nel gennaio 1902.",
   "bio_it": "Veneranda Rizzato, moglie di Michele Cendron e madre di Anna, Tarquinio e Giuseppe. Nata nel 1831 o nel 1851 secondo l'albero pubblico; viva nel gennaio 1902.",
-  "bio_en": "Veneranda Rizzato, wife of Michele Cendron and mother of Anna, Tarquinio and Giuseppe. Born in 1831 or in 1851 according to the public tree; alive in January 1902.",
+  "bio_en": null,
   "flags": [],
   "sources": [
    "S0037"
@@ -2130,9 +2130,9 @@
   "spouse_names": [
    "Teresa Armatore"
   ],
-  "notes": "Husband of Teresa Armatore, father of Luigia: named in the banns of 1902 (S0049); his marriage is in the index (S0050): 27 February 1873 at Vedelago.",
+  "notes": "Marito di Teresa Armatore, padre di Luigia: nominato nelle pubblicazioni del 1902; il suo matrimonio è nell'indice: 27 febbraio 1873 a Vedelago.",
   "bio_it": "Pietro Tessaro, contadino di Vedelago, figlio di Luigi Tessaro e Marianna Antonello. Sposò Teresa Armatore il 27 febbraio 1873 a Vedelago (indice di stato civile). Padre di Luigia, Maria e Marianna.",
-  "bio_en": "Pietro Tessaro, farmer of Vedelago, son of Luigi Tessaro and Marianna Antonello. He married Teresa Armatore on 27 February 1873 at Vedelago (civil index). Father of Luigia, Maria and Marianna.",
+  "bio_en": null,
   "flags": [],
   "sources": []
  },
@@ -2174,9 +2174,9 @@
   "spouse_names": [
    "Pietro Tessaro"
   ],
-  "notes": "Wife of Pietro Tessaro, mother of Luigia: banns of 1902 (S0049); index (S0050): born 16 August 1851 at Albaredo, daughter of Antonio and Angela Favero; married 27 February 1873.",
+  "notes": "Moglie di Pietro Tessaro, madre di Luigia: pubblicazioni del 1902; indice: nata il 16 agosto 1851 ad Albaredo, figlia di Antonio Armatore e di Angela Favaro.",
   "bio_it": "Teresa Armatore nacque il 16 agosto 1851 ad Albaredo di Vedelago da Antonio Armatore e Angela Favaro. Sposò Pietro Tessaro il 27 febbraio 1873. La sorella Maria sposò Angelo Bordignon nel 1882.",
-  "bio_en": "Teresa Armatore was born on 16 August 1851 at Albaredo di Vedelago, daughter of Antonio Armatore and Angela Favaro. She married Pietro Tessaro on 27 February 1873. Her sister Maria married Angelo Bordignon in 1882.",
+  "bio_en": null,
   "flags": [
    "surname to verify"
   ],
@@ -2211,7 +2211,7 @@
   "spouse_names": [
    "Marianna Antonello"
   ],
-  "notes": "Father of Pietro Tessaro (I0052) per the marriage index entry of 1873 (S0050). Nothing else known.",
+  "notes": "Padre di Pietro Tessaro (I0052) secondo la voce d'indice del matrimonio del 1873. Nient'altro di noto.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2244,7 +2244,7 @@
   "spouse_names": [
    "Luigi Tessaro"
   ],
-  "notes": "Mother of Pietro Tessaro (I0052) per the marriage index entry of 1873 (S0050).",
+  "notes": "Madre di Pietro Tessaro (I0052) secondo la voce d'indice del matrimonio del 1873.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2259,7 +2259,7 @@
   "status": "lead",
   "title": null,
   "variants": [
-   "Armatore as indexed"
+   "Armatore (come indicizzato)"
   ],
   "birth": {
    "date": null,
@@ -2283,7 +2283,7 @@
   },
   "occupation": null,
   "residence": "Vedelago",
-  "birth_text": "1826",
+  "birth_text": null,
   "father": null,
   "mother": null,
   "spouses": [
@@ -2298,9 +2298,9 @@
   "spouse_names": [
    "Angela Favaro (Favero)"
   ],
-  "notes": "Father of Teresa Armatore (I0053) per her marriage and birth entries (S0050).",
+  "notes": "Padre di Teresa Armatore (I0053) secondo le voci d'indice del suo matrimonio e della sua nascita; morto a Vedelago il 17 novembre 1890.",
   "bio_it": "Antonio Armatore, nato a Treviso nel 1826, marito di Angela Favaro, padre di Teresa (1851) e Maria (1856); morì a Vedelago il 17 novembre 1890.",
-  "bio_en": "Antonio Armatore, born at Treviso in 1826, husband of Angela Favaro, father of Teresa (1851) and Maria (1856); died at Vedelago on 17 November 1890.",
+  "bio_en": null,
   "flags": [],
   "sources": [
    "S0050"
@@ -2336,7 +2336,7 @@
   "spouse_names": [
    "Antonio Armatore"
   ],
-  "notes": "Mother of Teresa Armatore (I0053) per her marriage entry (S0050).",
+  "notes": "Madre di Teresa Armatore (I0053) secondo la voce d'indice del matrimonio.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2374,7 +2374,7 @@
   "spouse_names": [
    "Angelo Bordignon"
   ],
-  "notes": "Sister of Teresa Armatore; married Angelo Bordignon on 19 January 1882 (S0050).",
+  "notes": "Sorella di Teresa Armatore; sposò Angelo Bordignon il 19 gennaio 1882.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2403,7 +2403,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Daughter of Pietro Tessaro and Teresa Armatore (S0050: index entry as parent of Marianna Tessaro). Sister of Luigia (I0047); dates not read yet.",
+  "notes": "Figlia di Pietro Tessaro e di Teresa Armatore (voce d'indice come genitore di Marianna). Sorella di Luigia (I0047); date non ancora lette.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2430,7 +2430,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Daughter of Pietro Tessaro and Teresa Armatore (S0050). Sister of Luigia (I0047); dates not read yet.",
+  "notes": "Figlia di Pietro Tessaro e di Teresa Armatore. Sorella di Luigia (I0047); date non ancora lette.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
@@ -2468,9 +2468,9 @@
   "spouse_names": [
    "Ferdinando Marcon"
   ],
-  "notes": "Daughter of Michele Cendron and Veneranda Rizzato; married Ferdinando Marcon on 14 July 1889 (index). Sister of Giuseppe (I0046).",
+  "notes": "Figlia di Michele Cendron e di Veneranda Rizzato; sposò Ferdinando Marcon il 14 luglio 1889 (indice). Sorella di Giuseppe (I0046).",
   "bio_it": "Anna Cendron, figlia di Michele e Veneranda, nata nel 1868 a Villanova d'Istrana; sposò Ferdinando Marcon il 14 luglio 1889. Sorella di Giuseppe.",
-  "bio_en": "Anna Cendron, daughter of Michele and Veneranda, born in 1868 at Villanova d'Istrana; married Ferdinando Marcon on 14 July 1889. Sister of Giuseppe.",
+  "bio_en": null,
   "flags": [
    "index only"
   ],
@@ -2510,9 +2510,9 @@
   "spouse_names": [
    "Eugenia Cavallin"
   ],
-  "notes": "Son of Michele Cendron and Veneranda Rizzato (index: 'Veneranda Pizzato, Michiele'); married Eugenia Cavallin on 24 May 1897. A son Antonio Vittorio died in 1905 at Montebelluna (index). Brother of Giuseppe (I0046).",
+  "notes": "Figlio di Michele Cendron e di Veneranda Rizzato (indice: «Veneranda Pizzato, Michiele»); sposò Eugenia Cavallin il 24 maggio 1897.",
   "bio_it": "Tarquinio Cendron, figlio di Michele e Veneranda, nato nel 1874 a Villanova d'Istrana; sposò Eugenia Cavallin il 24 maggio 1897. Fratello di Giuseppe.",
-  "bio_en": "Tarquinio Cendron, son of Michele and Veneranda, born in 1874 at Villanova d'Istrana; married Eugenia Cavallin on 24 May 1897. Brother of Giuseppe.",
+  "bio_en": null,
   "flags": [
    "index only"
   ],
@@ -2565,9 +2565,9 @@
   "spouse_names": [
    "Maria Maggiolo"
   ],
-  "notes": "Public tree (mariludarkene): Francesco Cendron 1787-1859, husband of Maria Maggiolo, father of Olivo 1808, Giuseppe 1813, Santo 1815, Sante 1820, Francesco detto Petusso 1821, Bonifacio 1824, Giovanna 1828, Michele 1829; son of Sante Cendron 1754 and Mattea Zanon. No record seen yet; Napoleonic registers 1806-1815 could verify the children.",
+  "notes": "Albero pubblico: Francesco Cendron 1787-1859, marito di Maria Maggiolo; padre di diversi figli, e secondo l'albero di Michele (1829).",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2611,9 +2611,9 @@
   "spouse_names": [
    "Francesco Cendron"
   ],
-  "notes": "Public tree: Maria Maggiolo 1789-, wife of Francesco Cendron, daughter of Francesco Maggiolo and Giovanna Olivasso. No record seen yet.",
+  "notes": "Albero pubblico: Maria Maggiolo, nata nel 1789, moglie di Francesco Cendron, figlia di Francesco Maggiolo e di Giovanna Olivasso.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2657,9 +2657,9 @@
   "spouse_names": [
    "Mattea Zanon"
   ],
-  "notes": "Public tree: Sante Cendron 1754-, husband of Mattea Zanon, father of Francesco (1787). Not the Sante Cendron who was father of the conscript Olivo (I0041).",
+  "notes": "Albero pubblico: Sante Cendron, nato nel 1754, marito di Mattea Zanon, padre di Francesco (1787). Non è il Sante Cendron padre del coscritto Olivo (I0034).",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2694,9 +2694,9 @@
   "spouse_names": [
    "Sante Cendron"
   ],
-  "notes": "Public tree: wife of Sante Cendron (1754), mother of Francesco (1787). No record seen yet.",
+  "notes": "Albero pubblico: moglie di Sante Cendron (1754), madre di Francesco (1787).",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2729,9 +2729,9 @@
   "spouse_names": [
    "Giovanna Olivasso"
   ],
-  "notes": "Public tree: father of Maria Maggiolo (1789). No record seen yet.",
+  "notes": "Albero pubblico: padre di Maria Maggiolo (1789).",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2764,9 +2764,9 @@
   "spouse_names": [
    "Francesco Maggiolo"
   ],
-  "notes": "Public tree: mother of Maria Maggiolo (1789). No record seen yet.",
+  "notes": "Albero pubblico: madre di Maria Maggiolo (1789).",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2817,9 +2817,9 @@
   "spouse_names": [
    "Domenica Giurato"
   ],
-  "notes": "Public tree: Olivo Cendron 1719-1754, husband of Domenica Giurato (died 1768), father of Sante (1754). No record seen: parish registers only.",
+  "notes": "Albero pubblico: Olivo Cendron 1719-1754, marito di Domenica Giurato (morta nel 1768), padre di Sante (1754). Nessun atto visto: restano solo i registri parrocchiali.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2863,9 +2863,9 @@
   "spouse_names": [
    "Olivo Cendron"
   ],
-  "notes": "Public tree: wife of Olivo Cendron, died 1768. No record seen.",
+  "notes": "Albero pubblico: moglie di Olivo Cendron, morta nel 1768.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2882,7 +2882,7 @@
   "status": "lead",
   "title": null,
   "variants": [
-   "Anzolo (Venetian form)"
+   "Anzolo (forma veneta)"
   ],
   "birth": {
    "date": "1692",
@@ -2911,9 +2911,9 @@
   "spouse_names": [
    "Maddalena (surname not given)"
   ],
-  "notes": "Public tree: Angelo (Anzolo) Cendron 1692-?, husband of Maddalena (1696- circa 1756), father of Olivo (1719). Son of Leonardo Cendron and Angela: the tree itself marks this as uncertain. No record seen.",
+  "notes": "Albero pubblico: Angelo (Anzolo) Cendron, nato nel 1692, marito di Maddalena (1696 - circa 1756), padre di Olivo (1719). Figlio di Leonardo Cendron e di Angela: già nell'albero questo passaggio è segnato come incerto.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -2966,9 +2966,9 @@
   "spouse_names": [
    "Angelo (Anzolo) Cendron"
   ],
-  "notes": "Public tree: Maddalena 1696-circa 1756, wife of Angelo Cendron; surname not given in the tree. No record seen.",
+  "notes": "Albero pubblico: Maddalena 1696 - circa 1756, moglie di Angelo Cendron; il cognome non è indicato.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -3003,9 +3003,9 @@
   "spouse_names": [
    "Angela (surname not given)"
   ],
-  "notes": "Public tree: Leonardo Cendron, husband of Angela, father of Angelo (1692) — marked uncertain in the tree itself. The earliest Cendron it names. No record seen.",
+  "notes": "Albero pubblico: Leonardo Cendron, marito di Angela, padre di Angelo (1692): già nell'albero è segnato come incerto. È il Cendron più antico nominato dall'albero. Nessun atto visto.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only",
    "uncertain even in the tree"
@@ -3039,9 +3039,9 @@
   "spouse_names": [
    "Leonardo Cendron"
   ],
-  "notes": "Public tree: wife of Leonardo Cendron; surname not given. Uncertain in the tree. No record seen.",
+  "notes": "Albero pubblico: moglie di Leonardo Cendron; cognome non indicato. Incerta anche nell'albero.",
   "bio_it": "Generazione nota solo da un albero pubblico (Geneanet, albero di Francesca Bortolanza): nessun atto visto finora. Le date sono indicative.",
-  "bio_en": "A generation known only from a public tree (Geneanet, Francesca Bortolanza's tree): no record seen so far. The dates are indicative.",
+  "bio_en": null,
   "flags": [
    "tree only"
   ],
@@ -3054,7 +3054,7 @@
   "sex": "M",
   "living": false,
   "status": "lead",
-  "title": "Don (priest of the Società San Paolo)",
+  "title": "Don (prete della Società San Paolo)",
   "variants": [],
   "birth": {
    "date": "13/01/1914",
@@ -3077,9 +3077,9 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Born at Villanova d'Istrana on 13 January 1914, the year after our Giuseppe's daughter and the generation of Giuseppe's sons; entered the Paulists at Alba; missionary in Colombia. A public figure. Relationship to our family not established: a son of Tarquinio (b. 1874) or of another Cendron of Villanova is possible.",
+  "notes": "Nato a Villanova d'Istrana il 13 gennaio 1914, dello stesso anno dei figli di Giuseppe; entrato nella Società San Paolo, missionario in Colombia. Porta il nome di Stanislao; la parentela con la nostra famiglia non è accertata.",
   "bio_it": "Don Attilio Stanislao Cendron, nato a Villanova d'Istrana il 13 gennaio 1914, sacerdote della Società San Paolo e missionario in Colombia. Della stessa generazione dei figli di Giuseppe: la parentela esatta non è accertata.",
-  "bio_en": "Don Attilio Stanislao Cendron, born at Villanova d'Istrana on 13 January 1914, priest of the Società San Paolo and missionary in Colombia. Of the same generation as Giuseppe's children: the exact relationship is not established.",
+  "bio_en": null,
   "flags": [
    "public figure",
    "relationship unproven"
@@ -3118,9 +3118,9 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Living person. Public professional information only (Diocesi di Treviso directory). Born at Villanova d'Istrana; ordained in 1990, so born around 1960-1965: the generation of Pietro's grandchildren. Shares the name Ireno with Pietro's son Ireno (1944-1996): possibly his son — not established. never to be published.",
+  "notes": "Sacerdote diocesano, nato a Villanova d'Istrana, ordinato il 19 maggio 1990; parroco di Fossalta di Piave (Immacolata Concezione) e coordinatore della collaborazione pastorale (annuario della Diocesi di Treviso). Porta il nome di Ireno, figlio di Pietro: la parentela non è accertata. Vivente: solo informazioni pubbliche.",
   "bio_it": "Don Ireneo Clemente Cendron, sacerdote, nato a Villanova d'Istrana, ordinato il 19 maggio 1990, parroco di Fossalta di Piave (annuario della Diocesi di Treviso). Porta il nome di Ireno, figlio di Pietro: la parentela non è accertata.",
-  "bio_en": "Don Ireneo Clemente Cendron, priest, born at Villanova d'Istrana, ordained on 19 May 1990, parish priest of Fossalta di Piave (Diocese of Treviso directory). He shares the name of Ireno, Pietro's son: the relationship is not established.",
+  "bio_en": null,
   "flags": [
    "living",
    "public figure",
