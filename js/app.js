@@ -157,7 +157,7 @@
     var bio = l === 'en' ? (p.bio_en || p.bio_it) : (p.bio_it || p.bio_en);
     var lst = function (ids) { return ids.length ? '<ul>' + ids.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') + '</ul>' : '<p class="hint">—</p>'; };
     var src = (p.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title)) + (s.institution ? '<div class="where">' + esc(t('sources.where')) + ': ' + esc(s.institution) + '</div>' : '') + (s.url ? '<div class="where">' + esc(s.url) + '</div>' : '') + (s.notes ? '<details><summary>' + esc(t('sources.how')) + '</summary><div>' + esc(s.notes) + '</div></details>' : '') + '</li>' : ''; }).join('');
-    var docThumb = function (id) { var d = DOCS_BY[id]; return d ? '<a class="doc-th" href="' + d.file + '" data-doc="' + id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' : ''; };
+    var docThumb = function (id) { var d = DOCS_BY[id]; if (!d) return ''; return d.file ? '<a class="doc-th" href="' + d.file + '" data-doc="' + id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' : '<a class="doc-txt" href="#/docs">' + esc(d.title) + ' ›</a>'; };
     var personDocs = DOCS.filter(function (d) { return (d.persons || []).indexOf(p.id) >= 0; });
     var evtSrc = function (e) { var l = (e.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' + (s.institution ? ' <span class="chip">' + esc(s.institution) + '</span>' : '') : sid; }); return l.length ? '<div class="where">' + esc(t('profile.event_sources')) + ': ' + l.join('; ') + '</div>' : ''; };
     var rels = '<div class="rels"><div><h3>' + esc(pr.parents) + '</h3>' + lst(r.fathers.concat(r.mothers)) + '</div><div><h3>' + esc(pr.spouses) + '</h3>' + lst(r.spouses) + '</div><div><h3>' + esc(pr.children) + '</h3>' + lst(r.children) + '</div>' + (sibs.length ? '<div><h3>' + esc(pr.siblings) + '</h3>' + lst(sibs) + '</div>' : '') + '</div>';
@@ -194,7 +194,7 @@
   }
   function renderDocs() {
     var c = t('docs');
-    $('#docs').innerHTML = DOCS.map(function (d) { return '<article class="doc"><a class="doc-img" href="' + d.file + '" data-doc="' + d.id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' +
+    $('#docs').innerHTML = DOCS.map(function (d) { return '<article class="doc' + (d.file ? '' : ' noimg') + '">' + (d.file ? '<a class="doc-img" href="' + d.file + '" data-doc="' + d.id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' : '') +
       '<div class="doc-body"><h3>' + esc(d.title) + '</h3><p class="lead">' + esc(d.subtitle) + '</p>' +
       '<p class="where"><strong>' + esc(c.cite) + ':</strong> ' + esc(d.cite) + '</p>' +
       (d.transcription ? '<details open><summary>' + esc(c.transcription) + '</summary><pre>' + esc(d.transcription) + '</pre></details>' : '') +

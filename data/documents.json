@@ -89,5 +89,37 @@
   "size": 703545,
   "shot": "images/doc-pubblicazioni-1902-schermata.jpg",
   "cite": "FamilySearch › Italy, Treviso, Treviso, Civil Registration (Tribunale), 1871-1941 › Istrana › Pubblicazioni 1902-1906, 1931-1933 › Image 38 of 452"
+ },
+ {
+  "id": "D3",
+  "title": "Necrologio di Evaristo Cendron — La Tribuna di Treviso, 13 gennaio 2017",
+  "subtitle": "Evaristo Cendron, 79 anni, nato a Istrana, contadino a Sant'Elena di Silea; morto l'11 gennaio 2017",
+  "file": null,
+  "alt": "",
+  "transcription": "Evaristo, 79 anni, nato a Istrana, lascia dopo una breve ma difficile malattia, la moglie Anna Maria Mestriner, i 5 figli Antonella, Ireno, Agnese, Laura e Nicola e gli 11 nipoti, tra cui l'assessore Rossella Cendron.",
+  "where_title": "Dove si trova",
+  "where": [
+   "La Tribuna di Treviso, cronaca, 13 gennaio 2017: «Addio a Cendron, domani il funerale».",
+   "Articolo pubblico e gratuito sul sito del giornale (link qui sotto)."
+  ],
+  "link": "https://tribunatreviso.gelocal.it/treviso/cronaca/2017/01/13/news/addio-a-cendron-domani-il-funerale-1.14710009",
+  "link_text": "Apri l'articolo su tribunatreviso.gelocal.it",
+  "persons": [
+   "I0013",
+   "I0080",
+   "I0081",
+   "I0082",
+   "I0083",
+   "I0084",
+   "I0085",
+   "I0005"
+  ],
+  "events": [
+   "E0012"
+  ],
+  "sources": [
+   "S0066"
+  ],
+  "cite": "Cimitero di Cendon di Silea, 45°38'15\"N 12°19'30\"E"
  }
 ]

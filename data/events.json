@@ -204,5 +204,120 @@
   ],
   "note": null,
   "note_it": null
+ },
+ {
+  "id": "E0012",
+  "person": "I0013",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "morte",
+  "date": "11/01/2017",
+  "date_en": "2017-01-11",
+  "precision": "day",
+  "place": null,
+  "confidence": "STRONGLY SUPPORTED",
+  "transcription": "Evaristo, 79 anni, nato a Istrana, lascia dopo una breve ma difficile malattia, la moglie Anna Maria Mestriner, i 5 figli Antonella, Ireno, Agnese, Laura e Nicola e gli 11 nipoti, tra cui l'assessore Rossella Cendron.",
+  "translation": null,
+  "sources": [
+   "S0066"
+  ],
+  "note": "«Evaristo, 79 anni, nato a Istrana, lascia dopo una breve ma difficile malattia, la moglie Anna Maria Mestriner, i 5 figli Antonella, Ireno, Agnese, Laura e Nicola e gli 11 nipoti, tra cui l'assessore Rossella Cendron.» Funerali il 13 gennaio 2017 nella chiesa di Sant'Elena.",
+  "note_it": "«Evaristo, 79 anni, nato a Istrana, lascia dopo una breve ma difficile malattia, la moglie Anna Maria Mestriner, i 5 figli Antonella, Ireno, Agnese, Laura e Nicola e gli 11 nipoti, tra cui l'assessore Rossella Cendron.» Funerali il 13 gennaio 2017 nella chiesa di Sant'Elena.",
+  "doc": "D3"
+ },
+ {
+  "id": "E0013",
+  "person": "I0019",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "nascita",
+  "date": "03/12/1951",
+  "date_en": "1951-12-03",
+  "precision": "day",
+  "place": "Istrana",
+  "confidence": "STRONGLY SUPPORTED",
+  "transcription": null,
+  "translation": null,
+  "sources": [
+   "S0068"
+  ],
+  "note": "Museo del Ciclismo: «Nato a Istrana il 3 dicembre 1951. N.B. Fratello di Guido.»",
+  "note_it": "Museo del Ciclismo: «Nato a Istrana il 3 dicembre 1951. N.B. Fratello di Guido.»"
+ },
+ {
+  "id": "E0014",
+  "person": "I0005",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "nascita",
+  "date": "15/02/1978",
+  "date_en": "1978-02-15",
+  "precision": "day",
+  "place": "Treviso",
+  "confidence": "PROBABLE",
+  "transcription": null,
+  "translation": null,
+  "sources": [
+   "S0070"
+  ],
+  "note": "Dati elettorali (tuttitalia.it): nata a Treviso il 15 febbraio 1978.",
+  "note_it": "Dati elettorali (tuttitalia.it): nata a Treviso il 15 febbraio 1978."
+ },
+ {
+  "id": "E0015",
+  "person": "I0006",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "nascita",
+  "date": "1983",
+  "date_en": "1983",
+  "precision": "year",
+  "place": "Treviso",
+  "confidence": "PROBABLE",
+  "transcription": null,
+  "translation": null,
+  "sources": [
+   "S0074"
+  ],
+  "note": "Profilo dell'autore su TrevisoToday: nato a Treviso nel 1983.",
+  "note_it": "Profilo dell'autore su TrevisoToday: nato a Treviso nel 1983."
+ },
+ {
+  "id": "E0016",
+  "person": "I0076",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "nascita",
+  "date": "05/08/1956",
+  "date_en": "1956-08-05",
+  "precision": "day",
+  "place": "Villanova d'Istrana",
+  "confidence": "STRONGLY SUPPORTED",
+  "transcription": null,
+  "translation": null,
+  "sources": [
+   "S0075"
+  ],
+  "note": "Annuario della Diocesi di Treviso: nato a Villanova d'Istrana il 5 agosto 1956, ordinato il 19 maggio 1990.",
+  "note_it": "Annuario della Diocesi di Treviso: nato a Villanova d'Istrana il 5 agosto 1956, ordinato il 19 maggio 1990."
+ },
+ {
+  "id": "E0017",
+  "person": "I0079",
+  "spouse": "I0087",
+  "spouse_name": null,
+  "type": "matrimonio",
+  "date": "15/10/1925",
+  "date_en": "1925-10-15",
+  "precision": "day",
+  "place": null,
+  "confidence": "PROBABLE",
+  "transcription": null,
+  "translation": null,
+  "sources": [
+   "S0077"
+  ],
+  "note": "Matrimonio con Michele Ungino Gemin il 15 ottobre 1925 (alberi pubblici). Il registro dei matrimoni di Istrana del 1925 è online su FamilySearch: non ancora letto.",
+  "note_it": "Matrimonio con Michele Ungino Gemin il 15 ottobre 1925 (alberi pubblici). Il registro dei matrimoni di Istrana del 1925 è online su FamilySearch: non ancora letto."
  }
 ]

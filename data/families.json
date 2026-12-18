@@ -216,6 +216,40 @@
     "S0037"
    ],
    "basis": "public tree"
+  },
+  {
+   "id": "F0013",
+   "partner1_id": "I0013",
+   "partner2_id": "I0081",
+   "marriage_event_id": null,
+   "status": "established",
+   "confidence": "STRONGLY SUPPORTED",
+   "child_ids": [
+    "I0082",
+    "I0083",
+    "I0084",
+    "I0085",
+    "I0086"
+   ],
+   "note": "Evaristo Cendron x Anna Maria Mestriner; marriage date not published; wife and children named in his obituary (2017).",
+   "source_ids": [
+    "S0066"
+   ],
+   "basis": "obituary"
+  },
+  {
+   "id": "F0014",
+   "partner1_id": "I0087",
+   "partner2_id": "I0079",
+   "marriage_event_id": "E0017",
+   "status": "probable",
+   "confidence": "PROBABLE",
+   "child_ids": [],
+   "note": "Michele Ungino Gemin x Adele Maria Cendron, 15 Oct 1925 (public trees).",
+   "source_ids": [
+    "S0077"
+   ],
+   "basis": "public trees"
   }
  ]
 }

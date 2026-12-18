@@ -41,18 +41,39 @@
 2 DATE ABT 1948
 2 PLAC Istrana, Treviso, Veneto, Italia
 2 NOTE confidence: STRONGLY SUPPORTED
+1 OCCU ciclista dilettante (U.S. Salco, 1970), accompagnatore volontario UC Trevigiani
 1 NOTE Guido Cendron, born at Istrana on 8 Oct 1948 (owner's statement), son of Pietro and Candida; lives in Silea. Father of Stefano (the owner of this research), Pierpaolo and Rossella (owner's statement, 18 Dec 2026). The Guido Cendron of Cadon
 1 SOUR @S0022@
+1 SOUR @S0067@
+1 SOUR @S0069@
 0 @I0005@ INDI
 1 NAME Rossella /Cendron/
 1 _LIVING Y
 1 SEX F
-1 NOTE Rossella Cendron, daughter of Guido Cendron, sister of Stefano and Pierpaolo, granddaughter of Pietro and Candida (owner's statement). Mayor of Silea since 2025 and regional councillor of the Veneto (Le Civiche Venete); lives in Silea, from
+1 BIRT
+2 DATE 15 FEB 1978
+2 PLAC Treviso, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU sindaca di Silea (2017-2025), consigliera regionale del Veneto
+1 NOTE Rossella Cendron, daughter of Guido (owner's statement), born in Treviso on 15 February 1978 (election data); niece of Evaristo (named among his 'nipoti' in his obituary, 2017). Political Science graduate (Padua), employee of the Province o
+1 SOUR @S0064@
+1 SOUR @S0066@
+1 SOUR @S0070@
+1 SOUR @S0071@
+1 SOUR @S0072@
+1 SOUR @S0073@
 0 @I0006@ INDI
 1 NAME Nicola /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Nicola Cendron, son of Augusto Cendron and grandson of Pietro and Candida (owner's statement). Journalist (TrevisoToday) from Silea. Living.
+1 BIRT
+2 DATE ABT 1983
+2 PLAC Treviso, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 OCCU giornalista, responsabile di TrevisoToday
+1 NOTE Nicola Cendron, son of Augusto (owner's statement), born in Treviso in 1983, degree in Communication Sciences (Padua); Radio Veneto Uno 2006-2016, professional journalist since 2010, head of TrevisoToday since 2016. Distinct from Nicola, so
+1 SOUR @S0019@
+1 SOUR @S0074@
 0 @I0007@ INDI
 1 NAME Giacomo /Cendron/
 1 SEX M
@@ -106,7 +127,18 @@
 0 @I0013@ INDI
 1 NAME Evaristo /Cendron/
 1 SEX M
-1 NOTE Stated deceased; no dates known.
+1 BIRT
+2 DATE ABT 1937
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 DEAT
+2 DATE 11 JAN 2017
+2 NOTE confidence: STRONGLY SUPPORTED
+1 OCCU contadino (azienda agricola a Sant'Elena di Silea)
+1 NOTE Evaristo Cendron, born at Istrana about 1937-38, farmer at Sant'Elena di Silea for 35 years; died on 11 January 2017 aged 79 (La Tribuna di Treviso, 13 January 2017). Wife: Anna Maria Mestriner; children: Antonella, Ireno, Agnese, Laura, Ni
+1 SOUR @S0032@
+1 SOUR @S0034@
+1 SOUR @S0066@
 0 @I0014@ INDI
 1 NAME Ilario /Cendron/
 1 SEX M
@@ -139,7 +171,16 @@
 0 @I0019@ INDI
 1 NAME Oliviero /Cendron/
 1 SEX M
-1 NOTE Vital status, dates and places not stated.
+1 BIRT
+2 DATE 3 DEC 1951
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 OCCU ciclista dilettante (1970-1974), accompagnatore volontario UC Trevigiani
+1 NOTE Oliviero Cendron, born at Istrana on 3 December 1951 (Museo del Ciclismo), brother of Guido. Amateur cyclist: U.S. Salco 1970-1972, G.S. Leone 1973-1974; today a volunteer 'accompagnatore' of UC Trevigiani (Treviso), with his brother Guido.
+1 SOUR @S0032@
+1 SOUR @S0034@
+1 SOUR @S0068@
+1 SOUR @S0069@
 0 @I0020@ INDI
 1 NAME Elena /Cendron/
 1 SEX F
@@ -506,19 +547,25 @@
 2 DATE 13 JAN 1914
 2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
 2 NOTE confidence: PROBABLE
+1 DEAT
+2 DATE ABT 2002
+2 NOTE confidence: POSSIBLE
 1 OCCU priest, missionary in Colombia (Società San Paolo)
 1 NOTE Don Attilio Stanislao Cendron, born at Villanova d'Istrana on 13 January 1914, priest of the Società San Paolo and missionary in Colombia. Of the same generation as Giuseppe's children: the exact relationship is not established.
 1 SOUR @S0053@
+1 SOUR @S0076@
 0 @I0076@ INDI
 1 NAME Ireneo Clemente /Cendron/
 1 _LIVING Y
 1 SEX M
 1 BIRT
+2 DATE 5 AUG 1956
 2 PLAC Villanova d'Istrana, Treviso, Veneto, Italia
 2 NOTE confidence: STRONGLY SUPPORTED
 1 OCCU priest: parish priest of Fossalta di Piave; ordained 19 May 1990
 1 NOTE Don Ireneo Clemente Cendron, priest, born at Villanova d'Istrana, ordained on 19 May 1990, parish priest of Fossalta di Piave (Diocese of Treviso directory). He shares the name of Ireno, Pietro's son: the relationship is not established.
 1 SOUR @S0054@
+1 SOUR @S0075@
 0 @I0077@ INDI
 1 NAME Stefano /Cendron/
 1 _LIVING Y
@@ -536,6 +583,62 @@
 1 SOUR @S0062@
 1 SOUR @S0063@
 1 SOUR @S0065@
+0 @I0079@ INDI
+1 NAME Adele Maria /Cendron/
+1 SEX F
+1 BIRT
+2 DATE ABT 1906
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: STRONGLY SUPPORTED
+1 NOTE Adele Maria Cendron, born at Istrana in 1906, daughter of Giuseppe Cendron and Luigia Tessaro (public trees, four copies), married Michele Ungino Gemin on 15 October 1925: a sister of Pietro. To be verified on the Istrana marriage register 
+1 SOUR @S0077@
+0 @I0080@ INDI
+1 NAME Maria /Cendron/
+1 SEX F
+1 BIRT
+2 DATE ABT 1902
+2 PLAC Istrana, Treviso, Veneto, Italia
+2 NOTE confidence: PROBABLE
+1 DEAT
+2 DATE ABT 1976
+2 NOTE confidence: PROBABLE
+1 NOTE Maria Cendron, born at Istrana in 1902, died 1976, wife of Luigi Sartoretto (public trees). Born in the year of the marriage of Giuseppe Cendron and Luigia Tessaro: possibly their first child; no source names her parents.
+1 SOUR @S0077@
+0 @I0081@ INDI
+1 NAME Anna Maria /Mestriner/
+1 SEX F
+1 NOTE Anna Maria Mestriner, wife of Evaristo Cendron, mother of Antonella, Ireno, Agnese, Laura and Nicola (named in her husband's obituary, 2017). Sant'Elena di Silea.
+1 SOUR @S0066@
+0 @I0082@ INDI
+1 NAME Antonella /Cendron/
+1 SEX F
+1 NOTE Antonella, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published.
+1 SOUR @S0066@
+0 @I0083@ INDI
+1 NAME Ireno /Cendron/
+1 SEX M
+1 NOTE Ireno, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published.
+1 SOUR @S0066@
+0 @I0084@ INDI
+1 NAME Agnese /Cendron/
+1 SEX F
+1 NOTE Agnese, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published.
+1 SOUR @S0066@
+0 @I0085@ INDI
+1 NAME Laura /Cendron/
+1 SEX F
+1 NOTE Laura, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published.
+1 SOUR @S0066@
+0 @I0086@ INDI
+1 NAME Nicola /Cendron/
+1 SEX M
+1 NOTE Nicola, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published.
+1 SOUR @S0066@
+0 @I0087@ INDI
+1 NAME Michele Ungino /Gemin/
+1 SEX M
+1 NOTE Michele Ungino Gemin, husband of Adele Maria Cendron (married 15 October 1925, public trees).
+1 SOUR @S0077@
 0 @F0001@ FAM
 1 HUSB @I0001@
 1 WIFE @I0003@
@@ -620,6 +723,20 @@
 1 WIFE @I0074@
 1 CHIL @I0071@
 1 NOTE Public tree only, uncertain in the tree itself: Leonardo Cendron x Angela. (confidence: POSSIBLE)
+0 @F0013@ FAM
+1 HUSB @I0013@
+1 WIFE @I0081@
+1 CHIL @I0082@
+1 CHIL @I0083@
+1 CHIL @I0084@
+1 CHIL @I0085@
+1 CHIL @I0086@
+1 NOTE Evaristo Cendron x Anna Maria Mestriner; marriage date not published; wife and children named in his obituary (2017). (confidence: STRONGLY SUPPORTED)
+0 @F0014@ FAM
+1 HUSB @I0087@
+1 WIFE @I0079@
+1 MARR
+2 DATE 15 OCT 1925
 0 @S0001@ SOUR
 1 TITL Richiesta certificazione di stato civile relativa ad atti formati da oltre un secolo
 1 NOTE URL: https://www.comune.silea.tv.it/home/servizi/servizio/Servizio-7.html
@@ -813,4 +930,45 @@
 1 NOTE URL: https://www.rossellacendron.it/
 0 @S0065@ SOUR
 1 TITL Owner's statement: Guido lives in Silea; Stefano, Pierpaolo and Rossella are his children
+0 @S0066@ SOUR
+1 TITL La Tribuna di Treviso, 13 January 2017: 'Addio a Cendron, domani il funerale' — obituary of Evaristo Cendron of Sant'Elena di Silea
+1 NOTE URL: https://tribunatreviso.gelocal.it/treviso/cronaca/2017/01/13/news/addio-a-cendron-domani-il-funerale-1.14710009
+0 @S0067@ SOUR
+1 TITL Museo del Ciclismo — rider archive: Guido Cendron (cod. 135749)
+1 NOTE URL: http://www.museociclismo.it/content/ciclisti/ciclista/135749-GuidoCENDRON/index.html
+0 @S0068@ SOUR
+1 TITL Museo del Ciclismo — rider archive: Oliviero Cendron (cod. 121187)
+1 NOTE URL: http://www.museociclismo.it/content/ciclisti/ciclista/121187-Oliviero-CENDRON/index.html
+0 @S0069@ SOUR
+1 TITL UC Trevigiani — 'Presentata la formazione 2026' (volunteer staff)
+1 NOTE URL: https://www.uctrevigiani.it/post/presentata-la-formazione-2026
+0 @S0070@ SOUR
+1 TITL Rossella Cendron, mayor of Silea: election reports 2017 and 2022 (Tribuna di Treviso; tuttitalia.it)
+1 NOTE URL: https://www.tuttitalia.it/veneto/83-silea/storico-elezioni-comunali/
+0 @S0071@ SOUR
+1 TITL La Vita del Popolo, 6 March 2023: interview with Rossella Cendron, mayor and mother
+1 NOTE URL: https://www.lavitadelpopolo.it/politica/8-marzo-l-esperienza-di-amministratrice-e-mamma-di-rossella-cendron-sindaca-di-silea-IFVP128660
+0 @S0072@ SOUR
+1 TITL Il Gazzettino, 26 November 2025: Rossella Cendron elected to the Regional Council of Veneto
+1 NOTE URL: https://www.ilgazzettino.it/nordest/treviso/rossella_cendron_sorpresa_regione_veneto-9211487.html
+0 @S0073@ SOUR
+1 TITL Le Civiche Venete — candidate page: Rossella Cendron (Treviso)
+1 NOTE URL: https://lecivichevenete.org/treviso/cendron/
+0 @S0074@ SOUR
+1 TITL TrevisoToday — author profile: Nicola Cendron
+1 NOTE URL: https://www.trevisotoday.it/author/profile/nicola-cendron/67283624907739/
+0 @S0075@ SOUR
+1 TITL Diocesi di Treviso — annuario (older page): Rev. don Ireneo Clemente Cendron
+1 NOTE URL: http://wd-treviso.webdiocesiprod03.glauco.it/wd-annuario-persone/ireneo-clemente-cendron-543/
+0 @S0076@ SOUR
+1 TITL Società San Paolo — necrology of don Attilio Stanislao Cendron (in Spanish)
+1 NOTE URL: https://www.paulus.net/index.php?option=com_content&view=article&id=2318:cendron&catid=84&lang=es&Itemid=2277
+0 @S0077@ SOUR
+1 TITL Geneanet public trees (pvictor2, kappadokes, allaricerca, nicersatz; juventino) — Cendron of Istrana
+1 NOTE URL: https://en.geneanet.org/fonds/individus/?go=1&nom=CENDRON&place__0__=Istrana&size=100
+0 @S0078@ SOUR
+1 TITL Cendron Attilio s.r.l. (Istrana) — 'Azienda' and 'Storia'
+1 NOTE URL: https://cendron.it/azienda/
+0 @S0079@ SOUR
+1 TITL Public web leads named Cendron in the Treviso area (agent sweep, 18 Dec 2026)
 0 TRLR

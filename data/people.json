@@ -156,11 +156,11 @@
    "year": "1948",
    "place": "Istrana",
    "confidence": "STRONGLY SUPPORTED",
-   "basis": null,
+   "basis": "8 October 1948 at Istrana: owner's statement, confirmed by the Museo del Ciclismo rider record (S0067)",
    "note": null
   },
   "death": null,
-  "occupation": null,
+  "occupation": "ciclista dilettante (U.S. Salco, 1970), accompagnatore volontario UC Trevigiani",
   "residence": "Silea",
   "birth_text": null,
   "father": "I0001",
@@ -174,14 +174,16 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Guido Cendron, nato a Istrana l'8 ottobre 1948 (dato di famiglia), figlio di Pietro e Candida; vive a Silea. Padre di Stefano, Pierpaolo e Rossella. Vivente.",
+  "notes": "Guido Cendron, nato a Istrana l'8 ottobre 1948 (dato di famiglia, confermato dall'archivio del Museo del Ciclismo), figlio di Pietro e Candida; vive a Silea. Ciclista dilettante con l'U.S. Salco nel 1970, oggi accompagnatore volontario dell'UC Trevigiani. Padre di Stefano, Pierpaolo e Rossella. Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
    "living"
   ],
   "sources": [
-   "S0022"
+   "S0022",
+   "S0067",
+   "S0069"
   ]
  },
  {
@@ -190,13 +192,22 @@
   "surname": "Cendron",
   "sex": "F",
   "living": true,
-  "status": "family",
+  "status": "established",
   "title": null,
   "variants": [],
-  "birth": null,
+  "birth": {
+   "date": "15/02/1978",
+   "date_en": "1978-02-15",
+   "precision": "day",
+   "year": "1978",
+   "place": "Treviso",
+   "confidence": "PROBABLE",
+   "basis": "tuttitalia.it election history: born in Treviso on 15 February 1978",
+   "note": null
+  },
   "death": null,
-  "occupation": null,
-  "residence": null,
+  "occupation": "sindaca di Silea (2017-2025), consigliera regionale del Veneto",
+  "residence": "Sant'Elena di Silea",
   "birth_text": null,
   "father": "I0004",
   "mother": null,
@@ -205,14 +216,21 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Rossella Cendron, figlia di Guido e nipote di Pietro e Candida (dato di famiglia); sorella di Stefano e Pierpaolo. Sindaca di Silea dal 2025 e consigliera regionale del Veneto (Le Civiche Venete); vive a Silea. Vivente.",
+  "notes": "Rossella Cendron, nata a Treviso il 15 febbraio 1978, figlia di Guido e nipote di Evaristo (tra i suoi «nipoti» nel necrologio del 2017). Laurea in Scienze Politiche a Padova, impiegata della Provincia di Treviso. In consiglio comunale a Silea dal 2007, poi assessore; sindaca di Silea dal 2017 al 2025 (prima donna sindaca, rieletta nel 2022 con il 68%); eletta al Consiglio Regionale del Veneto nel novembre 2025 con Le Civiche Venete. Vive a Sant'Elena con il compagno e due figli (2012 e 2014). Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
    "living",
-   "birth date from a secondary snippet only (15 Feb 1978, Treviso)"
+   "public figure"
   ],
-  "sources": []
+  "sources": [
+   "S0064",
+   "S0066",
+   "S0070",
+   "S0071",
+   "S0072",
+   "S0073"
+  ]
  },
  {
   "id": "I0006",
@@ -220,12 +238,21 @@
   "surname": "Cendron",
   "sex": "M",
   "living": true,
-  "status": "family",
+  "status": "established",
   "title": null,
   "variants": [],
-  "birth": null,
+  "birth": {
+   "date": "1983",
+   "date_en": "1983",
+   "precision": "year",
+   "year": "1983",
+   "place": "Treviso",
+   "confidence": "PROBABLE",
+   "basis": "TrevisoToday author profile: born in Treviso in 1983",
+   "note": null
+  },
   "death": null,
-  "occupation": null,
+  "occupation": "giornalista, responsabile di TrevisoToday",
   "residence": null,
   "birth_text": null,
   "father": "I0012",
@@ -235,14 +262,17 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Nicola Cendron, figlio di Augusto Cendron e nipote di Pietro e Candida (dato di famiglia). Giornalista (TrevisoToday), di Silea. Vivente.",
+  "notes": "Nicola Cendron, nato a Treviso nel 1983, figlio di Augusto (dato di famiglia). Laurea in Scienze della Comunicazione a Padova; Radio Veneto Uno dal 2006 al 2016, giornalista professionista dal 2010, responsabile di TrevisoToday dal 2016. Non è il Nicola figlio di Evaristo. Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
    "living (inferred)",
    "no dates"
   ],
-  "sources": []
+  "sources": [
+   "S0019",
+   "S0074"
+  ]
  },
  {
   "id": "I0007",
@@ -521,48 +551,61 @@
   "surname": "Cendron",
   "sex": "M",
   "living": false,
-  "status": "family",
+  "status": "established",
   "title": null,
   "variants": [],
   "birth": {
-   "date": null,
-   "date_en": null,
-   "precision": null,
-   "year": null,
-   "place": null,
-   "confidence": "FAMILY",
-   "basis": "Owner's list of the children of Pietro and Candida (18 Dec 2026): relationships stated as certain by the owner",
+   "date": "1937",
+   "date_en": "1937",
+   "precision": "year",
+   "year": "1937",
+   "place": "Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "79 years old on 11 January 2017 (obituary): born between 12 January 1937 and 11 January 1938; born at Istrana",
    "note": null
   },
   "death": {
-   "date": null,
-   "date_en": null,
-   "precision": null,
-   "year": null,
+   "date": "11/01/2017",
+   "date_en": "2017-01-11",
+   "precision": "day",
+   "year": "2017",
    "place": null,
-   "confidence": "UNPROVEN",
-   "basis": null,
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "obituary: died Wednesday 11 January 2017",
    "note": null
   },
-  "occupation": null,
-  "residence": null,
+  "occupation": "contadino (azienda agricola a Sant'Elena di Silea)",
+  "residence": "Sant'Elena di Silea (35 years)",
   "birth_text": null,
   "father": "I0001",
   "mother": "I0003",
-  "spouses": [],
-  "children": [],
+  "spouses": [
+   "I0081"
+  ],
+  "children": [
+   "I0082",
+   "I0083",
+   "I0084",
+   "I0085",
+   "I0086"
+  ],
   "father_name": null,
   "mother_name": null,
-  "spouse_names": [],
-  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Dichiarato deceduto; nessuna data nota.",
-  "bio_it": null,
+  "spouse_names": [
+   "Anna Maria Mestriner"
+  ],
+  "notes": "Evaristo Cendron, nato a Istrana intorno al 1937, contadino: per trentricinque anni la sua azienda agricola fu a Sant'Elena di Silea. Morì l'11 gennaio 2017, a 79 anni, dopo una breve malattia; i funerali si tennero nella chiesa di Sant'Elena. Moglie: Anna Maria Mestriner; figli: Antonella, Ireno, Agnese, Laura e Nicola; undici nipoti (La Tribuna di Treviso, 13 gennaio 2017).",
+  "bio_it": "Evaristo Cendron nacque a Istrana intorno al 1937. Fece il contadino a Sant'Elena di Silea, dove visse trentricinque anni con la moglie Anna Maria Mestriner e i cinque figli. Morì l'11 gennaio 2017, a 79 anni.",
   "bio_en": null,
   "flags": [
-   "oral only",
-   "no dates",
-   "birth order unknown (list order only)"
+   "death from obituary",
+   "birth year inferred from age"
   ],
-  "sources": []
+  "sources": [
+   "S0032",
+   "S0034",
+   "S0066"
+  ]
  },
  {
   "id": "I0014",
@@ -819,17 +862,17 @@
   "surname": "Cendron",
   "sex": "M",
   "living": false,
-  "status": "family",
+  "status": "established",
   "title": null,
   "variants": [],
   "birth": {
-   "date": null,
-   "date_en": null,
-   "precision": null,
-   "year": null,
-   "place": null,
-   "confidence": "FAMILY",
-   "basis": "Owner's list of the children of Pietro and Candida (18 Dec 2026): relationships stated as certain by the owner",
+   "date": "03/12/1951",
+   "date_en": "1951-12-03",
+   "precision": "day",
+   "year": "1951",
+   "place": "Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "Museo del Ciclismo rider record: born at Istrana on 3 December 1951, brother of Guido (born 8 October 1948, as in the family list)",
    "note": null
   },
   "death": {
@@ -842,7 +885,7 @@
    "basis": null,
    "note": null
   },
-  "occupation": null,
+  "occupation": "ciclista dilettante (1970-1974), accompagnatore volontario UC Trevigiani",
   "residence": null,
   "birth_text": null,
   "father": "I0001",
@@ -852,15 +895,18 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Figlio di Pietro e Candida (elenco della famiglia, 18 dicembre 2026). Date, luoghi e stato non ancora accertati.",
-  "bio_it": null,
+  "notes": "Oliviero Cendron, nato a Istrana il 3 dicembre 1951, fratello di Guido (archivio del Museo del Ciclismo). Ciclista dilettante con l'U.S. Salco (1970-1972) e il G.S. Leone (1973-1974); oggi accompagnatore volontario dell'UC Trevigiani di Treviso, insieme al fratello.",
+  "bio_it": "Oliviero Cendron nacque a Istrana il 3 dicembre 1951. Corse come dilettante con l'U.S. Salco e il G.S. Leone tra il 1970 e il 1974; oggi è accompagnatore volontario dell'UC Trevigiani di Treviso con il fratello Guido.",
   "bio_en": null,
   "flags": [
-   "oral only",
-   "no dates",
-   "birth order unknown (list order only)"
+   "birth from a sports archive; civil record not seen"
   ],
-  "sources": []
+  "sources": [
+   "S0032",
+   "S0034",
+   "S0068",
+   "S0069"
+  ]
  },
  {
   "id": "I0020",
@@ -1882,7 +1928,8 @@
    "I0047"
   ],
   "children": [
-   "I0001"
+   "I0001",
+   "I0079"
   ],
   "father_name": "Michele Cendron (I0050)",
   "mother_name": "Veneranda Rizzato (I0051)",
@@ -1931,7 +1978,8 @@
    "I0046"
   ],
   "children": [
-   "I0001"
+   "I0001",
+   "I0079"
   ],
   "father_name": "Pietro Tessaro (I0052)",
   "mother_name": "Teresa Armatore (I0053)",
@@ -3070,7 +3118,16 @@
    "basis": "obituary snippet",
    "note": null
   },
-  "death": null,
+  "death": {
+   "date": "2002",
+   "date_en": "2002",
+   "precision": "year",
+   "year": "2002",
+   "place": null,
+   "confidence": "POSSIBLE",
+   "basis": "Società San Paolo necrology list (snippet): died in 2002 in Colombia",
+   "note": null
+  },
   "occupation": "priest, missionary in Colombia (Società San Paolo)",
   "residence": null,
   "birth_text": null,
@@ -3081,7 +3138,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Nato a Villanova d'Istrana il 13 gennaio 1914, dello stesso anno dei figli di Giuseppe; entrato nella Società San Paolo, missionario in Colombia. Porta il nome di Stanislao; la parentela con la nostra famiglia non è accertata.",
+  "notes": "Don Attilio Stanislao Cendron, nato a Villanova d'Istrana il 13 gennaio 1914, sacerdote della Società San Paolo e missionario in Colombia, morto nel 2002. Della generazione di Pietro e nato nello stesso paese: forse un fratello (un figlio di Giuseppe e Luigia, sposati nel 1902), ma nessuna fonte lo dice.",
   "bio_it": "Don Attilio Stanislao Cendron, nato a Villanova d'Istrana il 13 gennaio 1914, sacerdote della Società San Paolo e missionario in Colombia. Della stessa generazione dei figli di Giuseppe: la parentela esatta non è accertata.",
   "bio_en": null,
   "flags": [
@@ -3089,7 +3146,8 @@
    "relationship unproven"
   ],
   "sources": [
-   "S0053"
+   "S0053",
+   "S0076"
   ]
  },
  {
@@ -3102,18 +3160,18 @@
   "title": "Don (diocesan priest)",
   "variants": [],
   "birth": {
-   "date": null,
-   "date_en": null,
-   "precision": "year",
-   "year": null,
+   "date": "05/08/1956",
+   "date_en": "1956-08-05",
+   "precision": "day",
+   "year": "1956",
    "place": "Villanova d'Istrana",
    "confidence": "STRONGLY SUPPORTED",
-   "basis": "diocesan directory",
+   "basis": "Diocesan yearbook (older page): born at Villanova d'Istrana on 5 August 1956; ordained 19 May 1990",
    "note": null
   },
   "death": null,
   "occupation": "priest: parish priest of Fossalta di Piave; ordained 19 May 1990",
-  "residence": null,
+  "residence": "Fossalta di Piave (dal 2023)",
   "birth_text": null,
   "father": null,
   "mother": null,
@@ -3122,16 +3180,17 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Sacerdote diocesano, nato a Villanova d'Istrana, ordinato il 19 maggio 1990; parroco di Fossalta di Piave (Immacolata Concezione) e coordinatore della collaborazione pastorale (annuario della Diocesi di Treviso). Porta il nome di Ireno, figlio di Pietro: la parentela non è accertata. Vivente: solo informazioni pubbliche.",
+  "notes": "Don Ireneo Clemente Cendron, nato a Villanova d'Istrana il 5 agosto 1956, ordinato sacerdote il 19 maggio 1990: parroco di Castelminio e San Marco di Resana, poi di Sandono e Zeminiana (2016-2023), dal 2023 parroco di Fossalta di Piave. Della generazione dei figli dei tredici e con il nome di Ireno (1944-1996): probabilmente un nipote; i genitori non sono indicati da nessuna fonte. Vivente: solo informazioni pubbliche.",
   "bio_it": "Don Ireneo Clemente Cendron, sacerdote, nato a Villanova d'Istrana, ordinato il 19 maggio 1990, parroco di Fossalta di Piave (annuario della Diocesi di Treviso). Porta il nome di Ireno, figlio di Pietro: la parentela non è accertata.",
   "bio_en": null,
   "flags": [
    "living",
    "public figure",
-   "relationship unproven"
+   "parents unknown"
   ],
   "sources": [
-   "S0054"
+   "S0054",
+   "S0075"
   ]
  },
  {
@@ -3217,6 +3276,467 @@
    "S0062",
    "S0063",
    "S0065"
+  ]
+ },
+ {
+  "id": "I0079",
+  "first": "Adele Maria",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "probable",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1906",
+   "date_en": "1906",
+   "precision": "year",
+   "year": "1906",
+   "place": "Istrana",
+   "confidence": "STRONGLY SUPPORTED",
+   "basis": "four Geneanet public trees: born 1906 at Istrana, parents Giuseppe Cendron and Luigia Tessaro",
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0046",
+  "mother": "I0047",
+  "spouses": [
+   "I0087"
+  ],
+  "children": [],
+  "father_name": "Giuseppe Cendron (I0046)",
+  "mother_name": "Luigia Tessaro (I0047)",
+  "spouse_names": [
+   "Michele Ungino Gemin"
+  ],
+  "notes": "Adele Maria Cendron, nata a Istrana nel 1906 da Giuseppe Cendron e Luigia Tessaro (alberi pubblici Geneanet, in quattro copie): una sorella di Pietro. Sposò Michele Ungino Gemin il 15 ottobre 1925. Da verificare sul registro dei matrimoni di Istrana del 1925.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "public trees only; verify with the 1925 marriage act (Istrana registers online 1916-1940)"
+  ],
+  "sources": [
+   "S0077"
+  ]
+ },
+ {
+  "id": "I0080",
+  "first": "Maria",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1902",
+   "date_en": "1902",
+   "precision": "year",
+   "year": "1902",
+   "place": "Istrana",
+   "confidence": "PROBABLE",
+   "basis": "public trees: born 1902 at Istrana, died 1976, spouse Luigi Sartoretto; parents not shown",
+   "note": null
+  },
+  "death": {
+   "date": "1976",
+   "date_en": "1976",
+   "precision": "year",
+   "year": "1976",
+   "place": null,
+   "confidence": "PROBABLE",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Luigi Sartoretto"
+  ],
+  "notes": "Anna Maria Mestriner, moglie di Evaristo Cendron e madre di Antonella, Ireno, Agnese, Laura e Nicola (necrologio del 2017). Di Sant'Elena di Silea.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "possible daughter of Giuseppe x Luigia (born in their marriage year) — not shown"
+  ],
+  "sources": [
+   "S0077"
+  ]
+ },
+ {
+  "id": "I0081",
+  "first": "Anna Maria",
+  "surname": "Mestriner",
+  "sex": "F",
+  "living": false,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0013"
+  ],
+  "children": [
+   "I0082",
+   "I0083",
+   "I0084",
+   "I0085",
+   "I0086"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Evaristo Cendron"
+  ],
+  "notes": "Antonella, figlia di Evaristo Cendron e di Anna Maria Mestriner (necrologio del 13 gennaio 2017). Date e luoghi non pubblicati.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "widow of Evaristo in 2017; dates unknown"
+  ],
+  "sources": [
+   "S0066"
+  ]
+ },
+ {
+  "id": "I0082",
+  "first": "Antonella",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0013",
+  "mother": "I0081",
+  "spouses": [],
+  "children": [],
+  "father_name": "Evaristo Cendron (I0013)",
+  "mother_name": "Anna Maria Mestriner",
+  "spouse_names": [],
+  "notes": "Ireno, figlio di Evaristo Cendron e di Anna Maria Mestriner (necrologio del 13 gennaio 2017): porta il nome dello zio Ireno (1944-1996). Date e luoghi non pubblicati.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "named in the father's obituary 2017; dates unknown; surname may have changed by marriage"
+  ],
+  "sources": [
+   "S0066"
+  ]
+ },
+ {
+  "id": "I0083",
+  "first": "Ireno",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0013",
+  "mother": "I0081",
+  "spouses": [],
+  "children": [],
+  "father_name": "Evaristo Cendron (I0013)",
+  "mother_name": "Anna Maria Mestriner",
+  "spouse_names": [],
+  "notes": "Agnese, figlia di Evaristo Cendron e di Anna Maria Mestriner (necrologio del 13 gennaio 2017). Date e luoghi non pubblicati.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "named in the father's obituary 2017; dates unknown; surname may have changed by marriage"
+  ],
+  "sources": [
+   "S0066"
+  ]
+ },
+ {
+  "id": "I0084",
+  "first": "Agnese",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0013",
+  "mother": "I0081",
+  "spouses": [],
+  "children": [],
+  "father_name": "Evaristo Cendron (I0013)",
+  "mother_name": "Anna Maria Mestriner",
+  "spouse_names": [],
+  "notes": "Laura, figlia di Evaristo Cendron e di Anna Maria Mestriner (necrologio del 13 gennaio 2017). Date e luoghi non pubblicati.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "named in the father's obituary 2017; dates unknown; surname may have changed by marriage"
+  ],
+  "sources": [
+   "S0066"
+  ]
+ },
+ {
+  "id": "I0085",
+  "first": "Laura",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": false,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0013",
+  "mother": "I0081",
+  "spouses": [],
+  "children": [],
+  "father_name": "Evaristo Cendron (I0013)",
+  "mother_name": "Anna Maria Mestriner",
+  "spouse_names": [],
+  "notes": "Nicola, figlio di Evaristo Cendron e di Anna Maria Mestriner (necrologio del 13 gennaio 2017): non è il giornalista Nicola, figlio di Augusto. Date e luoghi non pubblicati.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "named in the father's obituary 2017; dates unknown; surname may have changed by marriage"
+  ],
+  "sources": [
+   "S0066"
+  ]
+ },
+ {
+  "id": "I0086",
+  "first": "Nicola",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0013",
+  "mother": "I0081",
+  "spouses": [],
+  "children": [],
+  "father_name": "Evaristo Cendron (I0013)",
+  "mother_name": "Anna Maria Mestriner",
+  "spouse_names": [],
+  "notes": "Maria Cendron, nata a Istrana nel 1902 e morta nel 1976, moglie di Luigi Sartoretto (alberi pubblici). Nata nell'anno del matrimonio di Giuseppe Cendron e Luigia Tessaro: forse la loro prima figlia, ma nessuna fonte nomina i genitori.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "named in the father's obituary 2017; dates unknown; surname may have changed by marriage"
+  ],
+  "sources": [
+   "S0066"
+  ]
+ },
+ {
+  "id": "I0087",
+  "first": "Michele Ungino",
+  "surname": "Gemin",
+  "sex": "M",
+  "living": false,
+  "status": "probable",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "death": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": null,
+   "note": null
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0079"
+  ],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Adele Maria Cendron"
+  ],
+  "notes": "Michele Ungino Gemin, marito di Adele Maria Cendron (sposati il 15 ottobre 1925, alberi pubblici).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "public trees only"
+  ],
+  "sources": [
+   "S0077"
   ]
  }
 ]
