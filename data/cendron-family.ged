@@ -74,6 +74,7 @@
 1 NOTE Nicola Cendron, son of Augusto (owner's statement), born in Treviso in 1983, degree in Communication Sciences (Padua); Radio Veneto Uno 2006-2016, professional journalist since 2010, head of TrevisoToday since 2016. Distinct from Nicola, so
 1 SOUR @S0019@
 1 SOUR @S0074@
+1 SOUR @S0085@
 0 @I0007@ INDI
 1 NAME Giacomo /Cendron/
 1 SEX M
@@ -627,8 +628,9 @@
 0 @I0085@ INDI
 1 NAME Laura /Cendron/
 1 SEX F
-1 NOTE Laura, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published.
+1 NOTE Laura, child of Evaristo Cendron and Anna Maria Mestriner (obituary of 13 January 2017). Dates and places not published. Lead: the 'Nicola Cendron' of the cousins' chat (Mexican number, birthday 15 August) could be him rather than the journ
 1 SOUR @S0066@
+1 SOUR @S0085@
 0 @I0086@ INDI
 1 NAME Nicola /Cendron/
 1 SEX M
@@ -671,10 +673,11 @@
 1 _LIVING Y
 1 SEX M
 1 OCCU CEO di SIAP+MICROS S.p.A. (Treviso)
-1 NOTE Alex Stevanin, son of Ferdinando Stevanin and Paola Cendron; quoted in 2015 at his sister Antonella's death. CEO of SIAP+MICROS S.p.A. of Treviso (public profile; identification probable).
+1 NOTE Alex Stevanin, son of Ferdinando Stevanin and Paola Cendron; quoted in 2015 at his sister Antonella's death. CEO of SIAP+MICROS S.p.A. of Treviso (public profile; identification probable). Family chat: 'il nostro Ingegnere del gruppo' (1/10
 1 SOUR @S0080@
 1 SOUR @S0081@
 1 SOUR @S0082@
+1 SOUR @S0085@
 0 @I0092@ INDI
 1 NAME Antonella /Stevanin/
 1 SEX F
@@ -688,6 +691,7 @@
 1 NOTE Antonella Stevanin, born 1977, daughter of Ferdinando Stevanin and Paola Cendron; diploma at the istituto Luzzati of Treviso, travel agent, hostess at the Palaverde; moved to Como with her husband Stefano Farina; two children, Carolina and 
 1 SOUR @S0080@
 1 SOUR @S0081@
+1 SOUR @S0085@
 0 @I0093@ INDI
 1 NAME Stefano /Farina/
 1 _LIVING Y
@@ -716,16 +720,18 @@
 1 NAME Alice /Stevanin/
 1 _LIVING Y
 1 SEX F
-1 NOTE Alice Stevanin ('Alicia' in the owner's recollection), daughter of Ferdinando Stevanin and Paola Cendron (article of 2015; owner's statement).
+1 NOTE Alice Stevanin ('Alicia' in the owner's recollection), daughter of Ferdinando Stevanin and Paola Cendron (article of 2015; owner's statement). Family chat: birthday on 10 November (greetings of 10/11/2026); Mexican mobile number and called 
 1 SOUR @S0080@
 1 SOUR @S0081@
+1 SOUR @S0085@
 0 @I0097@ INDI
 1 NAME Ivano /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Ivano Cendron, son of Augusto (owner's statement). the LinkedIn 'Ivano Cendron, imprenditore' of Treviso is not identified.
+1 NOTE Ivano Cendron, son of Augusto (owner's statement). the LinkedIn 'Ivano Cendron, imprenditore' of Treviso is not identified. Family chat: called 'il capostipite della cugineria' — the founder/eldest of the cousins' group; birthday greeted be
 1 SOUR @S0063@
 1 SOUR @S0080@
+1 SOUR @S0085@
 0 @I0098@ INDI
 1 NAME Elvio /Cendron/
 1 _LIVING Y
@@ -736,8 +742,9 @@
 1 NAME Edy /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Edy Cendron, son of Ilario (owner's statement); probably lives in Perth, Australia.
+1 NOTE Edy Cendron, son of Ilario (owner's statement); probably lives in Perth, Australia. Family chat: Australian mobile number (+61) — consistent with Perth, Australia.
 1 SOUR @S0080@
+1 SOUR @S0085@
 0 @I0100@ INDI
 1 NAME Mirella /Cendron/
 1 _LIVING Y
@@ -774,9 +781,10 @@
 1 NAME Luciano /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Luciano Cendron: named by the owner; a public Facebook profile with this name appeared in the Cendon search; parent not remembered.
+1 NOTE Luciano Cendron: named by the owner; a public Facebook profile with this name appeared in the Cendon search; parent not remembered. Family chat (19–21/11/2026): leaves the restaurant business ('al Perbacco' — 'si chiude un'avventura'); from
 1 SOUR @S0062@
 1 SOUR @S0080@
+1 SOUR @S0085@
 0 @I0106@ INDI
 1 NAME Irene /Cendron/
 1 _LIVING Y
@@ -800,6 +808,33 @@
 1 _LIVING Y
 1 SEX F
 1 NOTE Elena, daughter of Mirella Cendron — the owner thinks so ('mi pare una figlia di Mirella si chiami Elena', 18 Dec 2026). Surname unknown: Mirella's married surname is not known.
+1 SOUR @S0080@
+0 @I0110@ INDI
+1 NAME Giulio /Maestri/
+1 _LIVING Y
+1 SEX M
+1 BIRT
+2 DATE ABT 2026
+2 NOTE confidence: PROBABLE
+1 NOTE Giulio Maestri, born in 2026 ('Nonna Roberta e nonno Giampiero si stanno godendo il loro piccolo Giulio', family chat; congratulations 'to the whole Maestri family'). Grandson of Roberta Cendron (I0023) and Giampiero Maestri (I0111). Parent
+1 SOUR @S0085@
+0 @I0111@ INDI
+1 NAME Giampiero /Maestri/
+1 _LIVING Y
+1 SEX M
+1 NOTE Giampiero Maestri, husband of Roberta Cendron (owner's statement, 18 Dec 2026; 'nonno Giampiero' of little Giulio in the family chat, 2026). Children: Andrea Maestri and a daughter whose name is not remembered.
+1 SOUR @S0085@
+0 @I0112@ INDI
+1 NAME Andrea /Maestri/
+1 _LIVING Y
+1 SEX M
+1 NOTE Andrea Maestri, son of Roberta Cendron and Giampiero Maestri (owner's statement). Father of little Giulio, or his sister is — the owner does not remember.
+1 SOUR @S0080@
+0 @I0113@ INDI
+1 NAME Nome ignoto /Maestri/
+1 _LIVING Y
+1 SEX F
+1 NOTE Daughter of Roberta Cendron and Giampiero Maestri, sister of Andrea (owner's statement; name not remembered). Mother of little Giulio, or her brother Andrea is — not remembered. Placeholder record: given name unknown; surname Maestri probab
 1 SOUR @S0080@
 0 @F0001@ FAM
 1 HUSB @I0001@
@@ -1160,4 +1195,6 @@
 0 @S0084@ SOUR
 1 TITL FamilySearch shared Family Tree: Pietro Cendron 1909-1986 (ID PVM7-52S)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/PVM7-52S
+0 @S0085@ SOUR
+1 TITL Gruppo di famiglia dei cugini «Cugini Spritz (Cendron)»: chat privata, 25/11/2025 – 21/11/2026 (read on the owner's instruction, 18 Dec 2026)
 0 TRLR

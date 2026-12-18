@@ -242,7 +242,8 @@
   "flags": [],
   "sources": [
    "S0019",
-   "S0074"
+   "S0074",
+   "S0085"
   ]
  },
  {
@@ -962,8 +963,13 @@
   "birth_text": null,
   "father": "I0001",
   "mother": "I0003",
-  "spouses": [],
-  "children": [],
+  "spouses": [
+   "I0111"
+  ],
+  "children": [
+   "I0112",
+   "I0113"
+  ],
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
@@ -3307,7 +3313,8 @@
   "bio_en": null,
   "flags": [],
   "sources": [
-   "S0066"
+   "S0066",
+   "S0085"
   ]
  },
  {
@@ -3550,14 +3557,15 @@
   "father_name": "Ferdinando Stevanin (I0090)",
   "mother_name": "Paola Cendron (I0021)",
   "spouse_names": [],
-  "notes": "Alex Stevanin, figlio di Ferdinando Stevanin e di Paola Cendron: nel 2015 parlò alla stampa alla morte della sorella Antonella. È l'amministratore delegato di SIAP+MICROS S.p.A. di Treviso (profilo pubblico; identificazione probabile).",
+  "notes": "Alex Stevanin, figlio di Ferdinando Stevanin e di Paola Cendron: nel 2015 parlò alla stampa alla morte della sorella Antonella. È l'amministratore delegato di SIAP+MICROS S.p.A. di Treviso, «l'ingegnere del gruppo» (servizio a Geo&Geo il 30 settembre 2026). Chiama Rossella Cendron «nostra cugina»: Paola e Guido erano fratelli.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
    "S0080",
    "S0081",
-   "S0082"
+   "S0082",
+   "S0085"
   ]
  },
  {
@@ -3608,7 +3616,8 @@
   "flags": [],
   "sources": [
    "S0080",
-   "S0081"
+   "S0081",
+   "S0085"
   ]
  },
  {
@@ -3754,13 +3763,14 @@
   "father_name": "Ferdinando Stevanin (I0090)",
   "mother_name": "Paola Cendron (I0021)",
   "spouse_names": [],
-  "notes": "Alice Stevanin, figlia di Ferdinando Stevanin e di Paola Cendron; sorella di Alex e di Antonella (La Tribuna di Treviso, 6 gennaio 2015; in famiglia ricordata come «Alicia»).",
+  "notes": "Alice Stevanin, figlia di Ferdinando Stevanin e di Paola Cendron; sorella di Alex e di Antonella (La Tribuna di Treviso, 6 gennaio 2015; in famiglia ricordata come «Alicia»). Compleanno il 10 novembre; nel gruppo di famiglia ha un numero messicano e Nicola la chiama «prima caribeña»: vivrebbe in Messico.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
    "S0080",
-   "S0081"
+   "S0081",
+   "S0085"
   ]
  },
  {
@@ -3791,13 +3801,14 @@
   "father_name": "Augusto Cendron (I0012)",
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Ivano Cendron, figlio di Augusto (dato di famiglia). L'Ivano Cendron cuoco della trattoria Alle Castrette di Villorba (figlio di Mario) appartiene a un'altra famiglia Cendron.",
+  "notes": "Ivano Cendron, figlio di Augusto (dato di famiglia): nel gruppo dei cugini è chiamato «il capostipite della cugineria»; compleanno tra giugno e luglio. L'Ivano Cendron cuoco della trattoria Alle Castrette di Villorba (figlio di Mario) appartiene a un'altra famiglia Cendron.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
    "S0063",
-   "S0080"
+   "S0080",
+   "S0085"
   ]
  },
  {
@@ -3864,12 +3875,13 @@
   "father_name": "Ilario Cendron (I0014)",
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Edy Cendron, figlio di Ilario (dato di famiglia); vivrebbe a Perth, in Australia.",
+  "notes": "Edy Cendron, figlio di Ilario (dato di famiglia); vive in Australia: nel gruppo di famiglia ha un numero con prefisso australiano.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
-   "S0080"
+   "S0080",
+   "S0085"
   ]
  },
  {
@@ -4083,13 +4095,14 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Luciano Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato.",
+  "notes": "Luciano Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato. Nel gruppo dei cugini racconta (novembre 2026) di lasciare la ristorazione («al Perbacco si chiude un'avventura») e dal 1° dicembre 2026 di lavorare per una ditta che fa manutenzione impianti alla S. Benedetto di Paese.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
    "S0062",
-   "S0080"
+   "S0080",
+   "S0085"
   ]
  },
  {
@@ -4229,6 +4242,157 @@
   "mother_name": "Mirella Cendron (I0100)",
   "spouse_names": [],
   "notes": "Elena, forse figlia di Mirella Cendron («mi pare», ricordo di famiglia); cognome ignoto perché non si conosce il cognome da sposata di Mirella.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0080"
+  ]
+ },
+ {
+  "id": "I0110",
+  "first": "Giulio",
+  "surname": "Maestri",
+  "sex": "M",
+  "living": true,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "2026",
+   "date_en": "2026",
+   "precision": "year",
+   "year": "2026",
+   "place": null,
+   "confidence": "PROBABLE"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Giulio Maestri, nato nel 2026: annunciato nel gruppo di famiglia dei cugini («da oggi siamo uno in più: nonna Roberta e nonno Giampiero si stanno godendo il loro piccolo Giulio», con gli auguri «a tutta la famiglia Maestri»). Nipote di Roberta Cendron e di Giampiero Maestri; genitore: Andrea Maestri oppure sua sorella — non ricordato. Minore.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0085"
+  ]
+ },
+ {
+  "id": "I0111",
+  "first": "Giampiero",
+  "surname": "Maestri",
+  "sex": "M",
+  "living": true,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   "I0023"
+  ],
+  "children": [
+   "I0112",
+   "I0113"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "Roberta Cendron (I0023)"
+  ],
+  "notes": "Giampiero Maestri, marito di Roberta Cendron (dato di famiglia); «nonno Giampiero» del piccolo Giulio (gruppo di famiglia, 2026). Figli: Andrea Maestri e una figlia il cui nome non è ricordato.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0085"
+  ]
+ },
+ {
+  "id": "I0112",
+  "first": "Andrea",
+  "surname": "Maestri",
+  "sex": "M",
+  "living": true,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0111",
+  "mother": "I0023",
+  "spouses": [],
+  "children": [],
+  "father_name": "Giampiero Maestri (I0111)",
+  "mother_name": "Roberta Cendron (I0023)",
+  "spouse_names": [],
+  "notes": "Andrea Maestri, figlio di Roberta Cendron e di Giampiero Maestri (dato di famiglia). Padre del piccolo Giulio, oppure lo è sua sorella: non ricordato.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0080"
+  ]
+ },
+ {
+  "id": "I0113",
+  "first": "Nome ignoto",
+  "surname": "Maestri",
+  "sex": "F",
+  "living": true,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0111",
+  "mother": "I0023",
+  "spouses": [],
+  "children": [],
+  "father_name": "Giampiero Maestri (I0111)",
+  "mother_name": "Roberta Cendron (I0023)",
+  "spouse_names": [],
+  "notes": "Figlia di Roberta Cendron e di Giampiero Maestri, sorella di Andrea: nome non ricordato. Madre del piccolo Giulio, oppure lo è il fratello: da chiarire. Scheda segnaposto.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
