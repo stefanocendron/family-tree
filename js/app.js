@@ -70,8 +70,6 @@
     var t1 = svgEl('text', { x: NW / 2, y: 20, 'text-anchor': 'middle', 'class': 'nm' }, g); t1.textContent = nm;
     var t2 = svgEl('text', { x: NW / 2, y: 36, 'text-anchor': 'middle', 'class': 'yr' }, g); t2.textContent = years(p) + (p.living ? '' : '');
     if (id === 'I0003') { t1.textContent = lang === 'en' ? 'Candida Sartor (Arpalice)' : 'Candida Sartor (Arpalice)'; }
-    g.addEventListener('click', function (ev) { ev.stopPropagation(); if (suppressClick) { suppressClick = false; return; } selId = id; drawTree(); location.hash = '#/person/' + id; });
-    g.addEventListener('dblclick', function (ev) { ev.stopPropagation(); setRoot(id); });
   }
   function drawCouple(parent, n) {
     var y = n.depth * ROW, ya, yb;
@@ -157,7 +155,7 @@
       '<h3>' + esc(pr.children) + '</h3><ul>' + (r.children.length ? r.children.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') : '') + '</ul>' +
       (sibs.length ? '<h3>' + esc(pr.siblings) + '</h3><ul>' + sibs.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') + '</ul>' : '') +
       '<h3>' + esc(pr.sources) + '</h3><ul>' + (p.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<li><a href="#/sources">' + esc(s.title) + '</a>' + (s.url ? ' · <a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(t('sources.link')) + '</a>' : '') + '</li>' : ''; }).join('') + '</ul>' +
-      '<p><button class="btn" id="p-tree">' + esc(t('nav.tree')) + '</button></p></aside></div>';
+      '<p><button class="btn" id="p-tree">' + esc(t('tree.centre')) + '</button></p></aside></div>';
     v.innerHTML = html; $('#p-tree').addEventListener('click', function () { setRoot(p.id); location.hash = '#/tree'; });
   }
   function renderStories() { $('#stories').innerHTML = t('stories').sections.map(function (s) { return '<div class="story"><h3>' + esc(s.t) + '</h3><p>' + esc(lang === 'en' ? s.en : s.it) + '</p></div>'; }).join(''); }
@@ -220,11 +218,12 @@
     function pdist() { var a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return Math.max(1, Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y)); }
     function pmid() { var r = holder.getBoundingClientRect(), a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return { x: (a[0].x + a[1].x) / 2 - r.left, y: (a[0].y + a[1].y) / 2 - r.top }; }
     holder.addEventListener('pointermove', function (e) { if (!ptrs[e.pointerId]) return; ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; if (!start) return; if (Object.keys(ptrs).length >= 2 && start.pinch) { var k = Math.min(3, Math.max(0.08, start.k * pdist() / start.pinch)), m = pmid(); view.k = k; view.tx = m.x - (start.mid.x - start.tx) * k / start.k; view.ty = m.y - (start.mid.y - start.ty) * k / start.k; start.moved = true; applyView(); return; } var dx = e.clientX - start.x, dy = e.clientY - start.y; if (!start.moved && Math.hypot(dx, dy) < 5) return; start.moved = true; holder.classList.add('drag'); view.tx = start.tx + dx; view.ty = start.ty + dy; applyView(); });
-    function up(e) { var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (was) suppressClick = true; }
+    function up(e) { var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (!was) { var el = document.elementFromPoint(e.clientX, e.clientY), g = el && el.closest ? el.closest('.node') : null; if (g) { selId = g.getAttribute('data-id'); drawTree(); location.hash = '#/person/' + selId; } } }
+    holder.addEventListener('click', function (ev) { ev.preventDefault(); }, false);
     holder.addEventListener('pointerup', up); holder.addEventListener('pointercancel', up);
     $('#t-fit').addEventListener('click', function () { fitTree(renderTree()); }); $('#t-in').addEventListener('click', zoom(1.25)); $('#t-out').addEventListener('click', zoom(0.8));
     function zoom(f) { return function () { var h = $('#tree-holder'); view.tx = h.clientWidth / 2 - (h.clientWidth / 2 - view.tx) * f; view.ty = h.clientHeight / 2 - (h.clientHeight / 2 - view.ty) * f; view.k = Math.min(3, Math.max(0.2, view.k * f)); applyView(); }; }
-    $('#tree-focus').addEventListener('change', function () { var q = this.value.toLowerCase(); var p = PEOPLE.find(function (p) { return fullName(p, lang).toLowerCase() === q; }); if (p) { selId = p.id; drawTree(); centerOn(p.id); this.value = ''; } });
+    $('#tree-focus').addEventListener('change', function () { var q = this.value.toLowerCase(); var p = PEOPLE.find(function (p) { return fullName(p, lang).toLowerCase() === q; }); if (p) { selId = p.id; if (!document.querySelector('.node[data-id="' + p.id + '"]')) setRoot(p.id); else { drawTree(); } centerOn(p.id); this.value = ''; } });
     window.addEventListener('resize', function () { if ($('#view-tree').classList.contains('on')) fitTree(renderTree()); });
   }
   Promise.all(['people', 'events', 'sources', 'content'].map(function (n) { return fetch('data/' + n + '.json').then(function (r) { return r.json(); }); })).then(function (d) {
