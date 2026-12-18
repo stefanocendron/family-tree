@@ -23,13 +23,11 @@
     "I0024",
     "I0004"
    ],
-   "note": "Pietro Cendron and Arpalice: 14 births (13 named + one infant), oral family history. Birth order of the children not established; Guido placed by ID, not by age. Dates from the gravestone transcription (S0035): Pietro 1909-1986, wife 'Candida' 1911-2011; son Ireno 1944-1996. Children probably born in Istrana, 1930s-1948 (Guido born there 1948). Marriage act no. 7, Istrana, 22 Feb 1933 (owner-read): see E0007.",
    "source_ids": [
     "S0028",
     "S0032",
     "S0046"
-   ],
-   "basis": "stated as certain by the project owner, who knows these people personally (Discord message 1583330275348324443, 18 Dec 2026)"
+   ]
   },
   {
    "id": "F0002",
@@ -41,12 +39,10 @@
    "child_ids": [
     "I0001"
    ],
-   "note": "Giuseppe Cendron x Luigia Tessaro: banns January 1902 (S0049), marriage to be celebrated at Vedelago; both named as Pietro's parents in 1933 (S0046). Other children unknown.",
    "source_ids": [
     "S0046",
     "S0049"
-   ],
-   "basis": "two records"
+   ]
   },
   {
    "id": "F0003",
@@ -60,12 +56,10 @@
     "I0059",
     "I0060"
    ],
-   "note": "From the typed index (S0050) and the banns of 1902 (S0049); images not yet read.",
    "source_ids": [
     "S0049",
     "S0050"
-   ],
-   "basis": "index entries"
+   ]
   },
   {
    "id": "F0004",
@@ -77,12 +71,10 @@
    "child_ids": [
     "I0052"
    ],
-   "note": "From the typed index (S0050) and the banns of 1902 (S0049); images not yet read.",
    "source_ids": [
     "S0049",
     "S0050"
-   ],
-   "basis": "index entries"
+   ]
   },
   {
    "id": "F0005",
@@ -95,12 +87,10 @@
     "I0053",
     "I0058"
    ],
-   "note": "From the typed index (S0050) and the banns of 1902 (S0049); images not yet read.",
    "source_ids": [
     "S0049",
     "S0050"
-   ],
-   "basis": "index entries"
+   ]
   },
   {
    "id": "F0006",
@@ -114,12 +104,10 @@
     "I0062",
     "I0046"
    ],
-   "note": "Michele Cendron x Veneranda Rizzato: three children named in records; no marriage record online (before 1871: parish only).",
    "source_ids": [
     "S0049",
     "S0045"
-   ],
-   "basis": "records"
+   ]
   },
   {
    "id": "F0007",
@@ -131,11 +119,9 @@
    "child_ids": [
     "I0050"
    ],
-   "note": "Public tree only: Francesco Cendron x Maria Maggiolo; other children per the tree: Olivo 1808, Giuseppe 1813, Santo 1815, Sante 1820, Francesco 1821, Bonifacio 1824, Giovanna 1828.",
    "source_ids": [
     "S0037"
-   ],
-   "basis": "public tree"
+   ]
   },
   {
    "id": "F0008",
@@ -147,11 +133,9 @@
    "child_ids": [
     "I0063"
    ],
-   "note": "Public tree only: Sante Cendron (1754) x Mattea Zanon, parents of Francesco (1787).",
    "source_ids": [
     "S0037"
-   ],
-   "basis": "public tree"
+   ]
   },
   {
    "id": "F0009",
@@ -163,11 +147,9 @@
    "child_ids": [
     "I0064"
    ],
-   "note": "Public tree only.",
    "source_ids": [
     "S0037"
-   ],
-   "basis": "public tree"
+   ]
   },
   {
    "id": "F0010",
@@ -179,11 +161,9 @@
    "child_ids": [
     "I0065"
    ],
-   "note": "Public tree only: Olivo Cendron x Domenica Giurato.",
    "source_ids": [
     "S0037"
-   ],
-   "basis": "public tree"
+   ]
   },
   {
    "id": "F0011",
@@ -195,11 +175,9 @@
    "child_ids": [
     "I0069"
    ],
-   "note": "Public tree only: Angelo (Anzolo) Cendron x Maddalena.",
    "source_ids": [
     "S0037"
-   ],
-   "basis": "public tree"
+   ]
   },
   {
    "id": "F0012",
@@ -211,11 +189,9 @@
    "child_ids": [
     "I0071"
    ],
-   "note": "Public tree only, uncertain in the tree itself: Leonardo Cendron x Angela.",
    "source_ids": [
     "S0037"
-   ],
-   "basis": "public tree"
+   ]
   },
   {
    "id": "F0013",
@@ -231,11 +207,9 @@
     "I0085",
     "I0086"
    ],
-   "note": "Evaristo Cendron x Anna Maria Mestriner; marriage date not published; wife and children named in his obituary (2017).",
    "source_ids": [
     "S0066"
-   ],
-   "basis": "obituary"
+   ]
   },
   {
    "id": "F0014",
@@ -245,11 +219,41 @@
    "status": "probable",
    "confidence": "PROBABLE",
    "child_ids": [],
-   "note": "Michele Ungino Gemin x Adele Maria Cendron, 15 Oct 1925 (public trees).",
    "source_ids": [
     "S0077"
+   ]
+  },
+  {
+   "id": "F0015",
+   "partner1_id": "I0090",
+   "partner2_id": "I0021",
+   "marriage_event_id": null,
+   "status": "established",
+   "confidence": "STRONGLY SUPPORTED",
+   "child_ids": [
+    "I0091",
+    "I0092",
+    "I0096"
    ],
-   "basis": "public trees"
+   "source_ids": [
+    "S0080",
+    "S0081"
+   ]
+  },
+  {
+   "id": "F0016",
+   "partner1_id": "I0093",
+   "partner2_id": "I0092",
+   "marriage_event_id": null,
+   "status": "established",
+   "confidence": "STRONGLY SUPPORTED",
+   "child_ids": [
+    "I0094",
+    "I0095"
+   ],
+   "source_ids": [
+    "S0081"
+   ]
   }
  ]
 }

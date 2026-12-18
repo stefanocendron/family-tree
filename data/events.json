@@ -319,5 +319,24 @@
   ],
   "note": "Matrimonio con Michele Ungino Gemin il 15 ottobre 1925 (alberi pubblici). Il registro dei matrimoni di Istrana del 1925 è online su FamilySearch: non ancora letto.",
   "note_it": "Matrimonio con Michele Ungino Gemin il 15 ottobre 1925 (alberi pubblici). Il registro dei matrimoni di Istrana del 1925 è online su FamilySearch: non ancora letto."
+ },
+ {
+  "id": "E0018",
+  "person": "I0092",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "morte",
+  "date": "05/01/2015",
+  "date_en": "2015-01-05",
+  "precision": "day",
+  "place": null,
+  "confidence": "STRONGLY SUPPORTED",
+  "transcription": "Antonella lascia due figli di 8 e 6 anni, Carolina e Giancarlo. ... Antonella lascia anche la sorella Alice, e la mamma Paola Cendron.",
+  "translation": null,
+  "sources": [
+   "S0081"
+  ],
+  "note": null,
+  "note_it": null
  }
 ]
