@@ -161,21 +161,25 @@
   },
   "death": null,
   "occupation": null,
-  "residence": null,
+  "residence": "Silea",
   "birth_text": null,
   "father": "I0001",
   "mother": "I0003",
   "spouses": [],
   "children": [
-   "I0005"
+   "I0005",
+   "I0077",
+   "I0078"
   ],
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Guido Cendron, nato a Istrana l'8 ottobre 1948 (dato di famiglia), figlio di Pietro e Candida, padre di Rossella. Vivente.",
+  "notes": "Guido Cendron, nato a Istrana l'8 ottobre 1948 (dato di famiglia), figlio di Pietro e Candida; vive a Silea. Padre di Stefano, Pierpaolo e Rossella. Vivente.",
   "bio_it": null,
   "bio_en": null,
-  "flags": [],
+  "flags": [
+   "living"
+  ],
   "sources": [
    "S0022"
   ]
@@ -201,7 +205,7 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Rossella Cendron, figlia di Guido Cendron e nipote di Pietro e Candida (dato di famiglia). Sindaca di Silea dal 2025 (fonti web secondarie). Vivente.",
+  "notes": "Rossella Cendron, figlia di Guido e nipote di Pietro e Candida (dato di famiglia); sorella di Stefano e Pierpaolo. Sindaca di Silea dal 2025 e consigliera regionale del Veneto (Le Civiche Venete); vive a Silea. Vivente.",
   "bio_it": null,
   "bio_en": null,
   "flags": [
@@ -3128,6 +3132,91 @@
   ],
   "sources": [
    "S0054"
+  ]
+ },
+ {
+  "id": "I0077",
+  "first": "Stefano",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": true,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": "",
+   "note": null
+  },
+  "death": null,
+  "occupation": "Senior Digital Consultant (LinkedIn)",
+  "residence": "London",
+  "birth_text": null,
+  "father": "I0004",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Stefano Cendron, figlio di Guido e nipote di Pietro e Candida (dato di famiglia): ha condotto questa ricerca. Consulente digitale senior (profilo pubblico); vive a Londra. Vivente: solo informazioni pubbliche.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "living",
+   "owner"
+  ],
+  "sources": [
+   "S0063",
+   "S0065"
+  ]
+ },
+ {
+  "id": "I0078",
+  "first": "Pierpaolo",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": true,
+  "status": "established",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN",
+   "basis": "",
+   "note": null
+  },
+  "death": null,
+  "occupation": "Sales manager (LinkedIn)",
+  "residence": "Silea / Treviso area",
+  "birth_text": null,
+  "father": "I0004",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Pierpaolo Cendron, figlio di Guido, fratello di Stefano e Rossella (dato di famiglia). Responsabile vendite (profilo pubblico); vive a Silea. Vivente.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [
+   "living",
+   "public figure"
+  ],
+  "sources": [
+   "S0062",
+   "S0063",
+   "S0065"
   ]
  }
 ]

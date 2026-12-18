@@ -41,13 +41,13 @@
 2 DATE ABT 1948
 2 PLAC Istrana, Treviso, Veneto, Italia
 2 NOTE confidence: STRONGLY SUPPORTED
-1 NOTE Guido Cendron, born at Istrana on 8 Oct 1948 (owner's statement), son of Pietro and Candida, father of Rossella. Living.
+1 NOTE Guido Cendron, born at Istrana on 8 Oct 1948 (owner's statement), son of Pietro and Candida; lives in Silea. Father of Stefano (the owner of this research), Pierpaolo and Rossella (owner's statement, 18 Dec 2026). The Guido Cendron of Cadon
 1 SOUR @S0022@
 0 @I0005@ INDI
 1 NAME Rossella /Cendron/
 1 _LIVING Y
 1 SEX F
-1 NOTE Rossella Cendron, daughter of Guido Cendron and granddaughter of Pietro and Candida (owner's statement). Mayor of Silea since 2025 (secondary web sources, S0019). Living.
+1 NOTE Rossella Cendron, daughter of Guido Cendron, sister of Stefano and Pierpaolo, granddaughter of Pietro and Candida (owner's statement). Mayor of Silea since 2025 and regional councillor of the Veneto (Le Civiche Venete); lives in Silea, from
 0 @I0006@ INDI
 1 NAME Nicola /Cendron/
 1 _LIVING Y
@@ -519,6 +519,23 @@
 1 OCCU priest: parish priest of Fossalta di Piave; ordained 19 May 1990
 1 NOTE Don Ireneo Clemente Cendron, priest, born at Villanova d'Istrana, ordained on 19 May 1990, parish priest of Fossalta di Piave (Diocese of Treviso directory). He shares the name of Ireno, Pietro's son: the relationship is not established.
 1 SOUR @S0054@
+0 @I0077@ INDI
+1 NAME Stefano /Cendron/
+1 _LIVING Y
+1 SEX M
+1 OCCU Senior Digital Consultant (LinkedIn)
+1 NOTE Owner of this research. Son of Guido Cendron (owner's statement, 18 Dec 2026): 'Stefano, Pierpaolo, Rossella are their kids'. Living; public professional information only.
+1 SOUR @S0063@
+1 SOUR @S0065@
+0 @I0078@ INDI
+1 NAME Pierpaolo /Cendron/
+1 _LIVING Y
+1 SEX M
+1 OCCU Sales manager (LinkedIn)
+1 NOTE Son of Guido Cendron, brother of Stefano and Rossella (owner's statement, 18 Dec 2026). Public profile: sales manager SME, tertiary & civil; Liceo Scientifico Leonardo da Vinci, Treviso (LinkedIn, 1st-degree of the owner); Facebook profile 
+1 SOUR @S0062@
+1 SOUR @S0063@
+1 SOUR @S0065@
 0 @F0001@ FAM
 1 HUSB @I0001@
 1 WIFE @I0003@
@@ -785,4 +802,15 @@
 0 @S0061@ SOUR
 1 TITL Cahiers du Val de Bargis — généalogie des familles Cendre et Cendron (Nièvre)
 1 NOTE URL: http://cahiersduvaldebargis.free.fr/cendronneries.html
+0 @S0062@ SOUR
+1 TITL Facebook — public pages and posts read in the logged-in farm browser (no interaction): Azienda Agricola Cendron (Arcade), Rossella Cendron (official page), obituary post for Marcello Cendron
+1 NOTE URL: https://www.facebook.com/cendronvini
+0 @S0063@ SOUR
+1 TITL LinkedIn — people search for 'Cendron' (Treviso, Silea, Istrana, Padova) and for each of the thirteen names: public professional headlines
+1 NOTE URL: https://www.linkedin.com/search/results/people/?keywords=Cendron%20Treviso
+0 @S0064@ SOUR
+1 TITL rossellacendron.it — Rossella Cendron, consigliera regionale del Veneto (Le Civiche Venete)
+1 NOTE URL: https://www.rossellacendron.it/
+0 @S0065@ SOUR
+1 TITL Owner's statement: Guido lives in Silea; Stefano, Pierpaolo and Rossella are his children
 0 TRLR
