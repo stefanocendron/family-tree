@@ -1021,49 +1021,6 @@
   "sources": []
  },
  {
-  "id": "I0029",
-  "first": "Pietro",
-  "surname": "Cendron",
-  "sex": "M",
-  "living": false,
-  "status": "lead",
-  "title": null,
-  "variants": [],
-  "birth": {
-   "date": null,
-   "date_en": null,
-   "precision": "year",
-   "year": null,
-   "place": "Istrana",
-   "confidence": "PROBABLE"
-  },
-  "death": {
-   "date": null,
-   "date_en": null,
-   "precision": null,
-   "year": null,
-   "place": null,
-   "confidence": "UNPROVEN"
-  },
-  "occupation": null,
-  "residence": null,
-  "birth_text": null,
-  "father": "I0025",
-  "mother": "I0026",
-  "spouses": [],
-  "children": [],
-  "father_name": null,
-  "mother_name": null,
-  "spouse_names": [],
-  "notes": "Pietro Cendron nato nel 1910 a Istrana nell'albero pubblico di Francesca Bortolanza: figlio di Guglielmo Cendron e di Eugenia Rossi. Non è il nostro Pietro, nato il 30 agosto 1909 da Giuseppe.",
-  "bio_it": null,
-  "bio_en": null,
-  "flags": [],
-  "sources": [
-   "S0037"
-  ]
- },
- {
   "id": "I0025",
   "first": "Guglielmo",
   "surname": "Cendron",
@@ -1094,9 +1051,7 @@
   "father": "I0027",
   "mother": "I0028",
   "spouses": [],
-  "children": [
-   "I0029"
-  ],
+  "children": [],
   "father_name": null,
   "mother_name": null,
   "spouse_names": [
@@ -1143,9 +1098,7 @@
   "father": null,
   "mother": null,
   "spouses": [],
-  "children": [
-   "I0029"
-  ],
+  "children": [],
   "father_name": null,
   "mother_name": null,
   "spouse_names": [
@@ -3839,12 +3792,14 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Elvio Cendron: forse un altro figlio di Augusto (ricordo incerto). Da collocare.",
+  "notes": "Elvio Cendron: forse un altro figlio di Augusto (ricordo incerto). Profilo pubblico: «Vive a Villorba, di Treviso»; è il Elvio del gruppo dei cugini. L'Ivano Cendron cuoco della trattoria Alle Castrette di Villorba (figlio di Mario) appartiene a un'altra famiglia Cendron.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
-   "S0080"
+   "S0080",
+   "S0085",
+   "S0089"
   ]
  },
  {
@@ -4017,18 +3972,19 @@
   "residence": null,
   "birth_text": null,
   "father": null,
-  "mother": null,
+  "mother": "I0115",
   "spouses": [],
   "children": [],
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Walter Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato.",
+  "notes": "Walter Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato. Fratello di Fabio Cendron (1972–2026) e figlio di Leda, come dice il necrologio di Fabio; il padre non è nominato. Vive a Treviso (indirizzo non pubblicato). Nel gruppo dei cugini ha scritto «In diretta dal Consiglio Regionale del Veneto» il giorno dell'elezione di Rossella.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
-   "S0080"
+   "S0080",
+   "S0086"
   ]
  },
  {
@@ -4059,12 +4015,13 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Tiziano Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato.",
+  "notes": "Tiziano Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato. Profilo pubblico: «Vive a Parma, di Treviso»; un Tiziano Cendron è ricordato nel bollettino del Gruppo Alpini Città di Treviso (dicembre 2025).",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
-   "S0080"
+   "S0080",
+   "S0089"
   ]
  },
  {
@@ -4095,14 +4052,16 @@
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
-  "notes": "Luciano Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato. Nel gruppo dei cugini racconta (novembre 2026) di lasciare la ristorazione («al Perbacco si chiude un'avventura») e dal 1° dicembre 2026 di lavorare per una ditta che fa manutenzione impianti alla S. Benedetto di Paese.",
+  "notes": "Luciano Cendron: nome ricordato in famiglia tra i nipoti; genitore non ricordato. Nato nel 1967 (nuotatore master del Centro Nuoto Le Bandie), moglie Monica Campion; con Maurizio Cappellazzo e le rispettive mogli ha gestito per dodici anni l'Osteria Perbacco di Monigo, fino al 28 novembre 2026 (Il Gazzettino); poi lavoro di manutenzione impianti a Paese.",
   "bio_it": null,
   "bio_en": null,
   "flags": [],
   "sources": [
    "S0062",
    "S0080",
-   "S0085"
+   "S0085",
+   "S0087",
+   "S0088"
   ]
  },
  {
@@ -4398,6 +4357,171 @@
   "flags": [],
   "sources": [
    "S0080"
+  ]
+ },
+ {
+  "id": "I0114",
+  "first": "Fabio",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1972",
+   "date_en": "1972",
+   "precision": "year",
+   "year": "1972",
+   "place": null,
+   "confidence": "PROBABLE"
+  },
+  "death": {
+   "date": "22/09/2026",
+   "date_en": "2026-09-22",
+   "precision": "day",
+   "year": "2026",
+   "place": null,
+   "confidence": "STRONGLY SUPPORTED"
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": "I0115",
+  "spouses": [],
+  "children": [
+   "I0116"
+  ],
+  "father_name": null,
+  "mother_name": "Leda (surname unknown)",
+  "spouse_names": [],
+  "notes": "Fabio Cendron, nato verso il 1972, morto il 22 settembre 2026 a 54 anni (Onoranze funebri Vanin, Treviso): «la figlia Pia, Yerka, il fratello Walter, la mamma Leda». Funerali a Santa Bona di Treviso; cremazione. Fratello di Walter Cendron, del gruppo dei cugini; la madre si chiama Leda; il padre, un Cendron non nominato, era probabilmente uno dei figli di Pietro e Candida.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0086"
+  ]
+ },
+ {
+  "id": "I0115",
+  "first": "Leda",
+  "surname": "",
+  "sex": "F",
+  "living": true,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [
+   "I0103",
+   "I0114"
+  ],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [
+   "(unnamed) Cendron"
+  ],
+  "notes": "Leda, madre di Walter e di Fabio Cendron (necrologio del 2026). Cognome ignoto; il marito, un Cendron non nominato nell'annuncio, era probabilmente uno dei figli di Pietro e Candida.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0086"
+  ]
+ },
+ {
+  "id": "I0116",
+  "first": "Pia",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": true,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0114",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Fabio Cendron (I0114)",
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Pia Cendron, figlia di Fabio Cendron (necrologio del 2026).",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0086"
+  ]
+ },
+ {
+  "id": "I0117",
+  "first": "Giovanni",
+  "surname": "Cendron",
+  "sex": "M",
+  "living": false,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": "1931",
+   "date_en": "1931",
+   "precision": "year",
+   "year": "1931",
+   "place": null,
+   "confidence": "PROBABLE"
+  },
+  "death": {
+   "date": "01/02/2024",
+   "date_en": "2024-02-01",
+   "precision": "day",
+   "year": "2024",
+   "place": null,
+   "confidence": "STRONGLY SUPPORTED"
+  },
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": null,
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Giovanni Cendron, nato verso il 1931, morto il 1° febbraio 2024 a 93 anni (Onoranze funebri Vanin, Treviso): figli Roberto, Gabriella e Maurizio Cendron, un fratello e delle sorelle, i nipoti; funerali a Santa Maria del Rovere. Della generazione dei tredici figli: probabilmente un cugino (figlio di un fratello o di una sorella di Pietro), da collocare.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0086"
   ]
  }
 ]

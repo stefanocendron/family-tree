@@ -201,14 +201,6 @@
 0 @I0024@ INDI
 1 NAME ? /Cendron/
 1 NOTE A fourteenth birth: 'another kid was given birth but deceased within weeks'. Sex, name, year unknown. Birth position in the family unknown.
-0 @I0029@ INDI
-1 NAME Pietro /Cendron/
-1 SEX M
-1 BIRT
-2 PLAC Istrana, Treviso, Veneto, Italia
-2 NOTE confidence: PROBABLE
-1 NOTE Pietro Cendron born 1910 in Istrana in the public tree of Francesca Bortolanza: son of Guglielmo Cendron and Eugenia Rossi, brother of Candida 1901, Maria 1902, Giovanni 1903, Candida 1904, Giovanni 1909, Teresa 1912, Isacco 1913, Elisa 191
-1 SOUR @S0037@
 0 @I0025@ INDI
 1 NAME Guglielmo /Cendron/
 1 SEX M
@@ -736,8 +728,10 @@
 1 NAME Elvio /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Elvio Cendron: perhaps another son of Augusto (owner's statement, unsure). Not yet placed.
+1 NOTE Elvio Cendron: perhaps another son of Augusto (owner's statement, unsure). Not yet placed. Public Facebook profile of an Elvio Cendron: 'Lives in Villorba, From Treviso' — the Elvio of the cousins' chat (member, posts greetings); parent sti
 1 SOUR @S0080@
+1 SOUR @S0085@
+1 SOUR @S0089@
 0 @I0099@ INDI
 1 NAME Edy /Cendron/
 1 _LIVING Y
@@ -769,14 +763,16 @@
 1 NAME Walter /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Walter Cendron: named by the owner among the relatives of the grandchildren's generation; parent not remembered.
+1 NOTE Walter Cendron: named by the owner among the relatives of the grandchildren's generation; parent not remembered. Vanin obituary of his brother Fabio (2026): Walter is the brother of Fabio Cendron (1972–2026) and son of Leda (surname unknown
 1 SOUR @S0080@
+1 SOUR @S0086@
 0 @I0104@ INDI
 1 NAME Tiziano /Cendron/
 1 _LIVING Y
 1 SEX M
-1 NOTE Tiziano Cendron: named by the owner; parent not remembered.
+1 NOTE Tiziano Cendron: named by the owner; parent not remembered. Public Facebook profile: 'Lives in Parma, From Treviso'; a Tiziano Cendron is thanked in the bulletin of the Gruppo Alpini Città di Treviso (Dec 2025). Probable match with the cous
 1 SOUR @S0080@
+1 SOUR @S0089@
 0 @I0105@ INDI
 1 NAME Luciano /Cendron/
 1 _LIVING Y
@@ -785,6 +781,8 @@
 1 SOUR @S0062@
 1 SOUR @S0080@
 1 SOUR @S0085@
+1 SOUR @S0087@
+1 SOUR @S0088@
 0 @I0106@ INDI
 1 NAME Irene /Cendron/
 1 _LIVING Y
@@ -836,6 +834,40 @@
 1 SEX F
 1 NOTE Daughter of Roberta Cendron and Giampiero Maestri, sister of Andrea (owner's statement; name not remembered). Mother of little Giulio, or her brother Andrea is — not remembered. Placeholder record: given name unknown; surname Maestri probab
 1 SOUR @S0080@
+0 @I0114@ INDI
+1 NAME Fabio /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1972
+2 NOTE confidence: PROBABLE
+1 DEAT
+2 DATE 22 SEP 2026
+2 NOTE confidence: STRONGLY SUPPORTED
+1 NOTE Fabio Cendron, born about 1972, died on 22 September 2026 aged 54 (Vanin funeral home, Treviso): 'la figlia Pia, Yerka, il fratello Walter, la mamma Leda'. Funeral at Santa Bona, Treviso; cremation. Brother of Walter Cendron of the cousins'
+1 SOUR @S0086@
+0 @I0115@ INDI
+1 NAME Leda //
+1 _LIVING Y
+1 SEX F
+1 NOTE Leda, mother of Walter and Fabio Cendron (obituary of Fabio, 2026). Surname unknown; her husband, a Cendron not named in the notice, was probably one of the sons of Pietro and Candida.
+1 SOUR @S0086@
+0 @I0116@ INDI
+1 NAME Pia /Cendron/
+1 _LIVING Y
+1 SEX F
+1 NOTE Pia Cendron, daughter of Fabio Cendron (obituary, 2026).
+1 SOUR @S0086@
+0 @I0117@ INDI
+1 NAME Giovanni /Cendron/
+1 SEX M
+1 BIRT
+2 DATE ABT 1931
+2 NOTE confidence: PROBABLE
+1 DEAT
+2 DATE 1 FEB 2024
+2 NOTE confidence: STRONGLY SUPPORTED
+1 NOTE Giovanni Cendron, born about 1931, died on 1 February 2024 aged 93 (Vanin, Treviso): children Roberto, Gabriella and Maurizio Cendron, a brother and sisters, grandchildren; funeral at Santa Maria del Rovere. Of the generation of the 13 chil
+1 SOUR @S0086@
 0 @F0001@ FAM
 1 HUSB @I0001@
 1 WIFE @I0003@
@@ -1197,4 +1229,16 @@
 1 NOTE URL: https://www.familysearch.org/en/tree/person/PVM7-52S
 0 @S0085@ SOUR
 1 TITL Gruppo di famiglia dei cugini «Cugini Spritz (Cendron)»: chat privata, 25/11/2025 – 21/11/2026 (read on the owner's instruction, 18 Dec 2026)
+0 @S0086@ SOUR
+1 TITL Onoranze funebri Vanin (Treviso): necrologi «Cendron» — Fabio Cendron (2026) e Giovanni Cendron (2024)
+1 NOTE URL: https://vaninsnc.it/necrologio/fabio-cendron/
+0 @S0087@ SOUR
+1 TITL Il Gazzettino, 18 November 2026: «Osteria Perbacco, cambio di gestione: da Cendron e Cappellazzo il testimone passa a chef Nasato»
+1 NOTE URL: https://www.ilgazzettino.it/nordest/treviso/perbacco_cambio_gestione_cendron_cappellazzo_nasato-9898399.html
+0 @S0088@ SOUR
+1 TITL FIN Veneto — scheda atleta «Cendron Luciano» (nuoto master, Centro Nuoto Le Bandie)
+1 NOTE URL: https://www.finveneto.org/nuoto_schedaatleta.php?id_atleta=6917
+0 @S0089@ SOUR
+1 TITL Public Facebook profiles and bulletins: Tiziano Cendron (Parma/Treviso), Elvio Cendron (Villorba/Treviso); Gruppo Alpini Città di Treviso (December 2025)
+1 NOTE URL: https://www.facebook.com/tiziano.cendron.1
 0 TRLR

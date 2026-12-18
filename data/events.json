@@ -338,5 +338,24 @@
   ],
   "note": null,
   "note_it": null
+ },
+ {
+  "id": "E0019",
+  "person": "I0114",
+  "spouse": null,
+  "spouse_name": null,
+  "type": "morte",
+  "date": "22/09/2026",
+  "date_en": "2026-09-22",
+  "precision": "day",
+  "place": null,
+  "confidence": "STRONGLY SUPPORTED",
+  "transcription": "Con profondo dolore ne danno il triste annuncio la figlia Pia, Yerka, il fratello Walter, la mamma Leda, uniti ai parenti tutti.",
+  "translation": null,
+  "sources": [
+   "S0086"
+  ],
+  "note": null,
+  "note_it": null
  }
 ]
