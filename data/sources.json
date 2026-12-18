@@ -8,7 +8,9 @@
   "state": "accessed",
   "rank": 3,
   "accessed": "2026-12-18",
-  "free": "no"
+  "free": "no",
+  "notes": "Birth registers of Silea start 1873; marriage registers 1871; earlier records via parish archives. Contribution EUR 300 per act (EUR 280 with exact year and name) for acts older than 100 years about persons other than the applicant (delibera di Giunta n. 4 of 20.01.2025); no refund on negative search; 30 days. Paid route excluded by project rule.",
+  "locator": null
  },
  {
   "id": "S0002",
@@ -19,7 +21,9 @@
   "state": "accessed",
   "rank": 3,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Page dated 12 Feb 2021 (may be out of date). Parroco: Rev. Don Matias Franceschetto; collaborators Don Fidele Laurent Bindzi Ovene, Don Alessandro Bellezza. Tel/fax 0422 94017; cendon@diocesitv.it; Via Alzaia di Cendon 1, 31057 Silea (TV). Vicariato di Monastier.",
+  "locator": null
  },
  {
   "id": "S0003",
@@ -30,7 +34,9 @@
   "state": "accessed",
   "rank": 5,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Digitisation status COMPLETA. Online: Stato civile napoleonico 1806-1815 (second copies, 188 localities). Statement: from 1816 until the Italian regulations the functions of civil-status officer passed to parish priests, so 1816-1870 research must be done in dioceses and parishes. Liste di leva: Treviso office classes 1902-1907 and 1911-1941, Venezia office classes 1912-1920. Ruoli matricolari: Distretto militare di Treviso for conscripts born 1874-1924; Venezia classes 1900-1933.",
+  "locator": null
  },
  {
   "id": "S0004",
@@ -41,7 +47,9 @@
   "state": "accessed",
   "rank": 5,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Facets read, registers not opened. Fondo: Stato civile napoleonico (6953). Localita: 'Melma (24)', 'Melma, Cendon e Sant'Elena (15)', modern 'Silea (58)'. Years 1806-1815 only. No post-1871 civil registers for Silea on Antenati.",
+  "locator": null
  },
  {
   "id": "S0005",
@@ -52,7 +60,9 @@
   "state": "accessed",
   "rank": 10,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Page last edited 21 May 2026. Lists civil-registration catalogue entries (see S0007-S0011, S0023). Church Records section is empty for Silea. No cemetery records listed.",
+  "locator": null
  },
  {
   "id": "S0006",
@@ -63,7 +73,9 @@
   "state": "accessed",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Landing page read; index and images NOT yet searched. 348,591 records, 1,463,719 personas, 427,232 images; database updated 12 Sep 2026. Includes births, marriages, deaths, banns, allegati, indexes. Whether Melma/Silea are among the localities must be verified once signed in.",
+  "locator": null
  },
  {
   "id": "S0007",
@@ -74,7 +86,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Redirects to sign-in. Images. Found via S0005.",
+  "locator": null
  },
  {
   "id": "S0008",
@@ -85,7 +99,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Cendon (Treviso). Ufficio dello stato civile. Images. Cendon had its own civil-status office 1812-1815. Found via S0005.",
+  "locator": null
  },
  {
   "id": "S0009",
@@ -96,7 +112,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Images. Found via S0005.",
+  "locator": null
  },
  {
   "id": "S0010",
@@ -107,7 +125,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Archivio Tribunale di Treviso copies. Found via S0005.",
+  "locator": null
  },
  {
   "id": "S0011",
@@ -118,7 +138,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Archivio di Stato di Treviso copies. Found via S0005.",
+  "locator": null
  },
  {
   "id": "S0012",
@@ -129,7 +151,9 @@
   "state": "discovered",
   "rank": 5,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Seen only as a search-engine snippet. Live URL now redirects to the Portale Archivi Nazionali (S0014). Wayback Machine capture unavailable on 18 Dec 2026 (HTTP 429, then empty). The brief mentions catalogue references to parish documentation from 1737: not yet confirmed by reading the inventory.",
+  "locator": null
  },
  {
   "id": "S0013",
@@ -140,7 +164,9 @@
   "state": "accessed",
   "rank": 5,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Search form (Nome, Cognome, Luogo di nascita, Anno di nascita, Luogo di morte, Anno di morte) is JavaScript-driven; the Cendon parish record was not located yet. Guessed query URL returned 404.",
+  "locator": null
  },
  {
   "id": "S0014",
@@ -151,7 +177,9 @@
   "state": "accessed",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Monigo line: from Santa Bona in the early 1700s; older spelling Zandron; Giacomo son of Zuanne m. Giustina Crosato, ten children incl. Marco (1788), Giovanni (1792), Antonio (1804); another nucleus Domenico and Maria Durigon; 1723 and 1739 marriages; Giuseppe Cendron (1891) m. 4 Apr 1918 Maria Pallavisini. Domenico Cendron, about 55, killed 12 June 1811, from the Paese parish book of the dead. Site copyright 2017.",
+  "locator": null
  },
  {
   "id": "S0015",
@@ -162,7 +190,9 @@
   "state": "accessed",
   "rank": 6,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Lists 'Silea (previously Melma): S. Michele Arcangelo: Indexed Parish Records — Baptisms 1753-1817, Marriages 1818-1941, Deaths 1816-1896 (Giulio Marcon)'. Nothing listed for the Cendon parish.",
+  "locator": null
  },
  {
   "id": "S0016",
@@ -173,7 +203,9 @@
   "state": "accessed",
   "rank": null,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "OSM way 184905970, landuse=cemetery, lat 45.6382543, lon 12.3215939, Cendon, Silea, 31057. ODbL licence.",
+  "locator": null
  },
  {
   "id": "S0017",
@@ -184,7 +216,9 @@
   "state": "discovered",
   "rank": 5,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Linked from S0003. On 2026-12-18 03:14Z the site returned no response (000) from the VPS and from the Italy-based laptop: down for everyone at that time. Recheck later.",
+  "locator": null
  },
  {
   "id": "S0018",
@@ -195,7 +229,9 @@
   "state": "discovered",
   "rank": 3,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "No response (000) from VPS and laptop on 2026-12-18 03:14Z.",
+  "locator": null
  },
  {
   "id": "S0019",
@@ -206,7 +242,9 @@
   "state": "discovered",
   "rank": 10,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Rossella Cendron, mayor of Silea (snippet: born 15 Feb 1978 in Treviso); Nicola Cendron, journalist (TrevisoToday). Relationship to the family unknown; never merge on surname.",
+  "locator": null
  },
  {
   "id": "S0020",
@@ -217,7 +255,9 @@
   "state": "discovered",
   "rank": 10,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Snippets: the comune was called Melma until 1934 (one source says 1935); constituted in 1816. Not yet confirmed on the official page.",
+  "locator": null
  },
  {
   "id": "S0021",
@@ -228,7 +268,9 @@
   "state": "discovered",
   "rank": 7,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Not opened yet.",
+  "locator": null
  },
  {
   "id": "S0022",
@@ -239,7 +281,9 @@
   "state": "accessed",
   "rank": 9,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Guido Cendron, born Istrana (TV) 08/10/1948; address in Silea. Identifying numbers deliberately not copied into this database.",
+  "locator": null
  },
  {
   "id": "S0023",
@@ -250,7 +294,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Images. Found via S0005.",
+  "locator": null
  },
  {
   "id": "S0024",
@@ -261,7 +307,9 @@
   "state": "accessed",
   "rank": 8,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "41,455 characters. Partly derived from Mariano Berti's book (vol. 3, Pro Loco di Paese). States: surname also registered as Zendron / Zandron; possible toponymic origin (Cendon); nickname 'Pitusséti' (pulcini) as a family blazon; Cendron of Santa Bona nicknamed 'Pitussi', likewise the Cendron of Villanova d'Istrana; sobriquets 'Pitusso' / 'Pitusséto' appear from the late 18th century; quotes Monigo parish entries: 24 May 1792 'Zuanne figlio di Giacomo Zendron detto Pitussetto'; 16 Apr 1845 'Cendron detto Petusso Giacomo di Antonio e della Franchin Bona' (married 10 Feb 1836); 19 Apr 1847 'Giuseppe Cendron detto Petussetto'. Monigo belonged to the comune of Paese until 28 Mar 1920. Names Arpalice: 0; Candida: 0; Pietro only as Vittorio Pietro (Padre Nicolò). Contact: francesco@cendron.eu ('collaborazione gradita').",
+  "locator": null
  },
  {
   "id": "S0025",
@@ -272,7 +320,9 @@
   "state": "searched",
   "rank": 10,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "5,343 names, 903 unique surnames; CENDRON (361), ZENDRON (22). Name index scanned (22 letter pages): no 'Arpalice'; no place names in the index; CENDRON surname section (228 rows read) contains no Pietro; the only 'Pietro Giuseppe' (b. 1857) is a Ziliotto. A copied tree is a research lead, not proof.",
+  "locator": null
  },
  {
   "id": "S0026",
@@ -283,7 +333,9 @@
   "state": "discovered",
   "rank": 10,
   "accessed": "",
-  "free": "login"
+  "free": "login",
+  "notes": "Search snippet: most indexed place Istrana (45); a public tree shows spouse 'CENDRON Adele Maria (1925)' in Istrana. Not opened.",
+  "locator": null
  },
  {
   "id": "S0027",
@@ -294,7 +346,9 @@
   "state": "discovered",
   "rank": 10,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Not opened.",
+  "locator": null
  },
  {
   "id": "S0028",
@@ -305,7 +359,9 @@
   "state": "accessed",
   "rank": 9,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Pietro Cendron, wife Arpalice (cemetery may say Candida), about 13 children, both buried in the cemetery of Cendon di Silea, Veneto. Steer 03:26Z: the Cendron family was nicknamed 'Pitussi' in the last century while living in Istrana; look for independently published websites.",
+  "locator": null
  },
  {
   "id": "S0029",
@@ -316,7 +372,9 @@
   "state": "accessed",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "List of families covered; the Cendron essay is entry 44.",
+  "locator": null
  },
  {
   "id": "S0030",
@@ -327,7 +385,9 @@
   "state": "discovered",
   "rank": 7,
   "accessed": "",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Snippet uses 'pitussi' as a local dialect word; background only.",
+  "locator": null
  },
  {
   "id": "S0031",
@@ -338,7 +398,9 @@
   "state": "discovered",
   "rank": 10,
   "accessed": "",
-  "free": "no"
+  "free": "no",
+  "notes": "Paid service: not used, per project rule.",
+  "locator": null
  },
  {
   "id": "S0032",
@@ -349,7 +411,9 @@
   "state": "accessed",
   "rank": 9,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Thirteen named children (Augusto, Evaristo, Ilario, Ireno, Vittoria, Gino, Gabriella, Guido, Oliviero, Elena, Paola, Luigi, Roberta) plus one child who died within weeks: fourteen births. Evaristo and Ireno stated deceased. Rossella Cendron is the daughter of Guido Cendron; Nicola Cendron the son of Augusto Cendron. No dates, order or places given. Verbatim in the project note.",
+  "locator": null
  },
  {
   "id": "S0033",
@@ -360,7 +424,9 @@
   "state": "accessed",
   "rank": 9,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "'if not Pietro, consider also Piero' (name variant); 'Please use tablet and not a laptop for me to log in to stuff' (operating rule). The earlier steer about independent websites and the 'Pitussi' nickname in Istrana is recorded under S0028.",
+  "locator": null
  },
  {
   "id": "S0034",
@@ -371,7 +437,9 @@
   "state": "accessed",
   "rank": 9,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Owner's first-hand knowledge of his own parents, uncles and aunts. Basis for classifying the family links as VERIFIED (not yet by records).",
+  "locator": null
  },
  {
   "id": "S0035",
@@ -382,7 +450,9 @@
   "state": "searched",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Exactly three Cendron entries: CENDRON Pietro born 1909, died 1986; CENDRON Candida born 1911, died 2011; CENDRON Ireno born 1944, died 1996. Stone not yet photographed; dates to be confirmed against the grave.",
+  "locator": null
  },
  {
   "id": "S0036",
@@ -393,7 +463,9 @@
   "state": "searched",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "CENDRON Rosanna born 1947; CENDRON (first name not shown) spouse of FAVARO Nella; CENDRON spouse of MEZZAVILLA Antonietta. Silea cemetery, not Cendon: leads only.",
+  "locator": null
  },
  {
   "id": "S0037",
@@ -404,7 +476,9 @@
   "state": "accessed",
   "rank": 10,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Guglielmo Cendron 1877-1966 m. Eugenia Rossi 1878-1945; children: Candida 1901 (24 Oct), Maria 1902, Giovanni 1903, Candida 1904, Giovanni 1909 (21 Apr), Pietro 1910, Teresa 1912, Isacco 1913, Elisa 1916, Virginio 1917, Virginio 1920-1969; paternal grandparents Luigi Cendron 1844- and Candida Zanata 1846-; maternal Bortolo Rossi and Anna Rossi. Page for Pietro 1910 not yet opened.",
+  "locator": null
  },
  {
   "id": "S0038",
@@ -415,7 +489,9 @@
   "state": "accessed",
   "rank": 10,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Luigi Cendron born 20 Sep 1844, Santa Bona, Treviso; married 18 Feb 1867 at Villanova di Istrana to Candida Zanata born 1846; children: Fioravante Domenico 1867, Pietro 1869, Teresa 1871, Maria Luisa 1873, Fiorenza 1874, Eugenio 1876, Guglielmo 1877-1966, Rosa 1878.",
+  "locator": null
  },
  {
   "id": "S0039",
@@ -426,7 +502,9 @@
   "state": "searched",
   "rank": 6,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Fourteen entry pages read. Conscripts: Luigi b. 30 Apr 1875 Paese (Giuseppe x Angela Galeazzo; matr. 202); Guglielmo b. 25 Apr 1877 Istrana (Luigi x Candida Zanatta; 895); Eugenio b. 30 Jan 1876 Istrana (Luigi x Candida Zanatta; 1332); Olivo b. 12 Dec 1876 Istrana (Sante x Adriana Rizzato; 1459); Angelo b. 29 May 1878 Villorba (Antonio x Luigia Cocchetto; 1260); Giuseppe b. 15 Oct 1879 Villorba (Lodovico x Luigia Meneghetti; 1303); Ettore b. 24 Apr 1879 Paese (Giuseppe x Angela Galiazzo; 1298); Amedeo b. 24 Mar 1879 Istrana (Santo x Andreanna Rizzato; 1254); Umberto b. 1 Jun 1880 Treviso (Luigi x Virginia Bortoletto; 665); all contadini. Sons of Cendron mothers: b. 21 Apr 1877 Zero Branco (Angelo Fuson x Luigia Cendron; 562); b. 24 May 1877 Paese (Luigi Besegato x Maria Cendron; two index entries, 233 and 833); b. 23 Jun 1875 Treviso (Andrea Ghedin x Maria Cendron; 1462); b. 20 Nov 1878 Paese (Innocente Modesto x Angela Cendron; fornaciaio; 1021). Index uploaded 5 Oct 2021, CC-BY-NC-SA. The original matricola volumes have not been viewed.",
+  "locator": null
  },
  {
   "id": "S0040",
@@ -437,7 +515,9 @@
   "state": "record verified",
   "rank": 3,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "1434x814 px, SHA-256 1f0875ddc469a1a5a69715f6165097f1938afa0c115129ce8129c9a8a2f649c1. Raised metal characters, day-month-year, N = nato, M = morto. Inscriptions: PIETRO N 30 8 1909 / M 22 8 1986; CANDIDA N 5 11 1911 / M 25 8 2011; IRENO 3 9 1944 / 11 10 1996. owner read the inscriptions on the gravestone photograph and declared the dates final .",
+  "locator": null
  },
  {
   "id": "S0041",
@@ -448,7 +528,9 @@
   "state": "accessed",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "CENDRON Pietro 30/08/1909 - 22/08/1986; CENDRON Ireno 03/09/1944 - 11/10/1996; CENDRON Candida 05/11/1911 - 25/08/2011. Full dates, consistent with S0035 (years only) and S0040.",
+  "locator": null
  },
  {
   "id": "S0042",
@@ -459,7 +541,9 @@
   "state": "accessed",
   "rank": 3,
   "accessed": "2026-12-18",
-  "free": "yes"
+  "free": "yes",
+  "notes": "Responsabile: Cendron Denis; tel 0422 365705; cimiteriali@comune.silea.tv.it; Municipio, Via Don Minzoni 12, 31057 Silea (TV). Page last modified 10 Jul 2026. Competences: cemetery services, transport permits, concession contracts.",
+  "locator": null
  },
  {
   "id": "S0043",
@@ -470,7 +554,9 @@
   "state": "searched",
   "rank": 5,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "10,282 hits for the surname (first page: United States, France, Ireland). Extra filters in the link (birth date, birth place, collection) are ignored or break the page ('Something Went Wrong' for JSON-style queries). The Italy/Treviso subset has NOT been reached yet: it needs the on-page filters (Birth Place facet) or browsing the images of collection 1947831 by locality.",
+  "locator": null
  },
  {
   "id": "S0044",
@@ -481,7 +567,9 @@
   "state": "searched",
   "rank": 10,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "2,275 tree hits. First page shows a Treviso-area cluster: Francesco Cendron (LT44-4G2; died Selva, Treviso) and Lucia Campeotto (GMHF-R94) with children Pasquale Cendron 1831-1884 (LTQQ-W1B), Giuditta Cendron 1839- (LYK8-4L7), Candida Gaetana Cendron 1846- (GMHF-5JR); Giuseppe Cendron 1822-1892 (L5ZD-NYY) and Pasqua Bianco 1824-1900 (L5ZD-RHQ) with Giovanni Cendron 1863- (L56M-RZR; born 22 Jul 1863 Meolo; married 25 Aug 1902 Meolo Lucia Margherita Mezzavilla 1859-, L56M-GKN); Vittorio Cendron 1861- (LVSX-2V1) and Amalia Maria Zanon 1870- (LVSX-2KP) with Augusta Ida Cendron born 28 Feb 1901 Meolo (G746-YMS); Angela Cendron 1838- (LT25-1JF; married 1860). Searches adding a given name errored, so the owner's own entries (Guido and parents) and any Pietro b. 1909 or Candida b. 1911 in the tree were NOT checked. A copied tree is a lead, not proof.",
+  "locator": null
  },
  {
   "id": "S0045",
@@ -492,7 +580,9 @@
   "state": "searched",
   "rank": 5,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Working link parameters (tablet session): q.surname, q.birthLikePlace, q.birthLikeDate.from/to, q.marriageLikeDate.from/to, count up to 100. q.givenNames and JSON-style queries return 'Something Went Wrong'; the page parameter is unknown; place and date filters are fuzzy (they widen, not narrow). Entries whose name-to-record order was verified in the raw page: Agnese Cendron d. 18 Mar 1901, b. 1885 Istrana, parents Giovanni and Marianna Colusso. Angelo Cendron m. 15 Nov 1924 Montebelluna, b. 1898 Istrana, parents Carlo and Angela Borsato, wife Pasqua Mandin. Virginio Cendron m. 22 Mar 1924 Treviso, b. 1897 Istrana, parents Carlo and Angela Borsato, wife Stella Costa. Riccardo Cendron m. 19 May 1923 Treviso, b. 1895 Istrana, same parents, wife Maria Zanatta. Matilde Cendron m. 25 Oct 1922 Volpago, b. 1892 Istrana, same parents, husband Ernesto Zanatta. Agnese Cendron m. 8 Mar 1924 Montebelluna, b. 1902 Istrana, same parents, husband Vittorio Dalla Porta. Candida Cendron d. 10 May 1903 Treviso, b. 1902 Istrana Villanova, parents Guglielmo and Eugenia Rossi. Olga Ines Cendron b. 11 Sep 1922 Villorba, parents Guglielmo Cendron and Maria Cattarin. Giovannina Cendron b. 18 Oct 1923 Treviso, mother Giovannina Cendron. Antonio Fortunato Cendron b. 6 Jun 1922 Villorba, parents Angelo Cendron and Giovanna Marcon. Other Cendron family groups seen in the lists (names of parents typed in the index, record order not individually verified): Villorba: Giuseppe x Maria Zambon, Luigi x Maria Zambon, Giacomo Luigi x Regina Pastro; Roncade: Ernesto x Teresa Amalia Perotto, Gaetano x Angela Perotto; Treviso city: Luigi x Giuseppina Barbisan, Umberto x Teresa Rossi, Florindo x Teresa Rossi, Domenico x Giuseppina Pavan, Giuseppe x Carlotta Ceolin; Paese and Monigo: Vittorio x Caterina Girotto, Vittore x Luigia Figher, Luigi x Maria Stuadcotto, Guglielmo x Tosca Bandiera; Montebelluna: Tarquinio x Eugenia Cavallin. NOT found in the index: any Pietro or Piero Cendron born 1900-1920 in Istrana, the marriage of a Pietro Cendron 1920-1941, and most children the public trees attribute to Istrana families after 1903 — so the index is incomplete for Istrana and absence proves nothing. The original register images are the next step.",
+  "locator": null
  },
  {
   "id": "S0046",
@@ -503,7 +593,9 @@
   "state": "searched",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Found by the owner in the viewer (18 Dec 2026) and sent as two images. Own check at full resolution: the margin of the Parte II page reads 'Cendron Piero' and 'Sartor Candida' (letter by letter: no l, two d). Owner's reading of act no. 7: 22 February, year XI E.F. (= 1933), Casa Comunale di Istrana; groom aged 26 (or 22: two readings), born at Villanova, son of Giuseppe and of the late Luigia Tessaro (or Cessaro); bride aged 21, daughter of Augusto and of Claudia Lorenzetto, all of Villanova; a second page (Parte II no. 1) carries the church marriage with a note of 29 February 1936. Date, ages and the mother's surname have not yet been read independently: the image-reading service timed out. Owner's copies in private-archive/original-records/.",
+  "locator": null
  },
  {
   "id": "S0047",
@@ -514,7 +606,9 @@
   "state": "record verified",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "n/a"
+  "free": "n/a",
+  "notes": "Files: 'Istrana matrimoni 1926-1931-1935 - atto no. 7 Cendron-Sartor - schermata FamilySearch (immagine 133 di 216).png' and 'Istrana - Parte II atti di matrimonio no. 1 - Cendron-Sartor - scansione integrale.jpg'. Verified: the names on the margin.",
+  "locator": null
  },
  {
   "id": "S0048",
@@ -525,7 +619,9 @@
   "state": "searched",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Margin strips (left 512 px at zoom level 12) of all 148 act pages fetched in hidden tabs; pages 10–73 read with an image model (names in the research log of 18 Dec); no Cendron. Pages 74–156 not yet read (Q33).",
+  "locator": null
  },
  {
   "id": "S0049",
@@ -536,7 +632,9 @@
   "state": "record verified",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Found by the owner in the viewer and transcribed in full (message of 18 Dec 2026; transcription kept in private-archive/original-records and in event E0008). Groom: Cendron Giuseppe, celibe, contadino, born and resident at Istrana, of age, son of Michele and of Rizzato Veneranda, farmers of Istrana. Bride: Tessaro Luigia, nubile, contadina, born and resident at Vedelago, under age, daughter of Pietro and of Armatore Teresa, farmers of Vedelago. Marriage to be celebrated at Vedelago; banns published in both comunes. Officials: A. Piazza (Vedelago), Aug. Calzavara (Sindaco, Istrana).",
+  "locator": null
  },
  {
   "id": "S0050",
@@ -547,7 +645,9 @@
   "state": "searched",
   "rank": 5,
   "accessed": "2026-12-18",
-  "free": "login"
+  "free": "login",
+  "notes": "Pietro Tesiaro [Tessaro], son of Luigi and Marianna Antonello, married Teresa Armatore on 27 February 1873 (second entry: banns of 18 January 1873), at Vedelago. Teresa Armatore, born 16 August 1851 at Albaredo, daughter of Antonio and Angela Favero [Favaro]. Antonio Armatore, born 1826 at Treviso, died 17 November 1890 at Vedelago, husband of Angela Favaro. Maria Armatore, born 1856 at Albaredo, same parents, married Angelo Bordignon on 19 January 1882. Children of Pietro and Teresa in the index: Maria Tessaro and Marianna Tessaro. Luigia's own birth is not in the index (the Vedelago birth registers for 1881 and 1885 are missing online; 1882-1884 exist as images). Record images not yet viewed.",
+  "locator": null
  },
  {
   "id": "S0051",
@@ -558,7 +658,9 @@
   "state": "discovered",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "login + restricted"
+  "free": "login + restricted",
+  "notes": "Waypoints read: Istrana has births 1806-1815 (with alphabetical indexes for 1811-1815), marriages 1806-1815, deaths and banns; Santa Bona has births 1812-1815. NOT searchable (the index of this collection returns 0 results for Cendron, Cendon, Zendron) and NOT viewable from home: every image answers 403 and the rights record says authorized=false with failed roles CrxRoleFhlc, CrxRoleAffiliate and CrxRoleLdsMember — viewable only in a FamilySearch centre or affiliate library, or for LDS members. Portale Antenati has no Istrana registers ('Nessun risultato trovato').",
+  "locator": null
  },
  {
   "id": "S0052",
@@ -569,7 +671,9 @@
   "state": "searched",
   "rank": 1,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "'Nessun risultato trovato': the Napoleonic registers of Istrana are not published on Portale Antenati (read in the laptop browser; the site refuses direct server requests).",
+  "locator": null
  },
  {
   "id": "S0053",
@@ -580,7 +684,9 @@
   "state": "accessed",
   "rank": 6,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "The page now redirects to the site's home; the text survives in the search snippet: born at Villanova d'Istrana (Treviso) on 13 January 1914, entered the Società San Paolo at Alba on 4 [month missing], priest, missionary in Colombia. Relationship to our family not shown: he belongs to the generation of Giuseppe's children (1909-1914).",
+  "locator": null
  },
  {
   "id": "S0054",
@@ -591,7 +697,9 @@
   "state": "accessed",
   "rank": 3,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "Diocesan priest, born at Villanova d'Istrana, ordained 19 May 1990; parish priest of Fossalta di Piave (Immacolata Concezione), coordinator of the pastoral collaboration Fossalta-Noventa, spiritual adviser of the association 'La Casa Rossa'. A living person: private database only, never published.",
+  "locator": null
  },
  {
   "id": "S0055",
@@ -602,7 +710,9 @@
   "state": "accessed",
   "rank": 6,
   "accessed": "2026-12-18",
-  "free": "browsing free"
+  "free": "browsing free",
+  "notes": "Family nicknames found in documents: Martignon, Pettusso, Petusso. 116 ancestors and 47 documents for the surname; municipalities: Treviso (81, 1783-1923), San Biagio di Callalta (12, 1768-1795), Istrana (11, 1863-1928), Preganziol, Villorba, Camposampiero, Morgano, Venezia, Carbonera, Vedelago, Montebelluna, Piombino Dese, Quinto di Treviso.",
+  "locator": null
  },
  {
   "id": "S0056",
@@ -613,7 +723,9 @@
   "state": "accessed",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "After Caporetto the Italian air units fell back on the Istrana airfield; on 26 December 1917 the first great air battle was fought over Istrana; the airfield and the area were bombed. The family of Giuseppe Cendron and Luigia Tessaro lived at Villanova d'Istrana through the war (Pietro was eight in 1917).",
+  "locator": null
  },
  {
   "id": "S0057",
@@ -624,7 +736,9 @@
   "state": "accessed",
   "rank": 6,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "Cendre: attested in Burgundy since 1386, the Nord and Charente-Maritime; may have meant a seller of ash or charcoal dust, but is most probably an aphaeresis of the first name Alexandre (like Sendre); the village Le Cendre (Puy-de-Dome) is recorded as 'Alexandra' in the early 11th century. The derivative Cendron, today in the West of France (Ille-et-Vilaine, Deux-Sevres), was formerly above all in the Nievre and the Cher. 'This name probably appeared independently in several places.'",
+  "locator": null
  },
  {
   "id": "S0058",
@@ -635,7 +749,9 @@
   "state": "accessed",
   "rank": 8,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "Cendon (Venetian Sendon), frazione of Silea, 45°38'15\"N 12°19'30\"E. Origin of the name much debated: written Zendono in old documents, linked by some to a donation to the abbey of San Zeno of Verona (which owned property in the area, including the monastery of Casier); the popular pronunciation Sendon suggests a Gaulish compound seno ('old') + dunon ('enclosure') = fortified village, although Gaulish presence in the area was not strong (either a small Gaulish settlement or a name adopted by the Veneti). First cited in 1178; had a 'regula'. Parish church of Santi Vittore e Corona: very ancient, 17th-century forms, restored several times, last consecrated 1859; its bells come from the church of the Pieta of Venice. Venetian villas in the countryside (Villa Barbaro, 'Ca' Vecchia', on the Sile).",
+  "locator": null
  },
  {
   "id": "S0059",
@@ -646,7 +762,9 @@
   "state": "accessed",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "Zendron is characteristic of Trentino (Valda, Trento, Lisignano) with a small strain at Ronco all'Adige and Mira; 'should derive from a dialectal form of an augmentative truncated form of the name Alexander' (Alessandro > Sandro > Zandro > Zendron); in some cases a dialectal ethnic. Read in the search snippet; page not opened.",
+  "locator": null
  },
  {
   "id": "S0060",
@@ -657,7 +775,9 @@
   "state": "accessed",
   "rank": 6,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "About 232 Cendron families in Italy (search snippet).",
+  "locator": null
  },
  {
   "id": "S0061",
@@ -668,6 +788,8 @@
   "state": "discovered",
   "rank": 7,
   "accessed": "2026-12-18",
-  "free": "no login"
+  "free": "no login",
+  "notes": "Search snippet: the French Cendrons may have made or sold charcoal dust, rich in ashes ('du cendron?'). Page not read (empty capture).",
+  "locator": null
  }
 ]

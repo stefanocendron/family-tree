@@ -30,7 +30,11 @@
     ],
     [
      "index",
-     "dall'indice di stato civile"
+     "da un indice o un documento indiretto"
+    ],
+    [
+     "family",
+     "dato di famiglia"
     ],
     [
      "tree",
@@ -81,7 +85,8 @@
    "transcription": "Trascrizione",
    "of": "di",
    "unknown": "sconosciuto",
-   "living": "vivente"
+   "living": "vivente",
+   "event_sources": "Atto"
   },
   "stories": {
    "title": "Storie",
@@ -135,7 +140,11 @@
    },
    "rank": "Affidabilità (1 = atto originale)",
    "link": "apri",
-   "gedcom": "Scarica l'albero in formato GEDCOM"
+   "gedcom": "Scarica l'albero in formato GEDCOM",
+   "where": "Dove si trova",
+   "how": "Come è stato trovato",
+   "accessed": "consultato il",
+   "login": "richiede un accesso gratuito"
   },
   "timeline": {
    "title": "Cronologia",
@@ -162,7 +171,8 @@
    "PROBABLE": "probabile",
    "POSSIBLE": "possibile",
    "UNPROVEN": "non provato",
-   "CONTRADICTED": "contraddetto"
+   "CONTRADICTED": "contraddetto",
+   "FAMILY": "dato di famiglia"
   },
   "footer": "Ricerca e testi: archivio privato della famiglia. Atti trascritti da registri di stato civile; le scansioni non sono riprodotte. Sito non indicizzato, online per pochi giorni.",
   "pop": {
