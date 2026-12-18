@@ -10,7 +10,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function canon(id) { return ALIAS[id] || id; }
   function P(id) { return BY[canon(id)]; }
-  function t(key) { return key.split('.').reduce(function (o, k) { return o ? o[k] : undefined; }, CONTENT) || key; }
+  function t(key) { return key.split('.').reduce(function (o, k) { return o ? o[k] : undefined; }, CONTENT[lang]) || key; }
   function birth(p) { return p && p.birth && p.birth.year ? p.birth : (p && p.birth && p.birth.date ? p.birth : null); }
   function years(p) {
     var b = p.birth && (p.birth.year || (p.birth.date || '').slice(0, 4)), d = p.death && (p.death.year || (p.death.date || '').slice(0, 4));
@@ -232,5 +232,5 @@
     $('#people-q').addEventListener('input', function () { renderPeople(this.value); });
     $('#path-go').addEventListener('click', renderPath);
     initTreeControls(); applyLang(); window.addEventListener('hashchange', route); route();
-  }).catch(function (e) { document.body.innerHTML = '<p class="wrap">Errore nel caricamento dei dati: ' + esc(e) + '</p>'; });
+  }).catch(function (e) { console.error(e); document.body.innerHTML = '<p class="wrap">Errore nel caricamento dei dati: ' + esc(e) + '</p>'; });
 })();
