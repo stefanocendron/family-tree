@@ -615,7 +615,9 @@
   "father": "I0001",
   "mother": "I0003",
   "spouses": [],
-  "children": [],
+  "children": [
+   "I0118"
+  ],
   "father_name": null,
   "mother_name": null,
   "spouse_names": [],
@@ -4522,6 +4524,42 @@
   "flags": [],
   "sources": [
    "S0086"
+  ]
+ },
+ {
+  "id": "I0118",
+  "first": "Melania",
+  "surname": "Cendron",
+  "sex": "F",
+  "living": true,
+  "status": "lead",
+  "title": null,
+  "variants": [],
+  "birth": {
+   "date": null,
+   "date_en": null,
+   "precision": null,
+   "year": null,
+   "place": null,
+   "confidence": "UNPROVEN"
+  },
+  "death": null,
+  "occupation": null,
+  "residence": null,
+  "birth_text": null,
+  "father": "I0015",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "father_name": "Ireno Cendron (I0015)",
+  "mother_name": null,
+  "spouse_names": [],
+  "notes": "Melania Cendron, figlia di Ireno (1944–1996): un ricordo di famiglia («mi pare si chiamasse Melania»). Ireno ebbe almeno una figlia; il cognome da sposata non è noto.",
+  "bio_it": null,
+  "bio_en": null,
+  "flags": [],
+  "sources": [
+   "S0080"
   ]
  }
 ]

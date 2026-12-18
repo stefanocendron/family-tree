@@ -153,7 +153,7 @@
 1 DEAT
 2 DATE 11 OCT 1996
 2 NOTE confidence: VERIFIED
-1 NOTE Spelled IRENO on the gravestone. Son of Pietro and Arpalice/Candida (owner's certain statement).
+1 NOTE Spelled IRENO on the gravestone. Son of Pietro and Arpalice/Candida (owner's certain statement). 18 Dec (evening): had at least one daughter, Melania ('mi pare' — owner); other children unknown (Walter and Fabio, sons of Leda, could also be
 1 SOUR @S0028@
 1 SOUR @S0040@
 1 SOUR @S0041@
@@ -868,6 +868,12 @@
 2 NOTE confidence: STRONGLY SUPPORTED
 1 NOTE Giovanni Cendron, born about 1931, died on 1 February 2024 aged 93 (Vanin, Treviso): children Roberto, Gabriella and Maurizio Cendron, a brother and sisters, grandchildren; funeral at Santa Maria del Rovere. Of the generation of the 13 chil
 1 SOUR @S0086@
+0 @I0118@ INDI
+1 NAME Melania /Cendron/
+1 _LIVING Y
+1 SEX F
+1 NOTE Melania Cendron, daughter of Ireno (1944-1996) — the owner's recollection ('Ireno aveva almeno una figlia, mi pare si chiamasse Melania', 18 Dec 2026). At least one child of Ireno; married surname unknown.
+1 SOUR @S0080@
 0 @F0001@ FAM
 1 HUSB @I0001@
 1 WIFE @I0003@
