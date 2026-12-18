@@ -78,7 +78,7 @@
     if (n.b) { ya = n.cx - NW - SP / 2; yb = n.cx + SP / 2; svgEl('line', { x1: ya + NW, y1: y + NH / 2, x2: yb, y2: y + NH / 2, 'class': 'edge' }, parent); }
     else ya = n.cx - NW / 2;
     drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y);
-    if (n.kidsCount) { var tg = svgEl('g', { 'class': 'tgl', transform: 'translate(' + n.cx + ',' + (n.depth < 0 ? y - 15 : y + NH + 15) + ')', 'data-key': n.key, 'data-x': n.cx, 'data-y': (n.depth < 0 ? y - 15 : y + NH + 15) }, parent); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = collapsed[n.key] ? '+' : '\u2212'; }
+    if (n.kidsCount) { var tg = svgEl('g', { 'class': 'tgl', transform: 'translate(' + n.cx + ',' + (n.depth < 0 ? y - 27 : y + NH + 27) + ')', 'data-key': n.key, 'data-x': n.cx, 'data-y': (n.depth < 0 ? y - 27 : y + NH + 27) }, parent); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = collapsed[n.key] ? '+' : '\u2212'; }
     n.sub.forEach(function (m) {
       var x1 = n.cx, x2 = m.cx, y1 = n.depth < 0 ? y : y + NH, y2 = m.depth < 0 ? m.depth * ROW + NH : m.depth * ROW, key = [n.a, m.a].sort().join('|');
       svgEl('line', { x1: x1, y1: y1, x2: x2, y2: y2, 'class': 'edge' + (highlights.indexOf(key) >= 0 ? ' hl' : '') }, parent);
@@ -95,7 +95,7 @@
     drawCouple(g, up); drawCouple(g, down);
     return { w: w, h: (depthDown - depthUp + 1) * ROW, top: depthUp * ROW };
   }
-  function applyView() { $('#tg').setAttribute('transform', 'translate(' + view.tx + ',' + view.ty + ') scale(' + view.k + ')'); var sc = Math.max(1, Math.min(5, 1 / view.k)); $$('.tgl', $('#tree')).forEach(function (g) { g.setAttribute('transform', 'translate(' + g.getAttribute('data-x') + ',' + g.getAttribute('data-y') + ') scale(' + sc + ')'); }); }
+  function applyView() { $('#tg').setAttribute('transform', 'translate(' + view.tx + ',' + view.ty + ') scale(' + view.k + ')'); var sc = Math.max(1, Math.min(4, 1 / view.k)); $$('.tgl', $('#tree')).forEach(function (g) { g.setAttribute('transform', 'translate(' + g.getAttribute('data-x') + ',' + g.getAttribute('data-y') + ') scale(' + sc + ')'); }); }
   function fitTree(box) {
     var holder = $('#tree-holder'), W = holder.clientWidth, H = holder.clientHeight;
     var k = Math.min(W / (box.w + 40), H / (box.h + 40), 1.4); view.k = k; view.tx = (W - box.w * k) / 2; view.ty = -box.top * k + (H - box.h * k) / 2; applyView();
