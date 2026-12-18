@@ -132,7 +132,7 @@
   },
   "sources": {
    "title": "Fonti",
-   "intro": "Ogni affermazione importante rimanda a una di queste fonti. Le scansioni degli atti restano nell'archivio privato: qui sono pubblicate le trascrizioni.",
+   "intro": "Ogni affermazione importante rimanda a una di queste fonti. Per ogni fonte: dove si trova, il link e come è stata trovata. Le scansioni degli atti principali sono pubblicate nella pagina Documenti.",
    "state": {
     "record verified": "atto letto e verificato",
     "searched": "consultato e ricercato",

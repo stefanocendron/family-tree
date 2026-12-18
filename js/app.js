@@ -197,7 +197,7 @@
     $('#docs').innerHTML = DOCS.map(function (d) { return '<article class="doc"><a class="doc-img" href="' + d.file + '" data-doc="' + d.id + '"><img src="' + d.file + '" alt="' + esc(d.alt) + '" loading="lazy"></a>' +
       '<div class="doc-body"><h3>' + esc(d.title) + '</h3><p class="lead">' + esc(d.subtitle) + '</p>' +
       '<p class="where"><strong>' + esc(c.cite) + ':</strong> ' + esc(d.cite) + '</p>' +
-      (d.transcription ? '<details><summary>' + esc(c.transcription) + '</summary><pre>' + esc(d.transcription) + '</pre></details>' : '') +
+      (d.transcription ? '<details open><summary>' + esc(c.transcription) + '</summary><pre>' + esc(d.transcription) + '</pre></details>' : '') +
       '<h4>' + esc(d.where_title || c.where) + '</h4><ol class="steps">' + (d.where || []).map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ol>' +
       (d.link ? '<p><a class="btn" href="' + esc(d.link) + '" target="_blank" rel="noopener">' + esc(d.link_text || c.open) + '</a></p>' : '') +
       '<p class="where">' + esc(c.persons) + ': ' + (d.persons || []).map(function (id) { return link(id, lang); }).join(', ') + (d.sources && d.sources.length ? ' · ' + esc(c.sources) + ': ' + d.sources.map(function (sid) { return SOURCES[sid] ? '<a href="#/sources">' + esc(SOURCES[sid].title) + '</a>' : sid; }).join('; ') : '') + '</p>' +
