@@ -4,7 +4,7 @@
   var ALIAS = { I0002: 'I0003' };
   var PEOPLE = [], BY = {}, EVENTS = [], SOURCES = {}, CONTENT = {}, lang = localStorage.getItem('cfh-lang') || 'it';
   var NW = 152, NH = 46, SP = 12, GAP = 16, ROW = 96;
-  var view = { k: 1, tx: 0, ty: 0 }, rootId = 'I0001', selId = null, hl = {}, highlights = [], suppressClick = false;
+  var view = { k: 1, tx: 0, ty: 0 }, rootId = 'I0001', selId = null, hl = {}, highlights = [], suppressClick = false, collapsed = {}, popId = null;
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -48,7 +48,9 @@
     var kids = [];
     if (dir > 0) kids = kidsOf(a, b).map(function (k) { return [k, firstSpouseOf(k, null)]; });
     else { [a, b].forEach(function (x) { if (x) { var pc = parentCouple(x); if (pc) kids.push(pc); } }); }
-    var node = { a: a, b: b, depth: depth, kids: [], w: coupleW(a, b), cx: 0, sub: [] };
+    var key = a + '|' + (b || '') + '|' + dir, kidsCount = kids.length;
+    if (collapsed[key]) kids = [];
+    var node = { a: a, b: b, depth: depth, kids: [], w: coupleW(a, b), cx: 0, sub: [], key: key, kidsCount: kidsCount };
     if (!kids.length) return node;
     node.sub = kids.map(function (k) { return layout(k[0], k[1], depth + dir, dir); });
     var total = node.sub.reduce(function (s, n) { return s + n.w; }, 0) + GAP * (node.sub.length - 1);
@@ -76,6 +78,7 @@
     if (n.b) { ya = n.cx - NW - SP / 2; yb = n.cx + SP / 2; svgEl('line', { x1: ya + NW, y1: y + NH / 2, x2: yb, y2: y + NH / 2, 'class': 'edge' }, parent); }
     else ya = n.cx - NW / 2;
     drawNode(parent, n.a, ya, y); if (n.b) drawNode(parent, n.b, yb, y);
+    if (n.kidsCount) { var tg = svgEl('g', { 'class': 'tgl', transform: 'translate(' + n.cx + ',' + (n.depth < 0 ? y - 15 : y + NH + 15) + ')', 'data-key': n.key }, parent); svgEl('circle', { r: 9 }, tg); var tt = svgEl('text', { y: 4, 'text-anchor': 'middle' }, tg); tt.textContent = collapsed[n.key] ? '+' : '\u2212'; }
     n.sub.forEach(function (m) {
       var x1 = n.cx, x2 = m.cx, y1 = n.depth < 0 ? y : y + NH, y2 = m.depth < 0 ? m.depth * ROW + NH : m.depth * ROW, key = [n.a, m.a].sort().join('|');
       svgEl('line', { x1: x1, y1: y1, x2: x2, y2: y2, 'class': 'edge' + (highlights.indexOf(key) >= 0 ? ' hl' : '') }, parent);
@@ -101,7 +104,7 @@
   function setRoot(id) { rootId = canon(id); selId = rootId; drawTree.fitted = false; drawTree(); }
   function centerOn(id) { var holder = $('#tree-holder'); var box = { w: 0, h: 0, top: 0 }; var g = $('#tg'); var node = g.querySelector('.node[data-id="' + id + '"]'); if (!node) return; var tr = node.getAttribute('transform').match(/[-\d.]+/g); view.tx = holder.clientWidth / 2 - parseFloat(tr[0]) * view.k - NW / 2 * view.k; view.ty = holder.clientHeight / 2 - parseFloat(tr[1]) * view.k - NH / 2 * view.k; applyView(); }
   /* ---------- views ---------- */
-  function show(name) { $$('.view').forEach(function (v) { v.classList.toggle('on', v.id === 'view-' + name); }); $$('#nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#/' + name); }); window.scrollTo(0, 0); }
+  function show(name) { $$('.view').forEach(function (v) { v.classList.toggle('on', v.id === 'view-' + name); }); if (name !== 'tree') { popId = null; $('#pop').hidden = true; } $$('#nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#/' + name); }); window.scrollTo(0, 0); }
   function link(id, l) { var p = P(id); return p ? '<a href="#/person/' + p.id + '">' + esc(fullName(p, l)) + '</a>' : ''; }
   function renderHome() {
     var h = t('home'); var c = '<div class="hero"><div><p class="kicker">' + esc(h.kicker) + '</p><h1>' + esc(t('title')) + '</h1><p class="lead">' + esc(h.lead) + '</p>' +
@@ -128,35 +131,35 @@
     var d = dateOf(e, l); var approx = e.precision === 'year' && d && /^\d{4}$/.test(d) ? (l === 'en' ? 'about ' : 'circa ') : '';
     return verb + ' ' + approx + esc(d) + (e.place ? ' ' + esc(t('profile.at')) + ' ' + esc(e.place) : '') + (e.confidence ? ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' : '');
   }
-  function renderPerson(id) {
-    var p = P(id); var v = $('#view-person'); if (!p) { v.innerHTML = '<p>' + esc(t('people.none')) + '</p>'; return; }
-    var r = relList(p), l = lang, pr = t('profile'); selId = p.id;
-    var sibs = []; (r.fathers.concat(r.mothers)).forEach(function (par) { relList(P(par)).children.forEach(function (c) { if (c !== p.id && sibs.indexOf(c) < 0) sibs.push(c); }); });
+  function personHtml(p, popup) {
+    var r = relList(p), l = lang, pr = t('profile'), sibs = [];
+    (r.fathers.concat(r.mothers)).forEach(function (par) { relList(P(par)).children.forEach(function (c) { if (c !== p.id && sibs.indexOf(c) < 0) sibs.push(c); }); });
     var evs = EVENTS.filter(function (e) { return canon(e.person) === p.id || (e.spouse && canon(e.spouse) === p.id); });
     var bio = l === 'en' ? (p.bio_en || p.bio_it) : (p.bio_it || p.bio_en);
-    var html = '<p><a href="#/tree">&#8592; ' + esc(t('nav.tree')) + '</a> · <a href="#/people">' + esc(t('nav.people')) + '</a></p>' +
-      '<h1>' + esc(fullName(p, l)) + '</h1><p class="lead">' + esc(years(p)) + ' <span class="chip">' + esc(confLabel(p.birth && p.birth.confidence)) + '</span>' + (p.living ? '<span class="chip">' + esc(pr.living) + '</span>' : '') + (p.occupation ? '<span class="chip">' + esc(p.occupation) + '</span>' : '') + '</p>' +
-      (bio ? '<p class="lead">' + esc(bio) + '</p>' : (p.flags.indexOf('tree only') >= 0 ? '<p class="lead">' + esc(pr.tree_only) + '</p>' : '<p class="lead">' + esc(pr.no_bio) + '</p>')) +
-      '<div class="profile"><div><ul>' +
-      (p.birth_text ? '<li>' + esc(p.birth_text) + '</li>' : '') +
-      '<li>' + factLine(p.birth, (p.sex === 'F' ? pr.born_f : pr.born), l) + '</li>' +
-      (p.death ? '<li>' + factLine(p.death, (p.sex === 'F' ? pr.died_f : pr.died), l) + '</li>' : '') +
-      (p.residence ? '<li>' + esc(p.residence) + '</li>' : '') +
-      ((p.variants || []).length ? '<li><em>' + p.variants.map(esc).join(', ') + '</em></li>' : '') + '</ul>' +
-      '<h3>' + esc(pr.events) + '</h3>' + (evs.length ? evs.map(function (e) {
-        var who = canon(e.person) === p.id ? p : P(e.person); var sp = e.spouse ? P(e.spouse) : null;
-        return '<div class="ev"><strong>' + esc(e.type.replace('-', ' ')) + '</strong> · ' + esc(dateOf(e, l)) + (e.place ? ', ' + esc(e.place) : '') + (sp ? ' — ' + link(sp.id, l) : '') + ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' +
-          (e.transcription ? '<details><summary>' + esc(pr.transcription) + '</summary><pre>' + esc(e.transcription) + '</pre>' + (e.translation ? '<pre>' + esc(e.translation) + '</pre>' : '') + '</details>' : '') + (e.note ? '<div class="hint">' + esc(e.note) + '</div>' : '') + '</div>';
-      }).join('') : '<p class="hint">—</p>') +
-      (p.notes ? '<h3>' + esc(pr.notes) + '</h3><p>' + esc(p.notes) + '</p>' : '') + '</div>' +
-      '<aside class="side">' +
-      '<h3>' + esc(pr.parents) + '</h3><ul>' + r.fathers.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).concat(r.mothers.map(function (x) { return '<li>' + link(x, l) + '</li>'; })).join('') + '</ul>' +
-      '<h3>' + esc(pr.spouses) + '</h3><ul>' + (r.spouses.length ? r.spouses.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') : '') + '</ul>' +
-      '<h3>' + esc(pr.children) + '</h3><ul>' + (r.children.length ? r.children.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') : '') + '</ul>' +
-      (sibs.length ? '<h3>' + esc(pr.siblings) + '</h3><ul>' + sibs.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') + '</ul>' : '') +
-      '<h3>' + esc(pr.sources) + '</h3><ul>' + (p.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<li><a href="#/sources">' + esc(s.title) + '</a>' + (s.url ? ' · <a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(t('sources.link')) + '</a>' : '') + '</li>' : ''; }).join('') + '</ul>' +
-      '<p><button class="btn" id="p-tree">' + esc(t('tree.centre')) + '</button></p></aside></div>';
-    v.innerHTML = html; $('#p-tree').addEventListener('click', function () { setRoot(p.id); location.hash = '#/tree'; });
+    var lst = function (ids) { return ids.length ? '<ul>' + ids.map(function (x) { return '<li>' + link(x, l) + '</li>'; }).join('') + '</ul>' : '<p class="hint">—</p>'; };
+    var src = (p.sources || []).map(function (sid) { var s = SOURCES[sid]; return s ? '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title)) + (s.institution ? ' <span class="chip">' + esc(s.institution) + '</span>' : '') + '</li>' : ''; }).join('');
+    return '<p class="lead"><span class="pk c-' + confClass(p) + '">' + esc(confLabel(p.birth && p.birth.confidence)) + '</span>' + (p.living ? ' <span class="chip">' + esc(pr.living) + '</span>' : '') + '</p>' +
+      '<h' + (popup ? 2 : 1) + '>' + esc(fullName(p, l)) + '</h' + (popup ? 2 : 1) + '><p class="lead">' + esc(years(p)) + (p.occupation ? ' · ' + esc(p.occupation) : '') + (p.residence ? ' · ' + esc(p.residence) : '') + '</p>' +
+      (bio ? '<p>' + esc(bio) + '</p>' : (p.flags.indexOf('tree only') >= 0 ? '<p class="hint">' + esc(pr.tree_only) + '</p>' : '<p class="hint">' + esc(pr.no_bio) + '</p>')) +
+      '<ul class="facts">' + (p.birth_text ? '<li>' + esc(p.birth_text) + '</li>' : '') + '<li>' + factLine(p.birth, (p.sex === 'F' ? pr.born_f : pr.born), l) + '</li>' + (p.death ? '<li>' + factLine(p.death, (p.sex === 'F' ? pr.died_f : pr.died), l) + '</li>' : '') + ((p.variants || []).length ? '<li><em>' + p.variants.map(esc).join(', ') + '</em></li>' : '') + '</ul>' +
+      '<div class="rels"><div><h3>' + esc(pr.parents) + '</h3>' + lst(r.fathers.concat(r.mothers)) + '</div><div><h3>' + esc(pr.spouses) + '</h3>' + lst(r.spouses) + '</div><div><h3>' + esc(pr.children) + '</h3>' + lst(r.children) + '</div>' + (sibs.length ? '<div><h3>' + esc(pr.siblings) + '</h3>' + lst(sibs) + '</div>' : '') + '</div>' +
+      '<h3>' + esc(pr.events) + '</h3>' + (evs.length ? evs.map(function (e) { var sp = e.spouse ? P(e.spouse) : null; return '<div class="ev"><strong>' + esc(e.type.replace('-', ' ')) + '</strong> · ' + esc(dateOf(e, l)) + (e.place ? ', ' + esc(e.place) : '') + (sp ? ' — ' + link(sp.id, l) : '') + ' <span class="chip">' + esc(confLabel(e.confidence)) + '</span>' + (e.transcription ? '<details><summary>' + esc(pr.transcription) + '</summary><pre>' + esc(e.transcription) + '</pre>' + (e.translation ? '<pre>' + esc(e.translation) + '</pre>' : '') + '</details>' : '') + (e.note ? '<div class="hint">' + esc(e.note) + '</div>' : '') + '</div>'; }).join('') : '<p class="hint">—</p>') +
+      '<h3>' + esc(pr.sources) + '</h3>' + (src ? '<ul>' + src + '</ul>' : '<p class="hint">—</p>') +
+      (p.notes ? '<h3>' + esc(pr.notes) + '</h3><p>' + esc(p.notes) + '</p>' : '');
+  }
+  function renderPerson(id) {
+    var p = P(id), v = $('#view-person'); selId = p ? p.id : null;
+    v.innerHTML = p ? '<p><a href="#/tree">&#8592; ' + esc(t('nav.tree')) + '</a> · <a href="#/people">' + esc(t('nav.people')) + '</a></p>' + personHtml(p, false) + '<p><button class="btn" id="p-tree">' + esc(t('tree.centre')) + '</button></p>' : '<p>' + esc(t('people.none')) + '</p>';
+    if (p) $('#p-tree').addEventListener('click', function () { setRoot(p.id); location.hash = '#/tree'; });
+  }
+  function openPop(id, keep) {
+    var p = P(id); if (!p) return; var pop = $('#pop'); selId = id; popId = id;
+    pop.innerHTML = '<div class="pop-bar"><a class="btn" href="#/person/' + p.id + '">' + esc(t('pop.full')) + '</a><button class="btn" id="p-tree">' + esc(t('tree.centre')) + '</button><button class="pop-x" aria-label="' + esc(t('pop.close')) + '">&times;</button></div>' + personHtml(p, true);
+    pop.hidden = false;
+    $('#p-tree').addEventListener('click', function () { setRoot(p.id); pop.hidden = true; popId = null; });
+    pop.querySelector('.pop-x').addEventListener('click', function () { pop.hidden = true; popId = null; selId = null; drawTree(); });
+    pop.onclick = function (ev) { var a = ev.target.closest('a[href^="#/person/"]'); if (a && !a.classList.contains('btn')) { ev.preventDefault(); openPop(a.getAttribute('href').slice(8)); } };
+    if (!keep) drawTree();
   }
   function renderStories() { $('#stories').innerHTML = t('stories').sections.map(function (s) { return '<div class="story"><h3>' + esc(s.t) + '</h3><p>' + esc(lang === 'en' ? s.en : s.it) + '</p></div>'; }).join(''); }
   function renderSources() {
@@ -199,7 +202,7 @@
     var nav = $('#nav'); nav.innerHTML = ['home', 'tree', 'people', 'stories', 'timeline', 'sources', 'path'].map(function (k) { return '<a href="#/' + k + '">' + esc(t('nav.' + k)) + '</a>'; }).join('');
     $('#footer').textContent = t('footer'); $('#tree-focus').placeholder = t('tree.focus');
     $('#legend').innerHTML = legendHtml(t('home').legend);
-    renderHome(); renderStories(); renderSources(); renderTimeline(); fillSelects(); renderPeople($('#people-q').value); drawTree();
+    renderHome(); renderStories(); renderSources(); renderTimeline(); fillSelects(); renderPeople($('#people-q').value); drawTree(); if (popId && !$('#pop').hidden) openPop(popId, true);
   }
   function fillSelects() {
     var opts = PEOPLE.slice().sort(function (a, b) { return fullName(a, lang).localeCompare(fullName(b, lang)); }).map(function (p) { return '<option value="' + p.id + '">' + esc(fullName(p, lang)) + ' (' + esc(years(p)) + ')</option>'; }).join('');
@@ -218,7 +221,7 @@
     function pdist() { var a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return Math.max(1, Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y)); }
     function pmid() { var r = holder.getBoundingClientRect(), a = Object.keys(ptrs).map(function (k) { return ptrs[k]; }); return { x: (a[0].x + a[1].x) / 2 - r.left, y: (a[0].y + a[1].y) / 2 - r.top }; }
     holder.addEventListener('pointermove', function (e) { if (!ptrs[e.pointerId]) return; ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; if (!start) return; if (Object.keys(ptrs).length >= 2 && start.pinch) { var k = Math.min(3, Math.max(0.08, start.k * pdist() / start.pinch)), m = pmid(); view.k = k; view.tx = m.x - (start.mid.x - start.tx) * k / start.k; view.ty = m.y - (start.mid.y - start.ty) * k / start.k; start.moved = true; applyView(); return; } var dx = e.clientX - start.x, dy = e.clientY - start.y; if (!start.moved && Math.hypot(dx, dy) < 5) return; start.moved = true; holder.classList.add('drag'); view.tx = start.tx + dx; view.ty = start.ty + dy; applyView(); });
-    function up(e) { var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (!was) { var el = document.elementFromPoint(e.clientX, e.clientY), g = el && el.closest ? el.closest('.node') : null; if (g) { selId = g.getAttribute('data-id'); drawTree(); location.hash = '#/person/' + selId; } } }
+    function up(e) { var was = start && start.moved; delete ptrs[e.pointerId]; var a = Object.keys(ptrs); if (a.length === 1) { start = { x: ptrs[a[0]].x, y: ptrs[a[0]].y, tx: view.tx, ty: view.ty, moved: false }; } else if (!a.length) { start = null; holder.classList.remove('drag'); } if (!was) { var el = document.elementFromPoint(e.clientX, e.clientY); var tg = el && el.closest ? el.closest('.tgl') : null; var g = el && el.closest ? el.closest('.node') : null; if (tg) { var k = tg.getAttribute('data-key'); if (collapsed[k]) delete collapsed[k]; else collapsed[k] = 1; drawTree(); } else if (g) openPop(g.getAttribute('data-id')); } }
     holder.addEventListener('click', function (ev) { ev.preventDefault(); }, false);
     holder.addEventListener('pointerup', up); holder.addEventListener('pointercancel', up);
     $('#t-fit').addEventListener('click', function () { fitTree(renderTree()); }); $('#t-in').addEventListener('click', zoom(1.25)); $('#t-out').addEventListener('click', zoom(0.8));

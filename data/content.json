@@ -45,7 +45,7 @@
   },
   "tree": {
    "title": "L'albero",
-   "hint": "Rotella o pizzica per ingrandire, trascina per spostare. Un tocco su una persona apre la sua scheda.",
+   "hint": "Rotella o pizzica per ingrandire, trascina per spostare. Un tocco su una persona apre la sua scheda; i pulsanti rotondi aprono e chiudono i rami.",
    "fit": "Adatta",
    "zoom_in": "Più",
    "zoom_out": "Meno",
@@ -162,7 +162,11 @@
    "UNPROVEN": "non provato",
    "CONTRADICTED": "contraddetto"
   },
-  "footer": "Ricerca e testi: archivio privato della famiglia. Atti trascritti da registri di stato civile; le scansioni non sono riprodotte. Sito non indicizzato, online per pochi giorni."
+  "footer": "Ricerca e testi: archivio privato della famiglia. Atti trascritti da registri di stato civile; le scansioni non sono riprodotte. Sito non indicizzato, online per pochi giorni.",
+  "pop": {
+   "full": "Scheda completa",
+   "close": "Chiudi"
+  }
  },
  "en": {
   "title": "The Cendron family",
@@ -210,7 +214,7 @@
   },
   "tree": {
    "title": "The tree",
-   "hint": "Scroll or pinch to zoom, drag to pan. Tap a person to open their profile.",
+   "hint": "Scroll or pinch to zoom, drag to pan. Tap a person to open their card; the round buttons open and close branches.",
    "fit": "Fit",
    "zoom_in": "In",
    "zoom_out": "Out",
@@ -327,6 +331,10 @@
    "UNPROVEN": "unproven",
    "CONTRADICTED": "contradicted"
   },
-  "footer": "Research and texts: the family's private archive. Records transcribed from civil registers; the scans are not reproduced. Unlisted site, online for a few days."
+  "footer": "Research and texts: the family's private archive. Records transcribed from civil registers; the scans are not reproduced. Unlisted site, online for a few days.",
+  "pop": {
+   "full": "Full profile",
+   "close": "Close"
+  }
  }
 }
