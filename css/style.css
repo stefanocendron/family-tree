@@ -100,3 +100,5 @@ footer{font-size:.8rem;color:var(--muted);padding:1rem;border-top:1px solid var(
 .card.c-family{border-left-color:var(--family)}
 .pk.c-family{background:var(--family)}
 .chipn.c-family rect{stroke:var(--family);stroke-width:1.8}
+
+.edge{pointer-events:none}

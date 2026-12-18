@@ -36,7 +36,7 @@
   "father": "I0046",
   "mother": "I0047",
   "spouses": [
-   "I0002"
+   "I0003"
   ],
   "children": [
    "I0012",
@@ -72,73 +72,6 @@
   ]
  },
  {
-  "id": "I0002",
-  "first": "Arpalice",
-  "surname": "Sartor",
-  "sex": "F",
-  "living": false,
-  "status": "provisional",
-  "title": null,
-  "variants": [
-   "Candida (marriage act, gravestone)"
-  ],
-  "birth": {
-   "date": null,
-   "date_en": null,
-   "precision": null,
-   "year": null,
-   "place": null,
-   "confidence": "UNPROVEN",
-   "basis": null,
-   "note": null
-  },
-  "death": {
-   "date": null,
-   "date_en": null,
-   "precision": null,
-   "year": null,
-   "place": null,
-   "confidence": "UNPROVEN",
-   "basis": null,
-   "note": null
-  },
-  "occupation": null,
-  "residence": null,
-  "birth_text": null,
-  "father": "I0048",
-  "mother": "I0049",
-  "spouses": [
-   "I0001"
-  ],
-  "children": [
-   "I0012",
-   "I0013",
-   "I0014",
-   "I0015",
-   "I0016",
-   "I0017",
-   "I0018",
-   "I0019",
-   "I0020",
-   "I0021",
-   "I0022",
-   "I0023",
-   "I0024",
-   "I0004"
-  ],
-  "father_name": "Augusto Sartor (I0048)",
-  "mother_name": "Claudia Lorenzetto (I0049)",
-  "spouse_names": [],
-  "notes": "Candida Sartor, the family's 'Arpalice': wife of Pietro Cendron. Named in the marriage act of 1933 as Candida, daughter of Augusto Sartor and Claudia Lorenzetto of Villanova d'Istrana. Same woman as I0003 (Candida, 1911-2011, on the gravestone): strongly supported. Why the family called her Arpalice is still open (a Sartor family of Villanova had a mother named Arpalice Cavallin).",
-  "bio_it": "Candida Sartor, che la famiglia chiama Arpalice: nata il 5 novembre 1911 (lapide), sposò Pietro Cendron nel 1933. L'atto di matrimonio la dice figlia di Augusto Sartor e di Claudia Lorenzetto di Villanova d'Istrana. Ebbero quattordici figli. Morì il 25 agosto 2011 ed è sepolta a Cendon di Silea.",
-  "bio_en": "Candida Sartor, whom the family calls Arpalice, was born on 5 November 1911 (gravestone) and married Pietro Cendron in 1933. The marriage act names her as daughter of Augusto Sartor and of Claudia Lorenzetto of Villanova d'Istrana. They had fourteen children. She died on 25 August 2011 and is buried at Cendon di Silea.",
-  "flags": [
-   "the name Arpalice is not on the record: explanation open (a Sartor family of Villanova had a mother named Arpalice Cavallin)",
-   "same person as I0003 (Candida, 1911-2011): strongly supported"
-  ],
-  "sources": []
- },
- {
   "id": "I0003",
   "first": "Candida",
   "surname": "Sartor",
@@ -172,10 +105,27 @@
   "occupation": null,
   "residence": null,
   "birth_text": null,
-  "father": null,
-  "mother": null,
-  "spouses": [],
-  "children": [],
+  "father": "I0048",
+  "mother": "I0049",
+  "spouses": [
+   "I0001"
+  ],
+  "children": [
+   "I0012",
+   "I0013",
+   "I0014",
+   "I0015",
+   "I0016",
+   "I0017",
+   "I0018",
+   "I0019",
+   "I0020",
+   "I0021",
+   "I0022",
+   "I0023",
+   "I0024",
+   "I0004"
+  ],
   "father_name": "Augusto Sartor (I0048)",
   "mother_name": "Claudia Lorenzetto (I0049)",
   "spouse_names": [],
@@ -214,7 +164,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [
    "I0005"
@@ -543,7 +493,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [
    "I0006"
@@ -594,7 +544,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -643,7 +593,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -692,7 +642,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -745,7 +695,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -794,7 +744,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -843,7 +793,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -892,7 +842,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -941,7 +891,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -990,7 +940,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -1039,7 +989,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -1088,7 +1038,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -1137,7 +1087,7 @@
   "residence": null,
   "birth_text": null,
   "father": "I0001",
-  "mother": "I0002",
+  "mother": "I0003",
   "spouses": [],
   "children": [],
   "father_name": null,
@@ -2012,7 +1962,7 @@
   "mother": null,
   "spouses": [],
   "children": [
-   "I0002"
+   "I0003"
   ],
   "father_name": null,
   "mother_name": null,
@@ -2043,7 +1993,7 @@
   "mother": null,
   "spouses": [],
   "children": [
-   "I0002"
+   "I0003"
   ],
   "father_name": null,
   "mother_name": null,

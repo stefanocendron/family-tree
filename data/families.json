@@ -3,7 +3,7 @@
   {
    "id": "F0001",
    "partner1_id": "I0001",
-   "partner2_id": "I0002",
+   "partner2_id": "I0003",
    "marriage_event_id": "E0007",
    "status": "couple",
    "confidence": "VERIFIED",

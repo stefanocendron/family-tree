@@ -21,10 +21,6 @@
 1 NOTE Pietro Cendron, written Piero in the records, was born on 30 August 1909 at Villanova d'Istrana, son of the farmer Giuseppe Cendron and of Luigia Tessaro of Vedelago. On 22 February 1933 (year XI of the Fascist era) he married at the town h
 1 SOUR @S0040@
 1 SOUR @S0041@
-0 @I0002@ INDI
-1 NAME Arpalice /Sartor/
-1 SEX F
-1 NOTE Candida Sartor, whom the family calls Arpalice, was born on 5 November 1911 (gravestone) and married Pietro Cendron in 1933. The marriage act names her as daughter of Augusto Sartor and of Claudia Lorenzetto of Villanova d'Istrana. They had
 0 @I0003@ INDI
 1 NAME Candida /Sartor/
 1 SEX F
@@ -525,7 +521,7 @@
 1 SOUR @S0054@
 0 @F0001@ FAM
 1 HUSB @I0001@
-1 WIFE @I0002@
+1 WIFE @I0003@
 1 CHIL @I0012@
 1 CHIL @I0013@
 1 CHIL @I0014@
